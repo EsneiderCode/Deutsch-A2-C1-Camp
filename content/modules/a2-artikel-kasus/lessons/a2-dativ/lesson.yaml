@@ -1,0 +1,137 @@
+id: a2-dativ
+title: "Dativ: a quién"
+level: A2
+skills: [cases_dat]
+summary: "dem / der / dem / den…-n, verbos con dativo (helfen, gefallen…) y mir, dir, ihm."
+exercises:
+  - id: dat-gap-01
+    type: gap
+    prompt: "Completa con el artículo en dativo (dem, der, den)."
+    text: "Ich gebe ___ Kunden die Rechnung."
+    answers: [[dem]]
+    hint: "der Kunde. ¿A quién le doy la factura?"
+    explanation: "El cliente recibe la factura → dativo. Masculino: der → dem. (Kunde añade -n: dem Kunden.)"
+  - id: dat-gap-02
+    type: gap
+    prompt: "Completa con el artículo en dativo."
+    text: "Das Handy gehört ___ Kollegin."
+    answers: [[der]]
+    explanation: "gehören va con dativo. Femenino en dativo: die → der."
+  - id: dat-gap-03
+    type: gap
+    prompt: "Completa con el pronombre en dativo."
+    text: "Kannst du ___ helfen? (a mí)"
+    answers: [[mir]]
+    explanation: "helfen siempre con dativo: mir (no mich)."
+  - id: dat-gap-04
+    type: gap
+    prompt: "Completa con el pronombre en dativo."
+    text: "Die Wohnung gefällt ___ sehr. (a ella)"
+    answers: [[ihr]]
+    explanation: "gefallen + dativo. sie (ella) → ihr."
+  - id: dat-gap-05
+    type: gap
+    prompt: "Completa (artículo + sustantivo en dativo plural)."
+    text: "Ich spreche mit ___. (die Kollegen)"
+    answers: [[den Kollegen]]
+    explanation: "mit siempre dativo. Plural: die → den, y el sustantivo termina en -n (Kollegen ya la tiene)."
+  - id: dat-gap-06
+    type: gap
+    prompt: "Completa con einem o einer."
+    text: "Ich schreibe ___ Freundin eine Nachricht."
+    answers: [[einer]]
+    explanation: "die Freundin recibe el mensaje → dativo femenino: einer."
+  - id: dat-ch-01
+    type: choice
+    prompt: "Elige la forma correcta."
+    text: "Ich danke ___ für die Hilfe."
+    options: [dich, dir]
+    answer: 1
+    explanation: "danken va con dativo: Ich danke dir."
+    option_feedback:
+      0: "En español «te agradezco», pero danken pide dativo: dir."
+  - id: dat-ch-02
+    type: choice
+    prompt: "¿Cuál es el dativo plural de «die Kinder»?"
+    options: [den Kinder, den Kindern, dem Kindern]
+    answer: 1
+    explanation: "Dativo plural: den + sustantivo con -n → den Kindern."
+  - id: dat-ch-03
+    type: choice
+    prompt: "¿Qué frase es correcta?"
+    options: ["Ich gebe sie dem Kunden.", "Ich gebe dem Kunden sie."]
+    answer: 0
+    explanation: "Si el acusativo es un pronombre (sie = la factura), va antes que el dativo."
+  - id: dat-order-01
+    type: order
+    prompt: "Ordena la frase (dativo antes que acusativo)."
+    tokens: [Ich, zeige, dem Techniker, den Keller]
+    solutions: ["Ich zeige dem Techniker den Keller."]
+    explanation: "Con dos sustantivos: primero el dativo (dem Techniker), luego el acusativo (den Keller)."
+  - id: dat-order-02
+    type: order
+    prompt: "Ordena la frase empezando por «Morgen»."
+    tokens: [Morgen, schicke, ich, Ihnen, das Angebot]
+    solutions: ["Morgen schicke ich Ihnen das Angebot."]
+    explanation: "Verbo en posición 2; después sujeto, y el pronombre en dativo antes del sustantivo en acusativo."
+  - id: dat-tr-01
+    type: transform
+    prompt: "Sustituye «dem Chef» por un pronombre."
+    source: "Ich helfe dem Chef."
+    solutions: ["Ich helfe ihm."]
+    explanation: "dem Chef (masculino, dativo) → ihm."
+  - id: dat-tr-02
+    type: transform
+    prompt: "Di lo mismo con «gefallen»: la cosa es el sujeto y la persona va en dativo."
+    source: "Ich mag die Wohnung."
+    solutions: ["Die Wohnung gefällt mir.", "Mir gefällt die Wohnung."]
+    explanation: "gefallen: lo que gusta es el sujeto (die Wohnung) y la persona en dativo (mir)."
+cards:
+  - id: g3-helfen
+    deck: verbs
+    kind: verb
+    lemma: helfen
+    es: ayudar
+    verb: {praeteritum: half, partizip2: geholfen, auxiliary: haben, preposition: "+ Dativ (jemandem)"}
+    example: {de: "Ich helfe dir.", es: "Te ayudo."}
+  - id: g3-gefallen
+    deck: verbs
+    kind: verb
+    lemma: gefallen
+    es: gustar
+    verb: {praeteritum: gefiel, partizip2: gefallen, auxiliary: haben, preposition: "+ Dativ (jemandem)"}
+    example: {de: "Der Film gefällt mir.", es: "Me gusta la película."}
+  - id: g3-gehoeren
+    deck: verbs
+    kind: verb
+    lemma: gehören
+    es: pertenecer, ser de
+    verb: {praeteritum: gehörte, partizip2: gehört, auxiliary: haben, preposition: "+ Dativ"}
+    example: {de: "Das Auto gehört meinem Bruder.", es: "El coche es de mi hermano."}
+  - id: g3-schmecken
+    deck: verbs
+    kind: verb
+    lemma: schmecken
+    es: saber (bien/mal), gustar (comida)
+    verb: {praeteritum: schmeckte, partizip2: geschmeckt, auxiliary: haben, preposition: "+ Dativ"}
+  - id: g3-erklaeren
+    deck: verbs
+    kind: verb
+    lemma: erklären
+    es: explicar
+    verb: {praeteritum: erklärte, partizip2: erklärt, auxiliary: haben, preposition: "jemandem (Dat) etwas (Akk)"}
+  - {id: g3-kollege, deck: vocab, kind: noun, lemma: Kollege, gender: m, plural: Kollegen, es: "el compañero de trabajo", note: "n-Deklination: den/dem Kollegen."}
+  - {id: g3-angebot, deck: vocab, kind: noun, lemma: Angebot, gender: n, plural: Angebote, es: "la oferta, el presupuesto"}
+  - {id: g3-keller, deck: vocab, kind: noun, lemma: Keller, gender: m, plural: Keller, es: "el sótano"}
+  - {id: g3-nachricht, deck: vocab, kind: noun, lemma: Nachricht, gender: f, plural: Nachrichten, es: "el mensaje; (pl.) las noticias"}
+  - {id: g3-rule-dat, deck: grammar, kind: rule, front: "Artículos determinados en dativo (m, f, n, pl)", back: "dem, der, dem, den + -n (dem Mann, der Frau, dem Kind, den Kindern)"}
+  - {id: g3-rule-pron, deck: grammar, kind: rule, front: "Pronombres en dativo de ich, du, er, sie, wir, Sie", back: "mir, dir, ihm, ihr, uns, Ihnen"}
+  - {id: g3-err-helfen, deck: errors, kind: error, front: "✗ Ich helfe dich.", back: "✓ Ich helfe dir. — helfen siempre con dativo."}
+  - {id: g3-err-gefallen, deck: errors, kind: error, front: "✗ Ich gefalle die Wohnung. (me gusta el piso)", back: "✓ Die Wohnung gefällt mir. — Lo que gusta es el sujeto; la persona, en dativo."}
+redemittel:
+  - {de: "Können Sie mir bitte helfen?", es: "¿Me puede ayudar, por favor?", situation: "pedir ayuda", tone: formal}
+  - {de: "Das gefällt mir (nicht).", es: "Eso (no) me gusta.", situation: "opinar"}
+  - {de: "Wie geht es Ihnen?", es: "¿Cómo está usted?", situation: "saludar", tone: formal}
+  - {de: "Vielen Dank für Ihre Hilfe!", es: "¡Muchas gracias por su ayuda!", situation: "agradecer", tone: formal}
+  - {de: "Ich schicke Ihnen die Unterlagen per E-Mail.", es: "Le envío los documentos por correo.", situation: "correo formal", tone: formal}
+  - {de: "Könnten Sie mir das bitte erklären?", es: "¿Me lo podría explicar, por favor?", situation: "pedir aclaración", tone: formal}

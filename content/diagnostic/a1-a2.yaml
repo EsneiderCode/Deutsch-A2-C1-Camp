@@ -1,0 +1,202 @@
+id: a1-a2
+title: "Diagnóstico A1–A2"
+intro: >
+  28 preguntas cortas (unos 10 minutos). No uses diccionario: si no lo sabes, elige lo que te
+  suene mejor. Al final verás qué temas tienes firmes, cuáles flojean y un plan de refuerzo.
+pass_threshold: 0.75
+questions:
+  # ---------------------------------------------------------------- articles
+  - id: dq-art-01
+    skill: articles
+    prompt: "Elige el artículo correcto."
+    text: "___ Wohnung ist sehr hell."
+    options: [Der, Die, Das]
+    answer: 1
+    explanation: "Las palabras terminadas en -ung son siempre femeninas: die Wohnung."
+  - id: dq-art-02
+    skill: articles
+    prompt: "Elige el artículo correcto."
+    text: "___ Mädchen spielt im Garten."
+    options: [Der, Die, Das]
+    answer: 2
+    explanation: "-chen y -lein hacen la palabra neutra, aunque sea una chica: das Mädchen."
+  - id: dq-art-03
+    skill: articles
+    prompt: "Elige el artículo correcto."
+    text: "___ Montag habe ich frei."
+    options: [Am (an dem), An der, Ans (an das)]
+    answer: 0
+    explanation: "Días, meses y estaciones son masculinos: der Montag → am Montag."
+  - id: dq-art-04
+    skill: articles
+    prompt: "¿Cuál es el plural de «das Kind»?"
+    options: [die Kinds, die Kinder, die Kinden]
+    answer: 1
+    explanation: "Muchos neutros de una sílaba hacen el plural en -er: das Kind → die Kinder."
+  # ---------------------------------------------------------------- nominative / accusative
+  - id: dq-akk-01
+    skill: cases_nom_acc
+    prompt: "Completa."
+    text: "Ich habe ___ Hund."
+    options: [ein, einen, einem]
+    answer: 1
+    explanation: "Hund es masculino y es el objeto directo (Akkusativ): ein → einen."
+  - id: dq-akk-02
+    skill: cases_nom_acc
+    prompt: "Completa."
+    text: "Ich brauche ___ neue Jacke."
+    options: [eine, einen, einer]
+    answer: 0
+    explanation: "En acusativo solo cambia el masculino. Femenino: eine → eine."
+  - id: dq-akk-03
+    skill: cases_nom_acc
+    prompt: "¿Qué frase es correcta?"
+    options: ["Den Chef ruft mich an.", "Der Chef ruft mich an.", "Dem Chef ruft mich an."]
+    answer: 1
+    explanation: "Quien hace la acción (el sujeto) va en nominativo: der Chef."
+  - id: dq-akk-04
+    skill: cases_nom_acc
+    prompt: "Completa."
+    text: "Es gibt hier keinen ___."
+    options: [Supermarkt, Supermarkts, Supermärkten]
+    answer: 0
+    explanation: "«Es gibt» va con acusativo; el sustantivo masculino no cambia: keinen Supermarkt."
+  # ---------------------------------------------------------------- dative
+  - id: dq-dat-01
+    skill: cases_dat
+    prompt: "Completa."
+    text: "Ich helfe ___ Nachbarin."
+    options: [die, der, den]
+    answer: 1
+    explanation: "helfen siempre lleva dativo. Femenino en dativo: die → der."
+  - id: dq-dat-02
+    skill: cases_dat
+    prompt: "Completa."
+    text: "Ich gebe ___ Kollegen das Dokument."
+    options: [den, dem, der]
+    answer: 1
+    explanation: "geben: la persona que recibe va en dativo (dem Kollegen), la cosa en acusativo (das Dokument)."
+  - id: dq-dat-03
+    skill: cases_dat
+    prompt: "Completa."
+    text: "Das Essen schmeckt ___ nicht."
+    options: [mich, mir, ich]
+    answer: 1
+    explanation: "schmecken, gefallen, gehören, helfen… van con dativo: mir."
+  - id: dq-dat-04
+    skill: cases_dat
+    prompt: "Completa."
+    text: "Ich spiele mit den ___."
+    options: [Kinder, Kindern, Kindes]
+    answer: 1
+    explanation: "Dativo plural: el sustantivo añade -n si no lo tiene ya: den Kindern."
+  # ---------------------------------------------------------------- prepositions
+  - id: dq-prep-01
+    skill: prepositions
+    prompt: "Completa."
+    text: "Ich fahre ___ Arbeit."
+    options: [zu die, zur, zum]
+    answer: 1
+    explanation: "zu siempre lleva dativo. die Arbeit → zu der → zur Arbeit."
+  - id: dq-prep-02
+    skill: prepositions
+    prompt: "Completa."
+    text: "Das Buch liegt auf ___ Tisch."
+    options: [den, dem, der]
+    answer: 1
+    explanation: "¿Dónde? (posición, sin movimiento) → dativo: auf dem Tisch."
+  - id: dq-prep-03
+    skill: prepositions
+    prompt: "Completa."
+    text: "Ich lege das Buch auf ___ Tisch."
+    options: [den, dem, der]
+    answer: 0
+    explanation: "¿Adónde? (movimiento hacia un lugar) → acusativo: auf den Tisch."
+  - id: dq-prep-04
+    skill: prepositions
+    prompt: "Completa."
+    text: "Das Geschenk ist für ___."
+    options: [dir, dich, du]
+    answer: 1
+    explanation: "für siempre lleva acusativo: für dich."
+  # ---------------------------------------------------------------- separable verbs
+  - id: dq-sep-01
+    skill: separable_verbs
+    prompt: "¿Qué frase es correcta?"
+    options: ["Ich aufstehe um sechs Uhr.", "Ich stehe um sechs Uhr auf.", "Ich stehe auf um sechs Uhr."]
+    answer: 1
+    explanation: "El prefijo separable (auf-) va al final de la frase: Ich stehe … auf."
+  - id: dq-sep-02
+    skill: separable_verbs
+    prompt: "Completa en Perfekt."
+    text: "Wir haben gestern ___."
+    options: [eingekauft, geeinkauft, einkaufte]
+    answer: 0
+    explanation: "En separables, ge- va entre el prefijo y el verbo: ein-ge-kauft."
+  - id: dq-sep-03
+    skill: separable_verbs
+    prompt: "Completa."
+    text: "Kannst du mich morgen ___?"
+    options: [rufen an, anrufen, angerufen]
+    answer: 1
+    explanation: "Con un modal, el verbo va al final en infinitivo y junto: anrufen."
+  - id: dq-sep-04
+    skill: separable_verbs
+    prompt: "¿Cuál de estos verbos NO es separable?"
+    options: [ankommen, verstehen, mitbringen]
+    answer: 1
+    explanation: "ver-, be-, ent-, er-, ge-, zer-, emp-, miss- no se separan nunca: Ich verstehe."
+  # ---------------------------------------------------------------- perfekt
+  - id: dq-perf-01
+    skill: perfekt
+    prompt: "Completa."
+    text: "Ich ___ nach Berlin gefahren."
+    options: [habe, bin, war]
+    answer: 1
+    explanation: "Verbos de movimiento de un lugar a otro (fahren, gehen, fliegen) usan sein."
+  - id: dq-perf-02
+    skill: perfekt
+    prompt: "Completa."
+    text: "Hast du schon ___?"
+    options: [gegessen, geesst, essen]
+    answer: 0
+    explanation: "essen es irregular: hat gegessen."
+  - id: dq-perf-03
+    skill: perfekt
+    prompt: "¿Qué frase es correcta?"
+    options: ["Ich habe das Problem verstanden.", "Ich habe das Problem geverstanden.", "Ich bin das Problem verstanden."]
+    answer: 0
+    explanation: "Verbos con prefijo inseparable (ver-, be-…) no llevan ge-: verstanden."
+  - id: dq-perf-04
+    skill: perfekt
+    prompt: "Completa."
+    text: "Was ___ passiert?"
+    options: [hat, ist, wird]
+    answer: 1
+    explanation: "passieren usa sein en Perfekt: Was ist passiert?"
+  # ---------------------------------------------------------------- word order
+  - id: dq-wo-01
+    skill: word_order
+    prompt: "¿Qué frase es correcta?"
+    options: ["Morgen ich gehe zum Arzt.", "Morgen gehe ich zum Arzt.", "Morgen gehe zum Arzt ich."]
+    answer: 1
+    explanation: "El verbo conjugado va SIEMPRE en posición 2. Si empiezas por «Morgen», el sujeto va detrás del verbo."
+  - id: dq-wo-02
+    skill: word_order
+    prompt: "Completa."
+    text: "Ich bleibe zu Hause, weil ich krank ___."
+    options: [bin, bin ich, ich bin]
+    answer: 0
+    explanation: "En subordinadas con weil, dass, wenn… el verbo conjugado va al final: weil ich krank bin."
+  - id: dq-wo-03
+    skill: word_order
+    prompt: "¿Qué frase es correcta?"
+    options: ["Ich weiß, dass er kommt morgen.", "Ich weiß, dass er morgen kommt.", "Ich weiß, dass kommt er morgen."]
+    answer: 1
+    explanation: "dass manda el verbo al final de su frase: dass er morgen kommt."
+  - id: dq-wo-04
+    skill: word_order
+    prompt: "¿Qué frase es correcta?"
+    options: ["Ich muss heute arbeiten.", "Ich muss arbeiten heute.", "Ich arbeiten muss heute."]
+    answer: 0
+    explanation: "Con un modal: modal en posición 2, infinitivo al final (la «Satzklammer»)."

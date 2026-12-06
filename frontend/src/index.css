@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+}
+
+:root { color-scheme: dark; }
+body { min-height: 100vh; }
+
+.prose-dh h1 { font-size: 1.6rem; font-weight: 700; margin: 0 0 1rem; }
+.prose-dh h2 { font-size: 1.2rem; font-weight: 650; margin: 1.8rem 0 .6rem; color: #e4e4e7; }
+.prose-dh h3 { font-weight: 600; margin: 1.2rem 0 .4rem; }
+.prose-dh p { margin: .6rem 0; line-height: 1.7; color: #d4d4d8; }
+.prose-dh ul, .prose-dh ol { margin: .5rem 0 .5rem 1.3rem; color: #d4d4d8; }
+.prose-dh ul { list-style: disc; } .prose-dh ol { list-style: decimal; }
+.prose-dh li { margin: .25rem 0; line-height: 1.6; }
+.prose-dh strong { color: #fafafa; font-weight: 650; }
+.prose-dh em { color: #a1a1aa; }
+.prose-dh blockquote { border-left: 3px solid #f59e0b; background: #18181b; padding: .6rem 1rem; margin: 1rem 0; border-radius: .4rem; }
+.prose-dh blockquote p { margin: .2rem 0; }
+.prose-dh table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .92rem; }
+.prose-dh th, .prose-dh td { border: 1px solid #27272a; padding: .45rem .6rem; text-align: left; }
+.prose-dh th { background: #18181b; color: #e4e4e7; font-weight: 600; }
+.prose-dh code { background: #27272a; padding: .1rem .35rem; border-radius: .25rem; font-size: .9em; }
+.prose-dh del { color: #ef4444; }
+
+kbd { font-family: ui-monospace, monospace; font-size: .72rem; border: 1px solid #3f3f46; border-bottom-width: 2px; border-radius: .3rem; padding: 0 .3rem; color: #a1a1aa; }
+.word { cursor: pointer; border-radius: .2rem; transition: background .1s; }
+.word:hover { background: #27272a; }
+.word.active { background: #3f3f46; outline: 1px solid #71717a; }
+.word.studying { text-decoration: underline dotted #f59e0b; text-underline-offset: 4px; }
+.word.unknown { }
+.reading-line.speaking { background: rgba(245, 158, 11, .08); border-radius: .3rem; }
+button kbd { color: inherit; border-color: currentColor; opacity: .55; }

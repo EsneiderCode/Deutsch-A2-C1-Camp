@@ -1,0 +1,306 @@
+id: max-und-moritz-1
+title: Max und Moritz – Erster Streich
+author: Wilhelm Busch
+level: B1
+kind: original
+license: Dominio público (Wilhelm Busch, †1908)
+source_url: https://de.wikisource.org/wiki/Max_und_Moritz/Erster_Streich
+year: 1865
+description: 'La primera travesura de los dos niños más famosos de la literatura alemana: las gallinas de la viuda
+  Bolte. Verso corto con rima, perfecto para leer en voz alta.'
+notes: 'Texto de Wikisource (transcripción corregida dos veces). Único cambio: «Daß» → «Dass». Es poesía del siglo
+  XIX: hay formas antiguas (hangen = hängen, Bette = Bett, kühle = kühl) que el glosario explica.'
+verse: true
+paragraphs:
+- |-
+  Mancher gibt sich viele Müh'
+  Mit dem lieben Federvieh;
+  Einesteils der Eier wegen,
+  Welche diese Vögel legen,
+  Zweitens: weil man dann und wann
+  Einen Braten essen kann;
+  Drittens aber nimmt man auch
+  Ihre Federn zum Gebrauch
+  In die Kissen und die Pfühle,
+  Denn man liegt nicht gerne kühle. –
+- |-
+  Seht, da ist die Witwe Bolte,
+  Die das auch nicht gerne wollte.
+- |-
+  Ihrer Hühner waren drei
+  Und ein stolzer Hahn dabei. –
+- |-
+  Max und Moritz dachten nun:
+  Was ist hier jetzt wohl zu tun? –
+  – Ganz geschwinde, eins, zwei, drei,
+  Schneiden sie sich Brot entzwei,
+  In vier Teile, jedes Stück
+  Wie ein kleiner Finger dick.
+- |-
+  Diese binden sie an Fäden,
+  Übers Kreuz, ein Stück an jeden,
+  Und verlegen sie, genau
+  In den Hof der guten Frau. –
+- |-
+  Kaum hat dies der Hahn gesehen,
+  Fängt er auch schon an zu krähen:
+  Kikeriki! Kikikerikih!! –
+  Tak tak tak! – da kommen sie.
+- |-
+  Hahn und Hühner schlucken munter
+  Jedes ein Stück Brot hinunter;
+  Aber als sie sich besinnen,
+  Konnte keines recht von hinnen.
+- |-
+  In die Kreuz und in die Quer
+  Reißen sie sich hin und her,
+  Flattern auf und in die Höh',
+  Ach herrje, herrjemine!
+- |-
+  Ach, sie bleiben an dem langen
+  Dürren Ast des Baumes hangen. –
+  Und ihr Hals wird lang und länger,
+  Ihr Gesang wird bang und bänger;
+  Jedes legt noch schnell ein Ei,
+  Und dann kommt der Tod herbei. –
+- |-
+  Witwe Bolte, in der Kammer,
+  Hört im Bette diesen Jammer;
+  Ahnungsvoll tritt sie heraus:
+  Ach, was war das für ein Graus!
+- |-
+  „Fließet aus dem Aug', ihr Tränen!
+  All mein Hoffen, all mein Sehnen,
+  Meines Lebens schönster Traum
+  Hängt an diesem Apfelbaum!!“
+- |-
+  Tiefbetrübt und sorgenschwer
+  Kriegt sie jetzt das Messer her;
+  Nimmt die Toten von den Strängen,
+  Dass sie so nicht länger hängen,
+  Und mit stummem Trauerblick
+  Kehrt sie in ihr Haus zurück. –
+- |-
+  Dieses war der erste Streich,
+  Doch der zweite folgt sogleich.
+illustrations:
+- file: images/mm-002.png
+  caption: Die Witwe Bolte
+  credit: Wilhelm Busch (1865)
+  license: Dominio público
+  source_url: https://commons.wikimedia.org/wiki/File:Max_und_Moritz_(Busch)_002.png
+  after_paragraph: 1
+- file: images/mm-004.png
+  caption: Das Brot an den Fäden
+  credit: Wilhelm Busch (1865)
+  license: Dominio público
+  source_url: https://commons.wikimedia.org/wiki/File:Max_und_Moritz_(Busch)_004.png
+  after_paragraph: 4
+- file: images/mm-006.png
+  caption: Die Hühner schlucken das Brot
+  credit: Wilhelm Busch (1865)
+  license: Dominio público
+  source_url: https://commons.wikimedia.org/wiki/File:Max_und_Moritz_(Busch)_006.png
+  after_paragraph: 6
+- file: images/mm-008.png
+  caption: In die Kreuz und in die Quer
+  credit: Wilhelm Busch (1865)
+  license: Dominio público
+  source_url: https://commons.wikimedia.org/wiki/File:Max_und_Moritz_(Busch)_008.png
+  after_paragraph: 7
+- file: images/mm-010.png
+  caption: Am Ast des Apfelbaums
+  credit: Wilhelm Busch (1865)
+  license: Dominio público
+  source_url: https://commons.wikimedia.org/wiki/File:Max_und_Moritz_(Busch)_010.png
+  after_paragraph: 8
+- file: images/mm-012.png
+  caption: Witwe Bolte hört den Jammer
+  credit: Wilhelm Busch (1865)
+  license: Dominio público
+  source_url: https://commons.wikimedia.org/wiki/File:Max_und_Moritz_(Busch)_012.png
+  after_paragraph: 9
+glossary:
+- surface: Müh'
+  lemma: Mühe
+  es: esfuerzo, trabajo
+  gender: f
+  plural: Mühen
+  note: Müh' = Mühe (se quita la -e por la rima). sich Mühe geben = esforzarse.
+- surface: Federvieh
+  lemma: Federvieh
+  es: aves de corral
+  gender: n
+  plural: —
+  note: die Feder (pluma) + das Vieh (ganado).
+- surface: Eier
+  lemma: Ei
+  es: huevos
+  gender: n
+  plural: Eier
+- surface: Braten
+  lemma: Braten
+  es: asado
+  gender: m
+  plural: Braten
+- surface: Pfühle
+  lemma: Pfühl
+  es: almohadones, cojines (antiguo)
+  gender: m
+  plural: Pfühle
+  note: 'Palabra antigua; hoy: das Kissen.'
+- surface: kühle
+  lemma: kühl
+  es: fresco, frío
+  note: Forma antigua con -e para la rima.
+- surface: Witwe
+  lemma: Witwe
+  es: viuda
+  gender: f
+  plural: Witwen
+- surface: Hühner
+  lemma: Huhn
+  es: gallinas
+  gender: n
+  plural: Hühner
+- surface: Hahn
+  lemma: Hahn
+  es: gallo
+  gender: m
+  plural: Hähne
+- surface: geschwinde
+  lemma: geschwind
+  es: rápidamente
+  note: 'Antiguo; hoy: schnell.'
+- surface: entzwei
+  lemma: entzwei
+  es: en dos, partido
+- surface: Fäden
+  lemma: Faden
+  es: hilos
+  gender: m
+  plural: Fäden
+- surface: verlegen
+  lemma: verlegen
+  es: colocar, poner (en un sitio)
+  note: 'Aquí: colocar. Ojo: el adjetivo «verlegen» significa «tímido, avergonzado».'
+- surface: krähen
+  lemma: krähen
+  es: cantar (el gallo)
+- surface: schlucken
+  lemma: schlucken
+  es: tragar
+- surface: munter
+  lemma: munter
+  es: alegremente, con ganas
+- surface: besinnen
+  lemma: sich besinnen
+  es: darse cuenta, recapacitar
+- surface: hinnen
+  lemma: von hinnen
+  es: de allí (antiguo)
+  note: «Konnte keines recht von hinnen» = ninguna podía irse de allí.
+- surface: Flattern
+  lemma: flattern
+  es: aletear
+- surface: Ast
+  lemma: Ast
+  es: rama
+  gender: m
+  plural: Äste
+- surface: Dürren
+  lemma: dürr
+  es: seco
+- surface: hangen
+  lemma: hängen
+  es: quedar colgadas
+  note: hangen = forma antigua de hängen.
+- surface: bang
+  lemma: bang
+  es: angustiado, con miedo
+  note: bang und bänger = cada vez más angustiado.
+- surface: Kammer
+  lemma: Kammer
+  es: cuarto, alcoba
+  gender: f
+  plural: Kammern
+- surface: Jammer
+  lemma: Jammer
+  es: lamento, quejido
+  gender: m
+  plural: —
+- surface: Ahnungsvoll
+  lemma: ahnungsvoll
+  es: con un mal presentimiento
+- surface: Graus
+  lemma: Graus
+  es: horror
+  gender: m
+  plural: —
+- surface: Tränen
+  lemma: Träne
+  es: lágrimas
+  gender: f
+  plural: Tränen
+- surface: Sehnen
+  lemma: Sehnen
+  es: anhelo
+  gender: n
+  plural: —
+- surface: Tiefbetrübt
+  lemma: tiefbetrübt
+  es: profundamente triste
+- surface: sorgenschwer
+  lemma: sorgenschwer
+  es: cargada de preocupaciones
+- surface: Kriegt
+  lemma: kriegen
+  es: coge, saca
+  note: kriegen (coloquial) = bekommen. «etwas herkriegen» = sacar algo.
+- surface: Strängen
+  lemma: Strang
+  es: cuerdas
+  gender: m
+  plural: Stränge
+- surface: Trauerblick
+  lemma: Trauerblick
+  es: mirada de luto
+  gender: m
+  plural: Trauerblicke
+- surface: Streich
+  lemma: Streich
+  es: travesura, broma
+  gender: m
+  plural: Streiche
+- surface: sogleich
+  lemma: sogleich
+  es: enseguida (antiguo)
+questions:
+- q: ¿Por qué tiene la gente aves de corral, según el poema?
+  options:
+  - Por los huevos, la carne asada y las plumas
+  - Porque cantan bonito
+  - Para venderlas en el mercado
+  answer: 0
+  explanation: Einesteils der Eier wegen… zweitens einen Braten… drittens ihre Federn.
+- q: ¿Qué hacen Max y Moritz con el pan?
+  options:
+  - Se lo comen
+  - Lo cortan en cuatro trozos y lo atan a hilos cruzados
+  - Se lo dan a la viuda
+  answer: 1
+  explanation: Schneiden sie sich Brot entzwei, in vier Teile… Diese binden sie an Fäden, übers Kreuz.
+- q: ¿Qué les pasa a las gallinas?
+  options:
+  - Se escapan del patio
+  - Se quedan colgadas de una rama del manzano
+  - Ponen muchos huevos y se duermen
+  answer: 1
+  explanation: Sie bleiben an dem langen dürren Ast des Baumes hangen.
+- q: ¿Cómo reacciona la viuda Bolte?
+  options:
+  - Se ríe
+  - Llama a la policía
+  - Llora, corta las cuerdas y vuelve triste a casa
+  answer: 2
+  explanation: Fließet aus dem Aug', ihr Tränen! … Nimmt die Toten von den Strängen… kehrt sie in ihr Haus zurück.

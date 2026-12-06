@@ -1,0 +1,92 @@
+sources:
+  - name: "Wikisource (de) – Grimm, Kinder- und Hausmärchen (1857)"
+    url: https://de.wikisource.org/wiki/Kinder-_und_Haus-M%C3%A4rchen_Band_1_(1857)
+    levels: [B1, B2]
+    license: "Dominio público"
+    illustrated: false
+    usage: included
+    notes: "Transcripciones corregidas dos veces. Se pueden copiar y adaptar. Siguientes: Rotkäppchen, Hänsel und Gretel, Der Froschkönig."
+  - name: "Wikisource (de) – Wilhelm Busch, Max und Moritz"
+    url: https://de.wikisource.org/wiki/Max_und_Moritz
+    levels: [B1, B2]
+    license: "Dominio público (Busch †1908)"
+    illustrated: true
+    usage: included
+    notes: "Siete travesuras en verso con los dibujos originales de Busch (Wikimedia Commons)."
+  - name: "Heinrich Hoffmann – Der Struwwelpeter"
+    url: https://de.wikisource.org/wiki/Der_Struwwelpeter
+    levels: [B1]
+    license: "Dominio público (Hoffmann †1894)"
+    illustrated: true
+    usage: included
+    notes: "Previsto para la Fase 2."
+  - name: "Wikimedia Commons – ilustraciones"
+    url: https://commons.wikimedia.org/
+    levels: [A2, B1, B2, C1]
+    license: "Según cada archivo (se usa solo dominio público o CC)"
+    illustrated: true
+    usage: included
+    notes: "Ilustraciones de Busch, Ubbelohde, Hoffmann… Cada imagen guarda autor, licencia y enlace."
+  - name: "Wiktionary alemán vía kaikki.org (wiktextract)"
+    url: https://kaikki.org/dewiktionary/Deutsch/index.html
+    levels: [A2, B1, B2, C1]
+    license: "CC BY-SA 4.0 (contribuidores de Wiktionary)"
+    illustrated: false
+    usage: dictionary
+    notes: "Base del diccionario offline: artículo, plural, formas verbales y traducciones al español. Se descarga con `make dict` (≈3 GB en streaming, se guarda ≈225 MB)."
+  - name: "Projekt Gutenberg-DE"
+    url: https://www.projekt-gutenberg.org/
+    levels: [B1, B2, C1]
+    license: "Sus condiciones solo permiten uso privado"
+    illustrated: false
+    usage: link-only
+    notes: "Buen catálogo para leer en el navegador, pero no se copia al repositorio. Para incluir un texto, buscarlo en Wikisource."
+  - name: "Project Gutenberg (gutenberg.org)"
+    url: https://www.gutenberg.org/browse/languages/de
+    levels: [B1, B2, C1]
+    license: "Dominio público en EE. UU.; comprobar el autor en Alemania (70 años tras su muerte)"
+    illustrated: false
+    usage: link-only
+    notes: "Útil para descargar EPUB de clásicos e importarlos en local."
+  - name: "nachrichtenleicht.de (Deutschlandfunk)"
+    url: https://www.nachrichtenleicht.de/
+    levels: [A2, B1]
+    license: "© Deutschlandradio"
+    illustrated: false
+    usage: link-only
+    notes: "Noticias semanales en Einfache Sprache con diccionario y audio. Leer en su web; no se copian textos."
+  - name: "DW – Nicos Weg y Langsam gesprochene Nachrichten"
+    url: https://learngerman.dw.com/
+    levels: [A2, B1, B2]
+    license: "© Deutsche Welle"
+    illustrated: false
+    usage: link-only
+    notes: "Curso gratuito con vídeo (A1–B1) y noticias habladas despacio con transcripción (B1–B2)."
+  - name: "Tus propios libros (EPUB / PDF / TXT)"
+    url: https://www.gutenberg.org/
+    levels: [A2, B1, B2, C1]
+    license: "Los tuyos: se procesan en local y no se redistribuyen"
+    illustrated: false
+    usage: import
+    notes: "Se guardan en data/user_library (fuera de git). TXT en la Fase 1, EPUB/PDF en la Fase 2."
+  - name: "Hueber – Lesen & Hören"
+    url: https://www.hueber.de/
+    levels: [A2, B1, B2]
+    license: "Comercial"
+    illustrated: true
+    usage: purchase
+    notes: "Lecturas graduadas con audio (p. ej. «Ein Fall für Patrick Reich»). Muy buenas para el paso A2 → B1."
+  - name: "Klett – Leichte Lektüren für Deutsch als Fremdsprache"
+    url: https://www.klett-sprachen.de/
+    levels: [A2, B1, B2]
+    license: "Comercial"
+    illustrated: true
+    usage: purchase
+    notes: "Series de novela negra corta (Felix & Theo) por niveles, con ejercicios."
+  - name: "Cornelsen – Lextra / Hörbuch-Lektüren"
+    url: https://www.cornelsen.de/
+    levels: [A2, B1]
+    license: "Comercial"
+    illustrated: true
+    usage: purchase
+    notes: "Lecturas graduadas DaF con audio."

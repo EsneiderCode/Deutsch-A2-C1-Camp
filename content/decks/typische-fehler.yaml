@@ -1,0 +1,14 @@
+id: typische-fehler
+title: "Errores típicos de hispanohablantes"
+description: "Calcos del español que conviene desaprender cuanto antes."
+cards:
+  - {id: tf-alt, deck: errors, kind: error, front: "✗ Ich habe 30 Jahre.", back: "✓ Ich bin 30 Jahre alt. — La edad va con sein + alt."}
+  - {id: tf-hunger, deck: errors, kind: error, front: "✗ Ich bin Hunger. / Ich bin hungrig habe.", back: "✓ Ich habe Hunger. (o: Ich bin hungrig.) — Igual: Ich habe Durst / Angst / Zeit."}
+  - {id: tf-profession, deck: errors, kind: error, front: "✗ Ich bin ein Techniker.", back: "✓ Ich bin Techniker. — Profesión sin artículo."}
+  - {id: tf-gern, deck: errors, kind: error, front: "✗ Ich mag schwimmen. (me gusta nadar)", back: "✓ Ich schwimme gern. — Acción + gern. mögen se usa con sustantivos: Ich mag Kaffee."}
+  - {id: tf-wenn-als, deck: errors, kind: error, front: "✗ Wenn ich ein Kind war, … (cuando era niño)", back: "✓ Als ich ein Kind war, … — als para una sola vez en el pasado; wenn para presente/futuro o repeticiones."}
+  - {id: tf-verb2, deck: errors, kind: error, front: "✗ Heute ich arbeite bis fünf.", back: "✓ Heute arbeite ich bis fünf. — El verbo conjugado siempre en posición 2."}
+  - {id: tf-weil, deck: errors, kind: error, front: "✗ …, weil ich bin müde.", back: "✓ …, weil ich müde bin. — weil/dass/wenn mandan el verbo al final."}
+  - {id: tf-bekommen, deck: errors, kind: error, front: "¿Qué significa «bekommen»?", back: "recibir, conseguir. (No es «convertirse»: eso es werden.)"}
+  - {id: tf-kennen-wissen, deck: errors, kind: error, front: "✗ Ich weiß Berlin. / Ich kenne, dass er kommt.", back: "✓ Ich kenne Berlin. (conocer algo/alguien) · Ich weiß, dass er kommt. (saber un dato)"}
+  - {id: tf-nicht-kein, deck: errors, kind: error, front: "✗ Ich habe nicht Zeit.", back: "✓ Ich habe keine Zeit. — Sustantivo sin artículo o con ein → kein."}

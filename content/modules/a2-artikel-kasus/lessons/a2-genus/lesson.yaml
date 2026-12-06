@@ -1,0 +1,121 @@
+id: a2-genus
+title: "Der, die, das: el género"
+level: A2
+skills: [articles]
+summary: "Tres géneros, pistas por terminación y cómo se forma el plural."
+exercises:
+  - id: gen-ch-01
+    type: choice
+    prompt: "Elige el artículo."
+    text: "___ Rechnung"
+    options: [der, die, das]
+    answer: 1
+    explanation: "-ung → siempre femenino: die Rechnung (la factura)."
+  - id: gen-ch-02
+    type: choice
+    prompt: "Elige el artículo."
+    text: "___ Brötchen"
+    options: [der, die, das]
+    answer: 2
+    explanation: "-chen → siempre neutro: das Brötchen (el panecillo)."
+    option_feedback:
+      1: "Termina en -e… pero manda -chen: los diminutivos son siempre neutros."
+  - id: gen-ch-03
+    type: choice
+    prompt: "Elige el artículo."
+    text: "___ Freiheit"
+    options: [der, die, das]
+    answer: 1
+    explanation: "-heit → femenino: die Freiheit (la libertad)."
+  - id: gen-ch-04
+    type: choice
+    prompt: "Elige el artículo."
+    text: "___ Winter"
+    options: [der, die, das]
+    answer: 0
+    explanation: "Las estaciones son masculinas: der Winter, der Sommer."
+  - id: gen-ch-05
+    type: choice
+    prompt: "Elige el artículo."
+    text: "___ Dokument"
+    options: [der, die, das]
+    answer: 2
+    explanation: "-ment → neutro: das Dokument."
+  - id: gen-ch-06
+    type: choice
+    prompt: "Elige el artículo del compuesto."
+    text: "___ Haustür (das Haus + die Tür)"
+    options: [der, die, das]
+    answer: 1
+    explanation: "En los compuestos manda la última palabra: die Tür → die Haustür."
+    option_feedback:
+      2: "«das Haus» va primero, pero el género lo decide la última palabra: die Tür."
+  - id: gen-ch-07
+    type: choice
+    prompt: "¿Cuál es el plural de «die Wohnung»?"
+    options: [die Wohnunge, die Wohnungen, die Wohnungs]
+    answer: 1
+    explanation: "Casi todos los femeninos hacen el plural en -(e)n: die Wohnungen."
+  - id: gen-ch-08
+    type: choice
+    prompt: "¿Cuál es el plural de «das Haus»?"
+    options: [die Hause, die Hauses, die Häuser]
+    answer: 2
+    explanation: "Neutro corto → -er con umlaut: das Haus → die Häuser."
+  - id: gen-gap-01
+    type: gap
+    prompt: "Escribe el artículo determinado (der, die o das)."
+    text: "___ Zeitung und ___ Computer sind neu."
+    answers: [[Die], [der]]
+    hint: "-ung… y un aparato que «hace algo» terminado en -er."
+    explanation: "Zeitung → die (‑ung). Computer → der (aparatos en -er suelen ser masculinos)."
+  - id: gen-gap-02
+    type: gap
+    prompt: "Escribe el plural (con artículo)."
+    text: "das Kind → ___ (plural)"
+    answers: [[die Kinder]]
+    explanation: "Plural siempre con die. das Kind → die Kinder."
+  - id: gen-gap-03
+    type: gap
+    prompt: "Completa con «ein» o «eine»."
+    text: "Ich habe ___ Idee und ___ Plan."
+    answers: [[eine], [einen]]
+    hint: "Plan es masculino y es objeto directo… adelanto de la lección 2."
+    explanation: "die Idee → eine Idee. der Plan es objeto directo (acusativo) → einen Plan."
+  - id: gen-order-01
+    type: order
+    prompt: "Ordena la frase. El verbo conjugado va en la posición 2."
+    tokens: [Die Wohnung, ist, sehr, hell]
+    solutions: ["Die Wohnung ist sehr hell."]
+    explanation: "Sujeto (Die Wohnung) + verbo (ist) en posición 2 + el resto."
+  - id: gen-order-02
+    type: order
+    prompt: "Ordena la frase empezando por «Heute» (verbo en posición 2)."
+    tokens: [Heute, kauft, das Mädchen, ein Brötchen]
+    solutions: ["Heute kauft das Mädchen ein Brötchen."]
+    explanation: "Si la frase empieza por «Heute», el verbo sigue en posición 2 y el sujeto pasa detrás: Heute kauft das Mädchen…"
+  - id: gen-tr-01
+    type: transform
+    prompt: "Escribe la frase en plural."
+    source: "Das Kind spielt."
+    solutions: ["Die Kinder spielen."]
+    explanation: "Plural: die Kinder, y el verbo concuerda con ellos (sie spielen)."
+cards:
+  - {id: g1-wohnung, deck: vocab, kind: noun, lemma: Wohnung, gender: f, plural: Wohnungen, es: "el piso, la vivienda", example: {de: "Die Wohnung hat drei Zimmer.", es: "El piso tiene tres habitaciones."}}
+  - {id: g1-rechnung, deck: vocab, kind: noun, lemma: Rechnung, gender: f, plural: Rechnungen, es: "la factura, la cuenta", example: {de: "Die Rechnung kommt per Post.", es: "La factura llega por correo."}}
+  - {id: g1-maedchen, deck: vocab, kind: noun, lemma: Mädchen, gender: n, plural: Mädchen, es: "la chica, la niña", example: {de: "Das Mädchen heißt Lea.", es: "La niña se llama Lea."}}
+  - {id: g1-broetchen, deck: vocab, kind: noun, lemma: Brötchen, gender: n, plural: Brötchen, es: "el panecillo", example: {de: "Ich kaufe zwei Brötchen.", es: "Compro dos panecillos."}}
+  - {id: g1-sonne, deck: vocab, kind: noun, lemma: Sonne, gender: f, plural: Sonnen, es: "el sol", note: "Género distinto al español.", example: {de: "Die Sonne scheint.", es: "Brilla el sol."}}
+  - {id: g1-mond, deck: vocab, kind: noun, lemma: Mond, gender: m, plural: Monde, es: "la luna", note: "Género distinto al español."}
+  - {id: g1-problem, deck: vocab, kind: noun, lemma: Problem, gender: n, plural: Probleme, es: "el problema", example: {de: "Das ist kein Problem.", es: "No es ningún problema."}}
+  - {id: g1-haus, deck: vocab, kind: noun, lemma: Haus, gender: n, plural: Häuser, es: "la casa"}
+  - {id: g1-name, deck: vocab, kind: noun, lemma: Name, gender: m, plural: Namen, es: "el nombre", note: "Excepción: termina en -e y es masculino."}
+  - {id: g1-rule-ung, deck: grammar, kind: rule, front: "¿Qué género tienen las palabras en -ung, -heit, -keit, -schaft, -ion?", back: "Femenino (die): die Wohnung, die Freiheit, die Möglichkeit, die Freundschaft, die Information."}
+  - {id: g1-rule-chen, deck: grammar, kind: rule, front: "¿Qué género tienen los diminutivos en -chen y -lein?", back: "Neutro (das): das Mädchen, das Brötchen, das Fräulein."}
+  - {id: g1-rule-compound, deck: grammar, kind: rule, front: "¿Qué parte decide el género de un compuesto (Haustür)?", back: "La última: das Haus + die Tür → die Haustür."}
+redemittel:
+  - {de: "Wie heißt das auf Deutsch?", es: "¿Cómo se dice esto en alemán?", situation: "preguntar una palabra"}
+  - {de: "Ist das der, die oder das …?", es: "¿Es der, die o das …?", situation: "preguntar el género"}
+  - {de: "Wie ist der Plural von „Haus“?", es: "¿Cuál es el plural de «Haus»?", situation: "preguntar el plural"}
+  - {de: "Können Sie das bitte buchstabieren?", es: "¿Puede deletrearlo, por favor?", situation: "pedir aclaración", tone: formal}
+  - {de: "Entschuldigung, das habe ich nicht verstanden.", es: "Perdone, no lo he entendido.", situation: "pedir aclaración", tone: formal}

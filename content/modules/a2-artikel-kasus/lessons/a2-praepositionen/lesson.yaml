@@ -1,0 +1,138 @@
+id: a2-praepositionen
+title: "Preposiciones y su caso"
+level: A2
+skills: [prepositions]
+summary: "DOGFU (+Akk), aus-bei-mit-nach-seit-von-zu (+Dat) y las nueve dobles: ¿wo? o ¿wohin?"
+exercises:
+  - id: prep-gap-01
+    type: gap
+    prompt: "Completa con la contracción correcta (zum o zur)."
+    text: "Ich gehe morgen ___ Ärztin."
+    answers: [[zur]]
+    explanation: "zu + Dativ. die Ärztin → zu der → zur Ärztin."
+  - id: prep-gap-02
+    type: gap
+    prompt: "Completa con el artículo (dem, den, der)."
+    text: "Ich fahre mit ___ Fahrrad zur Arbeit."
+    answers: [[dem]]
+    explanation: "mit siempre lleva dativo. das Fahrrad → mit dem Fahrrad."
+  - id: prep-gap-03
+    type: gap
+    prompt: "Completa con el artículo (den, die, das)."
+    text: "Das Geschenk ist für ___ Kollegen."
+    answers: [[den]]
+    explanation: "für siempre lleva acusativo. der Kollege → für den Kollegen."
+  - id: prep-gap-04
+    type: gap
+    prompt: "¿Dónde? Completa con el artículo en dativo."
+    text: "Der Router steht in ___ Keller."
+    answers: [[dem]]
+    hint: "stehen = estar (¿wo?). También vale pensar en «im»."
+    explanation: "stehen responde a ¿wo? → dativo: in dem Keller = im Keller."
+  - id: prep-gap-05
+    type: gap
+    prompt: "¿Adónde? Completa con el artículo en acusativo."
+    text: "Ich stelle den Router in ___ Keller."
+    answers: [[den]]
+    explanation: "stellen = poner (¿wohin?) → acusativo: in den Keller."
+  - id: prep-gap-06
+    type: gap
+    prompt: "Completa con nach, zu o in."
+    text: "Am Wochenende fahre ich ___ Hamburg und dann ___ meiner Tante."
+    answers: [[nach], [zu]]
+    explanation: "nach + ciudad (nach Hamburg). zu + persona (zu meiner Tante)."
+  - id: prep-gap-07
+    type: gap
+    prompt: "Completa con seit + la forma correcta."
+    text: "Ich wohne ___ zwei ___ in Deutschland."
+    answers: [[seit], [Jahren]]
+    explanation: "seit + Dativ: zwei Jahre → seit zwei Jahren. Y en presente: Ich wohne (no «habe gewohnt»)."
+  - id: prep-ch-01
+    type: choice
+    prompt: "¿Wo o wohin? Elige."
+    text: "Die Katze springt auf ___ Tisch."
+    options: [den, dem]
+    answer: 0
+    explanation: "springen auf = movimiento hacia → ¿wohin? → acusativo: auf den Tisch."
+  - id: prep-ch-02
+    type: choice
+    prompt: "¿Wo o wohin? Elige."
+    text: "Die Katze sitzt auf ___ Tisch."
+    options: [den, dem]
+    answer: 1
+    explanation: "sitzen = estar sentado → ¿wo? → dativo: auf dem Tisch."
+  - id: prep-ch-03
+    type: choice
+    prompt: "Elige la preposición."
+    text: "Ich komme ___ Kolumbien."
+    options: [von, aus, nach]
+    answer: 1
+    explanation: "Origen (país, ciudad) → aus: Ich komme aus Kolumbien."
+    option_feedback:
+      0: "von es para personas o puntos de partida concretos (von der Arbeit). El origen es aus."
+  - id: prep-ch-04
+    type: choice
+    prompt: "Fíjate en el artículo «den» y elige la preposición que encaja."
+    text: "Wir gehen ___ den Park."
+    options: [durch, mit, zu]
+    answer: 0
+    explanation: "«den Park» es acusativo. De las tres, solo durch lleva acusativo; mit y zu llevan dativo (mit dem, zum)."
+  - id: prep-order-01
+    type: order
+    prompt: "Ordena la frase (verbo en posición 2)."
+    tokens: [Nach der Arbeit, gehe, ich, in den Supermarkt]
+    solutions: ["Nach der Arbeit gehe ich in den Supermarkt."]
+    explanation: "Complemento de tiempo en posición 1, verbo en posición 2, sujeto detrás. in den Supermarkt: ¿wohin? → Akk."
+  - id: prep-order-02
+    type: order
+    prompt: "Ordena la frase (TeKaMoLo: tiempo – causa – modo – lugar)."
+    tokens: [Ich, fahre, morgen, mit dem Bus, zum Bürgeramt]
+    solutions: ["Ich fahre morgen mit dem Bus zum Bürgeramt."]
+    explanation: "Después del verbo: tiempo (morgen) → modo (mit dem Bus) → lugar (zum Bürgeramt)."
+  - id: prep-tr-01
+    type: transform
+    prompt: "Responde a «Wo ist das Buch?» usando «liegen» y «auf … Tisch»."
+    source: "Ich lege das Buch auf den Tisch."
+    solutions: ["Das Buch liegt auf dem Tisch."]
+    explanation: "legen (wohin? Akk) → liegen (wo? Dat): auf dem Tisch."
+cards:
+  - {id: g4-rule-akk, deck: grammar, kind: rule, front: "Preposiciones que siempre llevan acusativo", back: "durch, für, gegen, ohne, um (DOGFU)"}
+  - {id: g4-rule-dat, deck: grammar, kind: rule, front: "Preposiciones que siempre llevan dativo", back: "aus, bei, mit, nach, seit, von, zu"}
+  - {id: g4-rule-wechsel, deck: grammar, kind: rule, front: "Wechselpräpositionen: ¿cuándo dativo y cuándo acusativo?", back: "Wo? (posición) → Dativ: auf dem Tisch. Wohin? (movimiento hacia) → Akkusativ: auf den Tisch."}
+  - {id: g4-rule-nach-zu, deck: grammar, kind: rule, front: "¿nach o zu?", back: "nach + ciudades/países sin artículo y nach Hause. zu + personas, tiendas, lugares: zum Arzt, zu Lisa."}
+  - id: g4-legen
+    deck: verbs
+    kind: verb
+    lemma: legen
+    es: poner (tumbado), dejar
+    verb: {praeteritum: legte, partizip2: gelegt, auxiliary: haben}
+    note: "Wohin? → Akkusativ. Su pareja «liegen» (estar) → Dativ."
+  - id: g4-liegen
+    deck: verbs
+    kind: verb
+    lemma: liegen
+    es: estar (tumbado), encontrarse
+    verb: {praeteritum: lag, partizip2: gelegen, auxiliary: haben}
+  - id: g4-stellen
+    deck: verbs
+    kind: verb
+    lemma: stellen
+    es: poner (de pie), colocar
+    verb: {praeteritum: stellte, partizip2: gestellt, auxiliary: haben}
+  - id: g4-stehen
+    deck: verbs
+    kind: verb
+    lemma: stehen
+    es: estar (de pie)
+    verb: {praeteritum: stand, partizip2: gestanden, auxiliary: haben}
+  - {id: g4-buergeramt, deck: vocab, kind: noun, lemma: Bürgeramt, gender: n, plural: Bürgerämter, es: "la oficina municipal de atención al ciudadano"}
+  - {id: g4-fahrrad, deck: vocab, kind: noun, lemma: Fahrrad, gender: n, plural: Fahrräder, es: "la bicicleta"}
+  - {id: g4-err-seit, deck: errors, kind: error, front: "✗ Ich habe seit zwei Jahren in Deutschland gewohnt.", back: "✓ Ich wohne seit zwei Jahren in Deutschland. — Con seit, si la situación continúa, se usa el presente."}
+  - {id: g4-err-en, deck: errors, kind: error, front: "✗ Ich bin in Hause.", back: "✓ Ich bin zu Hause. (Ich gehe nach Hause.)"}
+redemittel:
+  - {de: "Wie komme ich zum Bahnhof?", es: "¿Cómo llego a la estación?", situation: "pedir indicaciones"}
+  - {de: "Gehen Sie geradeaus und dann an der Ampel links.", es: "Siga recto y luego en el semáforo a la izquierda.", situation: "dar indicaciones", tone: formal}
+  - {de: "Ich komme gerade von der Arbeit.", es: "Vengo ahora mismo del trabajo.", situation: "contar"}
+  - {de: "Ich wohne seit … in Deutschland.", es: "Vivo en Alemania desde hace …", situation: "presentarse"}
+  - {de: "Stellen Sie das bitte in den Flur.", es: "Póngalo en el pasillo, por favor.", situation: "dar instrucciones", tone: formal}
+  - {de: "Wo finde ich …?", es: "¿Dónde encuentro …?", situation: "preguntar por un lugar"}

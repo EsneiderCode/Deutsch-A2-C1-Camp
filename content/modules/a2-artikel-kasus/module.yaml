@@ -1,0 +1,11 @@
+id: a2-artikel-kasus
+title: "Artículos y casos (refuerzo A1–A2)"
+level: A2
+description: >
+  La base de todo lo demás: saber si una palabra es der, die o das, y cómo cambia el artículo
+  según su función en la frase (nominativo, acusativo, dativo) y según la preposición.
+lessons:
+  - a2-genus
+  - a2-nominativ-akkusativ
+  - a2-dativ
+  - a2-praepositionen

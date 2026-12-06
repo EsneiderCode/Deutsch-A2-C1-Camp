@@ -1,0 +1,18 @@
+id: falsche-freunde
+title: "Falsos amigos (alemán–español)"
+description: "Palabras que parecen españolas pero significan otra cosa."
+cards:
+  - {id: ff-firma, deck: false_friends, kind: false_friend, lemma: die Firma, es: "la empresa", note: "La firma = die Unterschrift.", example: {de: "Ich arbeite in der Firma meines Cousins.", es: "Trabajo en la empresa de mi primo."}}
+  - {id: ff-mantel, deck: false_friends, kind: false_friend, lemma: der Mantel, es: "el abrigo", note: "El mantel = die Tischdecke."}
+  - {id: ff-konto, deck: false_friends, kind: false_friend, lemma: das Konto, es: "la cuenta (bancaria)", note: "El cuento = das Märchen."}
+  - {id: ff-termin, deck: false_friends, kind: false_friend, lemma: der Termin, es: "la cita, el plazo", note: "El término = der Begriff / das Ende."}
+  - {id: ff-rente, deck: false_friends, kind: false_friend, lemma: die Rente, es: "la pensión de jubilación", note: "La renta (ingresos) = das Einkommen; (alquiler) = die Miete."}
+  - {id: ff-gymnasium, deck: false_friends, kind: false_friend, lemma: das Gymnasium, es: "el instituto (bachillerato)", note: "El gimnasio = das Fitnessstudio / die Turnhalle."}
+  - {id: ff-karte, deck: false_friends, kind: false_friend, lemma: die Karte, es: "la tarjeta, el mapa, la entrada, la carta (menú)", note: "La carta (correo) = der Brief."}
+  - {id: ff-brief, deck: false_friends, kind: false_friend, lemma: der Brief, es: "la carta (correo)", note: "Breve = kurz."}
+  - {id: ff-mappe, deck: false_friends, kind: false_friend, lemma: die Mappe, es: "la carpeta", note: "El mapa = die Karte / der Stadtplan."}
+  - {id: ff-kantine, deck: false_friends, kind: false_friend, lemma: die Kantine, es: "el comedor de empresa", note: "La cantina (bar) = die Kneipe."}
+  - {id: ff-chef, deck: false_friends, kind: false_friend, lemma: der Chef, es: "el jefe", note: "El chef (cocinero) = der Koch / der Küchenchef."}
+  - {id: ff-rat, deck: false_friends, kind: false_friend, lemma: der Rat, es: "el consejo", note: "La rata = die Ratte."}
+  - {id: ff-praeservativ, deck: false_friends, kind: false_friend, lemma: das Präservativ, es: "el preservativo (condón)", note: "Conservante = der Konservierungsstoff."}
+  - {id: ff-konkurs, deck: false_friends, kind: false_friend, lemma: der Konkurs, es: "la quiebra (de una empresa)", note: "El concurso = der Wettbewerb."}

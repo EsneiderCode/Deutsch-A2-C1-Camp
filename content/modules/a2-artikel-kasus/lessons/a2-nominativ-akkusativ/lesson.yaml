@@ -1,0 +1,128 @@
+id: a2-nominativ-akkusativ
+title: "Nominativ y Akkusativ"
+level: A2
+skills: [cases_nom_acc]
+summary: "Sujeto y objeto directo: der → den, ein → einen, y los pronombres mich, dich, ihn."
+exercises:
+  - id: akk-gap-01
+    type: gap
+    prompt: "Completa con el artículo indeterminado (ein, eine, einen)."
+    text: "Ich brauche ___ Termin beim Arzt."
+    answers: [[einen]]
+    hint: "der Termin. ¿Es quien hace la acción o lo que necesito?"
+    explanation: "Termin es masculino y es lo que necesito (objeto directo) → Akkusativ: einen Termin."
+  - id: akk-gap-02
+    type: gap
+    prompt: "Completa con el artículo determinado."
+    text: "Siehst du ___ Bus dort?"
+    answers: [[den]]
+    explanation: "der Bus es lo que ves (objeto directo) → den Bus."
+  - id: akk-gap-03
+    type: gap
+    prompt: "Completa con el artículo determinado."
+    text: "Ich suche ___ Schlüssel und ___ Tasche."
+    answers: [[den], [die]]
+    explanation: "der Schlüssel → den Schlüssel (masculino cambia). die Tasche → die Tasche (femenino no cambia)."
+  - id: akk-gap-04
+    type: gap
+    prompt: "Completa con kein / keine / keinen."
+    text: "Hier gibt es ___ Parkplatz."
+    answers: [[keinen]]
+    explanation: "«es gibt» siempre lleva acusativo. der Parkplatz → keinen Parkplatz."
+  - id: akk-gap-05
+    type: gap
+    prompt: "Completa con el pronombre en acusativo."
+    text: "Kennst du Herrn Müller? – Ja, ich kenne ___ gut."
+    answers: [[ihn]]
+    explanation: "er → ihn en acusativo."
+  - id: akk-gap-06
+    type: gap
+    prompt: "Completa con el posesivo (mein, meine, meinen)."
+    text: "Ich besuche morgen ___ Bruder."
+    answers: [[meinen]]
+    explanation: "der Bruder, objeto directo de besuchen → meinen Bruder. Ojo: sin «a» personal."
+  - id: akk-ch-01
+    type: choice
+    prompt: "¿Quién hace la acción en esta frase?"
+    text: "Den Techniker ruft der Kunde an."
+    options: [den Techniker, der Kunde]
+    answer: 1
+    explanation: "«der» = nominativo = sujeto. El cliente llama al técnico, aunque «den Techniker» vaya primero."
+  - id: akk-ch-02
+    type: choice
+    prompt: "Elige la forma correcta."
+    text: "Das ist ___ guter Plan."
+    options: [ein, einen]
+    answer: 0
+    explanation: "Con sein no hay acusativo: Das ist ein guter Plan."
+    option_feedback:
+      1: "Con sein (ist) los dos lados van en nominativo, no hay objeto directo."
+  - id: akk-ch-03
+    type: choice
+    prompt: "Elige la forma correcta."
+    text: "Ich habe ___ Kinder."
+    options: [keine, keinen, kein]
+    answer: 0
+    explanation: "Plural en acusativo = igual que en nominativo: keine Kinder."
+  - id: akk-order-01
+    type: order
+    prompt: "Ordena la frase (verbo en posición 2)."
+    tokens: [Morgen, repariert, der Techniker, den Router]
+    solutions: ["Morgen repariert der Techniker den Router."]
+    explanation: "Morgen (pos. 1) + verbo (pos. 2) + sujeto + objeto. Los artículos te dicen quién hace qué."
+  - id: akk-order-02
+    type: order
+    prompt: "Ordena la frase empezando por el objeto directo («Den Kaffee»)."
+    tokens: [Den Kaffee, trinke, ich, ohne Zucker]
+    solutions: ["Den Kaffee trinke ich ohne Zucker."]
+    explanation: "Aunque el objeto vaya primero, el verbo sigue en posición 2. «den» indica que es el objeto."
+  - id: akk-tr-01
+    type: transform
+    prompt: "Reescribe la frase empezando por «Ich sehe …». El perro pasa a ser lo que veo."
+    source: "Der Hund ist im Park."
+    solutions: ["Ich sehe den Hund im Park.", "Ich sehe den Hund."]
+    explanation: "der Hund pasa a ser objeto directo de sehen → den Hund."
+  - id: akk-tr-02
+    type: transform
+    prompt: "Sustituye «den Chef» por un pronombre."
+    source: "Ich rufe den Chef an."
+    solutions: ["Ich rufe ihn an."]
+    explanation: "den Chef (masculino, acusativo) → ihn."
+cards:
+  - {id: g2-termin, deck: vocab, kind: noun, lemma: Termin, gender: m, plural: Termine, es: "la cita (médico, oficina)", note: "Falso amigo: no es «término».", example: {de: "Ich habe einen Termin beim Bürgeramt.", es: "Tengo una cita en el Bürgeramt."}}
+  - {id: g2-schluessel, deck: vocab, kind: noun, lemma: Schlüssel, gender: m, plural: Schlüssel, es: "la llave"}
+  - {id: g2-parkplatz, deck: vocab, kind: noun, lemma: Parkplatz, gender: m, plural: Parkplätze, es: "el aparcamiento, la plaza de parking"}
+  - {id: g2-kunde, deck: vocab, kind: noun, lemma: Kunde, gender: m, plural: Kunden, es: "el cliente", note: "En acusativo y dativo: den/dem Kunden (n-Deklination)."}
+  - {id: g2-tasche, deck: vocab, kind: noun, lemma: Tasche, gender: f, plural: Taschen, es: "el bolso, la bolsa, el bolsillo"}
+  - id: g2-brauchen
+    deck: verbs
+    kind: verb
+    lemma: brauchen
+    es: necesitar
+    verb: {praeteritum: brauchte, partizip2: gebraucht, auxiliary: haben}
+    example: {de: "Ich brauche einen Stift.", es: "Necesito un bolígrafo."}
+  - id: g2-besuchen
+    deck: verbs
+    kind: verb
+    lemma: besuchen
+    es: visitar
+    verb: {praeteritum: besuchte, partizip2: besucht, auxiliary: haben}
+    note: "Inseparable (be-): sin ge- en el Partizip."
+  - id: g2-anrufen
+    deck: verbs
+    kind: verb
+    lemma: anrufen
+    es: llamar por teléfono
+    verb: {praeteritum: rief an, partizip2: angerufen, auxiliary: haben, separable: true}
+    example: {de: "Ich rufe dich später an.", es: "Te llamo más tarde."}
+  - {id: g2-rule-akk, deck: grammar, kind: rule, front: "En Akkusativ, ¿qué artículos cambian?", back: "Solo el masculino: der → den, ein → einen, kein → keinen, mein → meinen."}
+  - {id: g2-rule-esgibt, deck: grammar, kind: rule, front: "¿Qué caso lleva «es gibt»?", back: "Acusativo: Es gibt einen Supermarkt / keinen Parkplatz."}
+  - {id: g2-rule-pron, deck: grammar, kind: rule, front: "Pronombres en acusativo de ich, du, er, wir, ihr", back: "mich, dich, ihn, uns, euch"}
+  - {id: g2-err-a-personal, deck: errors, kind: error, front: "✗ Ich sehe zu meinem Chef. (veo a mi jefe)", back: "✓ Ich sehe meinen Chef. — En alemán no hay «a personal»: el objeto directo va en acusativo sin preposición."}
+redemittel:
+  - {de: "Ich hätte gern einen Kaffee, bitte.", es: "Quisiera un café, por favor.", situation: "pedir algo", tone: formal}
+  - {de: "Ich brauche einen Termin, bitte.", es: "Necesito una cita, por favor.", situation: "pedir cita", tone: formal}
+  - {de: "Haben Sie noch einen Tisch frei?", es: "¿Le queda alguna mesa libre?", situation: "restaurante", tone: formal}
+  - {de: "Gibt es hier einen Supermarkt?", es: "¿Hay un supermercado por aquí?", situation: "preguntar por un lugar"}
+  - {de: "Ich suche meinen Schlüssel.", es: "Busco mi llave.", situation: "buscar algo"}
+  - {de: "Könnten Sie mir bitte die Rechnung schicken?", es: "¿Podría enviarme la factura, por favor?", situation: "correo formal", tone: formal}
