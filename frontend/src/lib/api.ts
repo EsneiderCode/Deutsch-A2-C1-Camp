@@ -146,6 +146,8 @@ export interface LibraryItem extends Coverage {
   license: string;
   cover: string | null;
   illustrated: boolean;
+  origin: "content" | "user";
+  parts: number;
 }
 export interface Source {
   name: string;
@@ -175,6 +177,10 @@ export interface ReaderText {
   studying: string[];
   coverage: Coverage;
   nlp_model: string;
+  part: number;
+  parts: string[];
+  origin: "content" | "user";
+  position: { part: number; paragraph: number; finished: number };
 }
 export interface Lookup {
   word: string;
@@ -205,6 +211,67 @@ export interface SrsStats {
   new: number;
   mature: number;
 }
+export interface DailyPlan {
+  date: string;
+  level: Level;
+  cards: { due: number; done: boolean };
+  drill: { lesson_id: string | null; lesson_title: string | null; reason: string | null; exercises: (Exercise & { lesson_id: string })[]; done: boolean };
+  reading: { text_id: string; title: string; level: Level; part: number; part_title: string; from: number; to: number; words: number; preview: string; done: boolean } | null;
+  minutes: number;
+  complete: boolean;
+}
+export interface History {
+  days: { day: string; total: number; kinds: Record<string, number> }[];
+  streak: number;
+  best_streak: number;
+  active_days: number;
+  totals: Record<string, number>;
+  diagnostics: { ts: string; score: number; total: number; pct: number }[];
+  srs: SrsStats;
+  writing_errors: { rule_id: string; rule: string; n: number }[];
+}
+export interface WritingTask {
+  id: string;
+  level: Level;
+  kind: string;
+  title: string;
+  situation: string;
+  points: string[];
+  min_words: number;
+  max_words: number;
+  redemittel: string[];
+  data: string | null;
+  best_score: number | null;
+}
+export interface WritingError {
+  original: string;
+  correction: string;
+  rule_id: string;
+  rule: string;
+  explanation: string;
+}
+export interface WritingResult {
+  score: number;
+  cefr_estimate: string;
+  summary: string;
+  task_fulfilment?: string;
+  errors: WritingError[];
+  corrected_text: string;
+  improved_text: string;
+  useful_phrases: string[];
+  new_cards?: CardView[];
+  submission_id?: number;
+}
+export interface ChatMsg {
+  role: "user" | "assistant";
+  content: string;
+}
+export type TutorContext =
+  | { kind: "exercise"; lesson_id: string; exercise_id: string; student_answer?: string }
+  | { kind: "writing"; task_id?: string; draft: string }
+  | { kind: "reading"; passage: string }
+  | { kind: "lesson"; lesson_id: string };
+
 export interface Settings {
   gender_colors: Record<Gender, string>;
   color_genders: boolean;
@@ -246,7 +313,7 @@ export const api = {
     ),
   submitDiagnostic: (id: string, answers: Record<string, number>) => post<DiagnosticResult>(`/api/diagnostic/${id}`, { answers }),
   library: () => req<{ texts: LibraryItem[]; sources: Source[] }>("/api/library"),
-  text: (id: string) => req<ReaderText>(`/api/library/${id}`),
+  text: (id: string, part = 0) => req<ReaderText>(`/api/library/${id}?part=${part}`),
   lookup: (p: { word: string; lemma?: string; pos?: string; sep?: string; text_id?: string }) => {
     const q = new URLSearchParams(Object.entries(p).filter(([, v]) => v) as [string, string][]);
     return req<Lookup>(`/api/lookup?${q}`);
@@ -266,6 +333,25 @@ export const api = {
     fd.append("deck", deck);
     return req<{ imported: number; skipped: number }>("/api/anki/import", { method: "POST", body: fd });
   },
+  daily: () => req<DailyPlan>("/api/daily"),
+  dailyStep: (step: "cards" | "drill" | "reading", data: Record<string, unknown> = {}) => post<DailyPlan>(`/api/daily/${step}`, { data }),
+  history: () => req<History>("/api/history"),
+  readingProgress: (body: { text_id: string; part: number; paragraph: number; finished?: boolean; daily?: boolean }) =>
+    post<{ part: number; paragraph: number; finished: number }>("/api/reading/progress", body),
+  importBook: (file: File, meta: { title: string; author: string; level: string }) => {
+    const fd = new FormData();
+    fd.append("file", file);
+    Object.entries(meta).forEach(([k, v]) => fd.append(k, v));
+    return req<{ id: string; title: string; parts: number }>("/api/library/import", { method: "POST", body: fd });
+  },
+  deleteBook: (id: string) => req<{ ok: boolean }>(`/api/library/${id}`, { method: "DELETE" }),
+  generateText: (body: { level: string; topic: string; words: string[] }) => post<{ id: string; title: string }>("/api/library/generate", body),
+  aiStatus: () => req<{ available: boolean; provider: string | null }>("/api/ai/status"),
+  aiLookup: (word: string, sentence: string) => post<Record<string, string | boolean | null>>("/api/lookup/ai", { word, sentence }),
+  writingTasks: () => req<{ tasks: WritingTask[]; ai: { available: boolean; provider: string | null }; history: { id: number; task_id: string | null; score: number | null; ts: string; preview: string }[] }>("/api/writing/tasks"),
+  correctWriting: (body: { text: string; task_id?: string; level?: string }) => post<WritingResult>("/api/writing/correct", body),
+  writingSubmission: (id: number) => req<{ id: number; task_id: string | null; text: string; ts: string; result: WritingResult }>(`/api/writing/submissions/${id}`),
+  tutor: (context: TutorContext, messages: ChatMsg[]) => post<{ reply: string }>("/api/tutor", { context, messages }),
   settings: () => req<Settings>("/api/settings"),
   saveSettings: (s: Partial<Settings>) => req<Settings>("/api/settings", { method: "PUT", body: JSON.stringify(s) }),
 };

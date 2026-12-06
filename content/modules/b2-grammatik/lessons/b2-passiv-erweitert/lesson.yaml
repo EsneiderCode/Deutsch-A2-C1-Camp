@@ -1,0 +1,72 @@
+id: b2-passiv-erweitert
+title: "Pasiva avanzada y alternativas"
+level: B2
+skills: [passive]
+summary: "Zustandspassiv, sein + zu, sich lassen, -bar y la pasiva impersonal."
+exercises:
+  - id: pas2-ch-01
+    type: choice
+    prompt: "¿Proceso o estado?"
+    text: "Die Tür ist geschlossen."
+    options: [Proceso (se está cerrando), Estado (está cerrada)]
+    answer: 1
+    explanation: "sein + Partizip II = Zustandspassiv: resultado."
+  - id: pas2-gap-01
+    type: gap
+    prompt: "Completa con «sein + zu» (dos huecos)."
+    text: "Das Formular ___ bis Montag ___ unterschreiben."
+    answers: [[ist], [zu]]
+    explanation: "sein + zu + infinitivo = muss unterschrieben werden."
+  - id: pas2-gap-02
+    type: gap
+    prompt: "Completa con «lassen» (reflexivo)."
+    text: "Das Problem ___ sich leicht lösen."
+    answers: [[lässt]]
+    explanation: "sich lassen + infinitivo = kann gelöst werden."
+  - id: pas2-gap-03
+    type: gap
+    prompt: "Forma el adjetivo en -bar."
+    text: "Den Kunden kann man telefonisch nicht erreichen. → Der Kunde ist telefonisch nicht ___."
+    answers: [[erreichbar]]
+    explanation: "erreichen → erreichbar (se puede contactar)."
+  - id: pas2-gap-04
+    type: gap
+    prompt: "Pasiva con modal en Präteritum (dos huecos)."
+    text: "Die Leitung ___ sofort repariert ___."
+    answers: [[musste], [werden]]
+    explanation: "musste + Partizip II + werden."
+  - id: pas2-tr-01
+    type: transform
+    prompt: "Reescribe con «sich lassen»."
+    source: "Der Fehler kann nicht gefunden werden."
+    solutions: ["Der Fehler lässt sich nicht finden."]
+    explanation: "kann … gefunden werden → lässt sich … finden."
+  - id: pas2-tr-02
+    type: transform
+    prompt: "Reescribe con «sein + zu»."
+    source: "Die Miete muss am Monatsanfang bezahlt werden."
+    solutions: ["Die Miete ist am Monatsanfang zu bezahlen."]
+    explanation: "muss … bezahlt werden → ist … zu bezahlen."
+  - id: pas2-tr-03
+    type: transform
+    prompt: "Pasiva impersonal: empieza por «Am Sonntag»."
+    source: "Am Sonntag arbeitet man nicht."
+    solutions: ["Am Sonntag wird nicht gearbeitet."]
+    explanation: "Pasiva impersonal: wird + Partizip II; sin «es» porque algo ocupa la posición 1."
+  - id: pas2-ch-02
+    type: choice
+    prompt: "«Die Aufgabe ist machbar» significa:"
+    options: ["La tarea está hecha.", "La tarea se puede hacer.", "La tarea hay que hacerla."]
+    answer: 1
+    explanation: "-bar = se puede."
+cards:
+  - {id: r-pas2-zustand, deck: grammar, kind: rule, front: "Vorgangspassiv vs. Zustandspassiv", back: "wird verlegt (proceso) / ist verlegt (resultado, estado)."}
+  - {id: r-pas2-ersatz, deck: grammar, kind: rule, front: "Tres alternativas a «kann/muss … werden»", back: "sein + zu + inf. (ist zu bezahlen) · sich lassen + inf. (lässt sich lösen) · -bar (lösbar)."}
+  - {id: w-machbar, deck: vocab, kind: adjective, lemma: machbar, es: "factible"}
+  - {id: w-erreichbar, deck: vocab, kind: adjective, lemma: erreichbar, es: "localizable, accesible"}
+  - {id: w-verfuegbar, deck: vocab, kind: adjective, lemma: verfügbar, es: disponible}
+redemittel:
+  - {de: "Das lässt sich bestimmt klären.", es: "Seguro que se puede aclarar.", situation: "trabajo"}
+  - {de: "Die Frist ist unbedingt einzuhalten.", es: "Es imprescindible cumplir el plazo.", situation: "texto formal", tone: formal}
+  - {de: "Ich bin ab Montag wieder erreichbar.", es: "Vuelvo a estar localizable a partir del lunes.", situation: "correo", tone: formal}
+  - {de: "Das ist durchaus machbar.", es: "Es perfectamente factible.", situation: "opinar"}

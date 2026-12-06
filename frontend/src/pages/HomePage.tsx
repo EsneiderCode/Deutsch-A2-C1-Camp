@@ -128,7 +128,7 @@ function DiagnosticSummary({ diag }: { diag: DiagnosticResult | null }) {
     <Card className="p-5">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h2 className="font-semibold">Tu diagnóstico: {diag.score}/{diag.total} ({diag.pct} %)</h2>
-        <Link to="/diagnostico" className="text-sm text-amber-400 hover:underline">Repetir</Link>
+        <span className="flex gap-3 text-sm"><Link to="/diagnostico" className="text-amber-400 hover:underline">Test A1–A2</Link><Link to="/diagnostico?test=b1-c1" className="text-amber-400 hover:underline">Test B1–C1</Link></span>
       </div>
       <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
         {diag.skills.map((s) => (

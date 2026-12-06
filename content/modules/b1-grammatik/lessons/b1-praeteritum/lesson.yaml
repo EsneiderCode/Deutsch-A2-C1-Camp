@@ -1,0 +1,74 @@
+id: b1-praeteritum
+title: "Präteritum"
+level: B1
+skills: [praeteritum]
+summary: "El pasado escrito: regulares en -te, irregulares con cambio de vocal, y cuándo usarlo."
+exercises:
+  - id: prt-gap-01
+    type: gap
+    prompt: "Completa en Präteritum (regular)."
+    text: "Der Esel ___ viele Jahre für den Müller. (arbeiten)"
+    answers: [[arbeitete]]
+    explanation: "Raíz en -t: arbeit + ete."
+  - id: prt-gap-02
+    type: gap
+    prompt: "Completa en Präteritum (irregular)."
+    text: "Die Tiere ___ ein Licht im Wald. (sehen)"
+    answers: [[sahen]]
+    explanation: "sehen → sah; plural: sahen."
+  - id: prt-gap-03
+    type: gap
+    prompt: "Completa en Präteritum."
+    text: "Gestern ___ ich keine Zeit. (haben)"
+    answers: [[hatte]]
+    explanation: "haben → hatte (también al hablar)."
+  - id: prt-gap-04
+    type: gap
+    prompt: "Completa en Präteritum (separable, dos huecos)."
+    text: "Der Zug ___ um acht Uhr ___. (ankommen)"
+    answers: [[kam], [an]]
+    explanation: "ankommen → kam … an."
+  - id: prt-ch-01
+    type: choice
+    prompt: "¿Qué infinitivo es «ging»?"
+    options: [gehen, gingen, gönnen]
+    answer: 0
+    explanation: "gehen – ging – gegangen."
+  - id: prt-ch-02
+    type: choice
+    prompt: "¿Qué infinitivo es «fand»?"
+    options: [fahren, finden, fallen]
+    answer: 1
+    explanation: "finden – fand – gefunden."
+  - id: prt-ch-03
+    type: choice
+    prompt: "Hablando con un amigo, lo más natural es:"
+    options: ["Gestern ging ich ins Kino.", "Gestern bin ich ins Kino gegangen."]
+    answer: 1
+    explanation: "Al hablar se usa el Perfekt (excepto sein, haben y modales)."
+  - id: prt-tr-01
+    type: transform
+    prompt: "Pasa a Präteritum."
+    source: "Der Hahn fliegt auf das Dach."
+    solutions: ["Der Hahn flog auf das Dach."]
+    explanation: "fliegen → flog."
+  - id: prt-tr-02
+    type: transform
+    prompt: "Pasa a Präteritum."
+    source: "Die Räuber sitzen am Tisch und essen."
+    solutions: ["Die Räuber saßen am Tisch und aßen."]
+    explanation: "sitzen → saß(en), essen → aß(en)."
+cards:
+  - {id: v-sehen, deck: verbs, kind: verb, lemma: sehen, es: ver, verb: {praeteritum: sah, partizip2: gesehen, auxiliary: haben}}
+  - {id: v-finden, deck: verbs, kind: verb, lemma: finden, es: encontrar, verb: {praeteritum: fand, partizip2: gefunden, auxiliary: haben}}
+  - {id: v-kommen, deck: verbs, kind: verb, lemma: kommen, es: venir, verb: {praeteritum: kam, partizip2: gekommen, auxiliary: sein}}
+  - {id: v-geben, deck: verbs, kind: verb, lemma: geben, es: dar, verb: {praeteritum: gab, partizip2: gegeben, auxiliary: haben}}
+  - {id: v-denken, deck: verbs, kind: verb, lemma: denken, es: pensar, verb: {praeteritum: dachte, partizip2: gedacht, auxiliary: haben, preposition: "an + Akk"}}
+  - {id: v-wissen, deck: verbs, kind: verb, lemma: wissen, es: saber, verb: {praeteritum: wusste, partizip2: gewusst, auxiliary: haben}}
+  - {id: v-fliegen, deck: verbs, kind: verb, lemma: fliegen, es: volar, verb: {praeteritum: flog, partizip2: geflogen, auxiliary: sein}}
+  - {id: r-prt-use, deck: grammar, kind: rule, front: "¿Cuándo Perfekt y cuándo Präteritum?", back: "Hablar: Perfekt. Escribir/leer (cuentos, noticias): Präteritum. sein, haben y modales: Präteritum también al hablar."}
+redemittel:
+  - {de: "Es war einmal …", es: "Érase una vez …", situation: "contar un cuento"}
+  - {de: "Ich hatte leider keine Zeit.", es: "Por desgracia no tenía tiempo.", situation: "disculparse"}
+  - {de: "Damals wohnte ich noch in Russland.", es: "Entonces todavía vivía en Rusia.", situation: "contar"}
+  - {de: "Wie war die Reise?", es: "¿Qué tal fue el viaje?", situation: "conversación"}

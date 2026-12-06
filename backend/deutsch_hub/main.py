@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import tempfile
-from datetime import date, timedelta
 from pathlib import Path
 from typing import Literal
 
@@ -12,7 +11,7 @@ from fastapi.responses import FileResponse, PlainTextResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
-from deutsch_hub import anki, cards, checking, config, db, diagnostic, reader, srs
+from deutsch_hub import ai, anki, cards, checking, config, daily, db, diagnostic, reader, srs, tutor, userlib
 from deutsch_hub.content.loader import get_content
 from deutsch_hub.content.schemas import ChoiceExercise, GapExercise, OrderExercise, TransformExercise
 
@@ -146,7 +145,10 @@ def check_exercise(lesson_id: str, exercise_id: str, body: CheckIn):
         res = checking.check_gap(a if isinstance(a, list) else [str(a)], ex.answers)
     elif isinstance(ex, ChoiceExercise):
         perm = diagnostic.permutation(ex)
-        shown = int(a) if not isinstance(a, list) else -1
+        try:
+            shown = int(a) if not isinstance(a, list) else -1
+        except (TypeError, ValueError):
+            shown = -1
         res = checking.check_choice(perm[shown] if 0 <= shown < len(perm) else -1, ex.answer, ex.options, ex.option_feedback)
     elif isinstance(ex, OrderExercise):
         sentence = " ".join(a) if isinstance(a, list) else str(a)
@@ -235,13 +237,81 @@ def _sources():
 
 
 @app.get("/api/library/{text_id}")
-def library_text(text_id: str):
-    return reader.text_payload(text_id) or _404("Texto")
+def library_text(text_id: str, part: int = 0):
+    return reader.text_payload(text_id, part) or _404("Texto")
+
+
+class ProgressIn(BaseModel):
+    text_id: str
+    part: int = 0
+    paragraph: int = 0
+    finished: bool = False
+    daily: bool = False
+
+
+@app.post("/api/reading/progress")
+def reading_progress(body: ProgressIn):
+    if not reader.get_doc(body.text_id):
+        _404("Texto")
+    reader.set_reading_position(body.text_id, body.part, body.paragraph, body.finished)
+    db.log_activity("reading")
+    if body.daily:
+        daily.mark_step("reading", {"text_id": body.text_id, "part": body.part, "paragraph": body.paragraph})
+    return reader.reading_position(body.text_id)
+
+
+@app.post("/api/library/import")
+async def library_import(
+    file: UploadFile = File(...), title: str = Form(""), author: str = Form(""), level: str = Form("B1")
+):
+    if level not in ("A1", "A2", "B1", "B2", "C1"):
+        raise HTTPException(400, "nivel desconocido")
+    blob = await file.read()
+    try:
+        book = userlib.import_file(file.filename or "libro.txt", blob, title or None, author or None, level)
+    except Exception as e:  # malformed files: explain instead of 500
+        raise HTTPException(400, f"No pude importar el archivo: {e}") from e
+    return {"id": book["id"], "title": book["title"], "parts": len(book["parts"])}
+
+
+@app.delete("/api/library/{text_id}")
+def library_delete(text_id: str):
+    if not userlib.delete_book(text_id):
+        raise HTTPException(400, "Solo se pueden borrar libros importados o generados")
+    return {"ok": True}
+
+
+class GenerateIn(BaseModel):
+    level: Literal["A2", "B1", "B2", "C1"]
+    topic: str
+    words: list[str] = []
+
+
+@app.post("/api/library/generate")
+def library_generate(body: GenerateIn):
+    try:
+        book = tutor.generate_text(body.level, body.topic, body.words)
+    except ai.AIError as e:
+        raise HTTPException(503, str(e)) from e
+    return {"id": book["id"], "title": book["title"]}
 
 
 @app.get("/api/lookup")
 def lookup(word: str, lemma: str | None = None, pos: str | None = None, sep: str | None = None, text_id: str | None = None):
     return reader.lookup(word, lemma, pos, sep, text_id)
+
+
+class AiLookupIn(BaseModel):
+    word: str
+    sentence: str
+
+
+@app.post("/api/lookup/ai")
+def lookup_ai(body: AiLookupIn):
+    try:
+        return tutor.ai_lookup(body.word, body.sentence)
+    except ai.AIError as e:
+        raise HTTPException(503, str(e)) from e
 
 
 class WordStatusIn(BaseModel):
@@ -416,17 +486,83 @@ async def anki_import(file: UploadFile = File(...), deck: str = Form("vocab")):
     return {"imported": n, "skipped": len(pairs) - n}
 
 
+# --------------------------------------------------------------------------- daily, history, AI
+@app.get("/api/daily")
+def daily_plan():
+    return daily.plan()
+
+
+class StepIn(BaseModel):
+    data: dict = {}
+
+
+@app.post("/api/daily/{step}")
+def daily_step(step: Literal["cards", "drill", "reading"], body: StepIn | None = None):
+    daily.mark_step(step, (body.data if body else {}))
+    return daily.plan()
+
+
+@app.get("/api/history")
+def history():
+    return {**daily.history(), "writing_errors": tutor.error_stats()}
+
+
+@app.get("/api/ai/status")
+def ai_status():
+    return ai.status()
+
+
+@app.get("/api/writing/tasks")
+def writing_tasks():
+    done = {r["task_id"]: r["score"] for r in db.get_conn().execute(
+        "SELECT task_id, MAX(score) AS score FROM writing_submissions GROUP BY task_id").fetchall()}
+    order = {"A1": 0, "A2": 1, "B1": 2, "B2": 3, "C1": 4}
+    tasks = sorted(get_content().writing.values(), key=lambda t: (order[t.level], t.id))
+    return {"tasks": [{**t.model_dump(), "best_score": done.get(t.id)} for t in tasks], "ai": ai.status(), "history": tutor.writing_history()}
+
+
+class WritingIn(BaseModel):
+    text: str
+    task_id: str | None = None
+    level: Literal["A2", "B1", "B2", "C1"] | None = None
+
+
+@app.post("/api/writing/correct")
+def writing_correct(body: WritingIn):
+    if len(body.text.split()) < 5:
+        raise HTTPException(400, "Escribe al menos unas frases.")
+    if body.task_id and body.task_id not in get_content().writing:
+        _404("Tarea")
+    try:
+        return tutor.correct_writing(body.text, body.task_id, body.level)
+    except ai.AIError as e:
+        raise HTTPException(503, str(e)) from e
+
+
+@app.get("/api/writing/submissions/{sub_id}")
+def writing_submission(sub_id: int):
+    return tutor.writing_submission(sub_id) or _404("Corrección")
+
+
+class TutorIn(BaseModel):
+    context: dict
+    messages: list[dict]
+
+
+@app.post("/api/tutor")
+def tutor_chat(body: TutorIn):
+    try:
+        return {"reply": tutor.tutor_reply(body.context, body.messages)}
+    except ai.AIError as e:
+        raise HTTPException(503, str(e)) from e
+
+
 # --------------------------------------------------------------------------- stats & settings
 @app.get("/api/stats")
 def stats():
     conn = db.get_conn()
     days = {r["day"] for r in conn.execute("SELECT DISTINCT day FROM activity").fetchall()}
-    streak, d = 0, date.today()
-    if d.isoformat() not in days:
-        d -= timedelta(days=1)
-    while d.isoformat() in days:
-        streak += 1
-        d -= timedelta(days=1)
+    streak = daily.streak(days)
     heat = conn.execute("SELECT day, SUM(count) AS n FROM activity GROUP BY day ORDER BY day DESC LIMIT 120").fetchall()
     return {"srs": srs.stats(), "streak": streak, "activity": [dict(r) for r in heat]}
 

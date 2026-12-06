@@ -13,6 +13,8 @@ dependencies = [
     "zstandard>=0.22",
     "spacy>=3.8,<3.9",
     "de_core_news_sm @ https://github.com/explosion/spacy-models/releases/download/de_core_news_sm-3.8.0/de_core_news_sm-3.8.0-py3-none-any.whl",
+    "pypdf>=7.2.0",
+    "httpx>=0.29.0",
 ]
 
 [dependency-groups]

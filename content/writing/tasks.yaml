@@ -1,0 +1,100 @@
+tasks:
+  # ------------------------------------------------------------------ A2
+  - id: w-a2-krankmeldung
+    level: A2
+    kind: email_formal
+    title: "Te pones enfermo: escribe a tu jefe"
+    situation: "Hoy estás enfermo y no puedes ir a trabajar. Escribe un correo corto a tu jefe, el señor Wagner."
+    points:
+      - "Sagen Sie, dass Sie krank sind."
+      - "Wie lange bleiben Sie wahrscheinlich zu Hause?"
+      - "Was passiert mit dem Termin beim Kunden heute?"
+      - "Wann schicken Sie die Krankmeldung (AU)?"
+    min_words: 40
+    max_words: 80
+    redemittel: ["Sehr geehrter Herr Wagner,", "leider kann ich heute nicht zur Arbeit kommen, weil …", "Die Krankmeldung schicke ich Ihnen …", "Mit freundlichen Grüßen"]
+  - id: w-a2-einladung
+    level: A2
+    kind: email_informal
+    title: "Invita a un compañero a tu cumpleaños"
+    situation: "El sábado celebras tu cumpleaños en casa. Escribe un mensaje a tu compañero Jonas."
+    points: ["Wann und wo ist die Party?", "Was gibt es zu essen und zu trinken?", "Was soll Jonas mitbringen?", "Wie kommt er zu dir?"]
+    min_words: 40
+    max_words: 80
+    redemittel: ["Hallo Jonas,", "ich möchte dich zu meiner Geburtstagsparty einladen.", "Kannst du … mitbringen?", "Liebe Grüße"]
+  - id: w-a2-wochenende
+    level: A2
+    kind: message
+    title: "Cuenta tu fin de semana (Perfekt)"
+    situation: "Una amiga de tu curso de alemán te pregunta qué hiciste el fin de semana. Contéstale en Perfekt."
+    points: ["Was haben Sie am Samstag gemacht?", "Was haben Sie am Sonntag gemacht?", "Mit wem waren Sie zusammen?", "Wie hat es Ihnen gefallen?"]
+    min_words: 50
+    max_words: 90
+    redemittel: ["Am Samstag bin ich … gefahren.", "Danach habe ich … gemacht.", "Es hat mir sehr gut gefallen, weil …"]
+  # ------------------------------------------------------------------ B1
+  - id: w-b1-beschwerde-vermieter
+    level: B1
+    kind: complaint
+    title: "Queja al casero: la calefacción no funciona"
+    situation: "Desde hace una semana la calefacción de tu piso no funciona. Ya llamaste dos veces a la administración (Hausverwaltung). Escribe una queja formal."
+    points: ["Beschreiben Sie das Problem.", "Was haben Sie schon unternommen?", "Welche Folgen hat das für Sie?", "Was erwarten Sie bis wann?"]
+    min_words: 100
+    max_words: 150
+    redemittel: ["Sehr geehrte Damen und Herren,", "ich wende mich an Sie, weil …", "Leider ist bis heute nichts passiert.", "Ich bitte Sie, das Problem bis spätestens … zu beheben.", "Andernfalls sehe ich mich gezwungen, die Miete zu mindern."]
+  - id: w-b1-meinung-homeoffice
+    level: B1
+    kind: opinion
+    title: "Opina en un foro: ¿trabajar desde casa?"
+    situation: "En un foro se discute si el teletrabajo es mejor que trabajar en la oficina. Escribe tu opinión (Goethe B1, Schreiben Teil 2)."
+    points: ["Ihre Meinung zum Thema", "Vorteile", "Nachteile", "Eigene Erfahrung (z. B. in Ihrem Beruf)"]
+    min_words: 80
+    max_words: 120
+    redemittel: ["Meiner Meinung nach …", "Ein großer Vorteil ist, dass …", "Andererseits …", "Ich persönlich habe die Erfahrung gemacht, dass …", "Zusammenfassend kann man sagen, …"]
+  - id: w-b1-termin-verschieben
+    level: B1
+    kind: email_formal
+    title: "Cambiar una cita en el Bürgeramt"
+    situation: "Tienes cita en el Bürgeramt el jueves, pero ese día tienes una instalación urgente en el trabajo. Escribe para cambiarla."
+    points: ["Grund für das Schreiben", "Warum können Sie nicht kommen?", "Neuer Terminvorschlag", "Bitte um Bestätigung"]
+    min_words: 60
+    max_words: 100
+    redemittel: ["Ich habe am … einen Termin bei Ihnen.", "Leider kann ich diesen Termin nicht wahrnehmen, da …", "Wäre es möglich, den Termin auf … zu verschieben?", "Ich würde mich über eine kurze Bestätigung freuen."]
+  # ------------------------------------------------------------------ B2
+  - id: w-b2-grafik-internet
+    level: B2
+    kind: graph
+    title: "Describe un gráfico: conexión de fibra en hogares"
+    situation: "Describe el gráfico y compáralo con la situación en tu país (telc B2 / Goethe B2)."
+    data: "Anteil der Haushalte mit Glasfaseranschluss (FTTH/B) in Deutschland: 2019: 7 %; 2021: 15 %; 2023: 25 %; 2025: 38 %. Spanien 2025: 85 %. Quelle: fiktive Daten zum Üben."
+    points: ["Thema und Quelle der Grafik", "Wichtigste Entwicklungen", "Vergleich mit Spanien oder Ihrem Heimatland", "Mögliche Gründe", "Ihre Prognose"]
+    min_words: 150
+    max_words: 220
+    redemittel: ["Die Grafik zeigt, wie sich … entwickelt hat.", "Die Daten stammen von …", "Der Anteil ist von … auf … gestiegen.", "Im Vergleich zu … liegt Deutschland deutlich zurück.", "Dies lässt sich unter anderem darauf zurückführen, dass …"]
+  - id: w-b2-forum-weiterbildung
+    level: B2
+    kind: opinion
+    title: "Argumenta: ¿debe pagar la empresa la formación?"
+    situation: "Comentario en un foro de una revista: «Weiterbildung ist Privatsache – Arbeitgeber sollten sie nicht bezahlen.» Argumenta a favor y en contra y da tu postura."
+    points: ["Einleitung zum Thema", "Argumente dafür", "Argumente dagegen", "Ihre begründete Meinung", "Schluss"]
+    min_words: 180
+    max_words: 250
+    redemittel: ["Immer häufiger wird diskutiert, ob …", "Befürworter argumentieren, dass …", "Dem lässt sich entgegenhalten, dass …", "Ausschlaggebend ist für mich …", "Alles in allem bin ich der Ansicht, dass …"]
+  # ------------------------------------------------------------------ C1
+  - id: w-c1-eroerterung-ki
+    level: C1
+    kind: essay
+    title: "Erörterung: la IA en el aprendizaje de idiomas"
+    situation: "Escribe un texto argumentativo (Erörterung) sobre la tesis: «Künstliche Intelligenz macht menschliche Sprachlehrkräfte überflüssig.»"
+    points: ["Einleitung mit Hinführung zum Thema", "Mindestens drei Argumente mit Beispielen", "Gegenargumente und ihre Entkräftung", "Abwägendes Fazit"]
+    min_words: 250
+    max_words: 350
+    redemittel: ["Angesichts der rasanten Entwicklung … stellt sich die Frage, ob …", "Für diese These spricht in erster Linie, dass …", "Nicht von der Hand zu weisen ist allerdings, dass …", "Wägt man die Argumente gegeneinander ab, …", "Daraus folgt, dass …"]
+  - id: w-c1-stellungnahme-arbeitszeit
+    level: C1
+    kind: essay
+    title: "Toma de postura: semana laboral de cuatro días"
+    situation: "Tu empresa estudia introducir la semana de cuatro días. El comité de empresa pide una Stellungnahme por escrito a los empleados."
+    points: ["Ausgangslage kurz darstellen", "Chancen für Beschäftigte und Betrieb", "Risiken, z. B. im Kundendienst und bei Installationen", "Konkrete Empfehlung mit Bedingungen"]
+    min_words: 220
+    max_words: 320
+    redemittel: ["Im Folgenden nehme ich Stellung zu …", "Zweifellos bietet … die Chance, …", "Kritisch zu betrachten ist jedoch …", "Unter der Voraussetzung, dass …, befürworte ich …"]

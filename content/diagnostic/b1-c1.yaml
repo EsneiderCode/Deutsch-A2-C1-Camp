@@ -1,0 +1,31 @@
+id: b1-c1
+title: "Test de nivel B1–C1"
+intro: >
+  24 preguntas de dificultad creciente (unos 10 minutos) para saber qué partes de B1, B2 y C1 ya dominas.
+  Hazlo cuando el diagnóstico A1–A2 te salga bien. Al final tendrás un plan con las lecciones que te faltan.
+pass_threshold: 0.75
+questions:
+  - {id: dq2-adj-01, skill: adjective_endings, prompt: "Completa.", text: "Ich suche eine günstig___ Wohnung.", options: [e, en, er], answer: 0, explanation: "eine + femenino acusativo → -e: eine günstige Wohnung."}
+  - {id: dq2-adj-02, skill: adjective_endings, prompt: "Completa.", text: "Mit dem neu___ Router ist das Internet schneller.", options: [e, en, em], answer: 1, explanation: "Dativo tras artículo → -en."}
+  - {id: dq2-rel-01, skill: relative_clauses, prompt: "Completa.", text: "Das ist die Kollegin, mit ___ ich das Projekt mache.", options: [die, der, denen], answer: 1, explanation: "mit + Dativ femenino → der."}
+  - {id: dq2-rel-02, skill: relative_clauses, prompt: "Completa.", text: "Die Kunden, ___ wir geholfen haben, waren zufrieden.", options: [die, denen, deren], answer: 1, explanation: "helfen + Dativ plural → denen."}
+  - {id: dq2-ns-01, skill: subordinate_clauses, prompt: "Completa.", text: "___ ich Kind war, wohnte ich in Kolumbien.", options: [Wenn, Als, Wann], answer: 1, explanation: "Una vez en el pasado → als."}
+  - {id: dq2-ns-02, skill: subordinate_clauses, prompt: "¿Qué frase es correcta?", options: ["Ich spare, um ein Auto zu kaufen.", "Ich spare, damit ein Auto zu kaufen.", "Ich spare, um ich ein Auto kaufe."], answer: 0, explanation: "Mismo sujeto → um … zu + infinitivo."}
+  - {id: dq2-k2-01, skill: konjunktiv2, prompt: "Completa.", text: "Wenn ich mehr Zeit ___, würde ich öfter lesen.", options: [habe, hätte, hatte], answer: 1, explanation: "Hipótesis irreal: hätte."}
+  - {id: dq2-k2-02, skill: konjunktiv2, prompt: "Completa.", text: "Wenn ich das gewusst hätte, ___ ich nicht gekommen.", options: [hätte, wäre, würde], answer: 1, explanation: "kommen → sein: wäre gekommen."}
+  - {id: dq2-pas-01, skill: passive, prompt: "Completa.", text: "Der Anschluss ___ morgen freigeschaltet.", options: [wird, ist, hat], answer: 0, explanation: "Pasiva de proceso: wird + Partizip II."}
+  - {id: dq2-pas-02, skill: passive, prompt: "Completa.", text: "Das Paket ist gestern geliefert ___.", options: [geworden, worden, werden], answer: 1, explanation: "Perfekt pasivo: ist … worden."}
+  - {id: dq2-prt-01, skill: praeteritum, prompt: "¿Cuál es el infinitivo de «fand»?", options: [fahren, finden, fallen], answer: 1, explanation: "finden – fand – gefunden."}
+  - {id: dq2-prt-02, skill: praeteritum, prompt: "Completa en Präteritum.", text: "Gestern ___ ich keine Zeit.", options: [habe, hatte, hätte], answer: 1, explanation: "haben → hatte."}
+  - {id: dq2-vp-01, skill: verbs_prepositions, prompt: "Completa.", text: "Ich interessiere mich sehr ___ Technik.", options: [an, für, über], answer: 1, explanation: "sich interessieren für."}
+  - {id: dq2-vp-02, skill: verbs_prepositions, prompt: "Completa.", text: "___ wartest du? – Auf den Bus.", options: [Worauf, Auf was, Wofür], answer: 0, explanation: "warten auf → worauf."}
+  - {id: dq2-kon-01, skill: connectors, prompt: "¿Qué frase es correcta?", options: ["Ich war müde, deshalb ich bin gegangen.", "Ich war müde, deshalb bin ich gegangen.", "Ich war müde, deshalb gegangen bin ich."], answer: 1, explanation: "deshalb es adverbio: verbo justo después."}
+  - {id: dq2-kon-02, skill: connectors, prompt: "Completa.", text: "Ich habe ___ Zeit noch Geld.", options: [entweder, weder, sowohl], answer: 1, explanation: "weder … noch = ni … ni."}
+  - {id: dq2-nom-01, skill: nominalization, prompt: "Completa.", text: "Wegen ___ Streiks fallen die Züge aus.", options: [dem, des, den], answer: 1, explanation: "wegen + Genitivo: des Streiks."}
+  - {id: dq2-nom-02, skill: nominalization, prompt: "¿Qué equivale a «nachdem er angekommen war»?", options: ["nach seiner Ankunft", "vor seiner Ankunft", "wegen seiner Ankunft"], answer: 0, explanation: "nachdem → nach + sustantivo."}
+  - {id: dq2-k1-01, skill: konjunktiv1, prompt: "En una noticia: «Der Sprecher sagte, die Störung ___ behoben.»", options: [ist, sei, wäre], answer: 1, explanation: "Estilo indirecto escrito: Konjunktiv I → sei."}
+  - {id: dq2-k1-02, skill: konjunktiv1, prompt: "Estilo indirecto: «Ich komme morgen.» → Er sagte, er ___ morgen.", options: [kommt, komme, kam], answer: 1, explanation: "Konjunktiv I: er komme."}
+  - {id: dq2-pa-01, skill: participle_attributes, prompt: "«die gestiegenen Preise» significa:", options: ["los precios que suben", "los precios que han subido", "los precios que hay que subir"], answer: 1, explanation: "Partizip II = acción terminada."}
+  - {id: dq2-pa-02, skill: participle_attributes, prompt: "«die zu erledigenden Aufgaben» son:", options: ["tareas ya hechas", "tareas que hay que hacer", "tareas que se están haciendo"], answer: 1, explanation: "zu + Partizip I = obligación."}
+  - {id: dq2-fvg-01, skill: funktionsverbgefuege, prompt: "Completa.", text: "Wir müssen bald eine Entscheidung ___.", options: [machen, treffen, nehmen], answer: 1, explanation: "eine Entscheidung treffen."}
+  - {id: dq2-ms-01, skill: modal_subjective, prompt: "«Er soll sehr reich sein» significa:", options: ["Debe ser rico (obligación).", "Dicen que es muy rico.", "Quiere ser rico."], answer: 1, explanation: "sollen subjetivo = lo dicen otros."}

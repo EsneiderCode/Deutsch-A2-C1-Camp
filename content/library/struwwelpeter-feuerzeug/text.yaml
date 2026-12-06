@@ -1,0 +1,187 @@
+id: struwwelpeter-feuerzeug
+title: Die gar traurige Geschichte mit dem Feuerzeug
+author: Heinrich Hoffmann (Der Struwwelpeter)
+level: B1
+kind: original
+license: Dominio público (Heinrich Hoffmann, †1894)
+source_url: https://de.wikisource.org/wiki/Der_Struwwelpeter/Die_gar_traurige_Geschichte_mit_dem_Feuerzeug
+year: 1845
+description: Paulinchen se queda sola en casa y juega con cerillas, aunque los gatos le avisan. Un clásico (muy
+  negro) del libro infantil alemán más famoso del siglo XIX.
+notes: 'Texto de Wikisource; solo se ha modernizado ß → ss donde corresponde (muß → muss, laß → lass, faßt → fasst).
+  Verso con estribillo: ideal para leer en voz alta.'
+verse: true
+paragraphs:
+- |-
+  Paulinchen war allein zu Haus,
+  Die Eltern waren beide aus.
+  Als sie nun durch das Zimmer sprang
+  Mit leichtem Mut und Sing und Sang,
+  Da sah sie plötzlich vor sich stehn
+  Ein Feuerzeug, nett anzusehn.
+  „Ei,“ sprach sie, „ei, wie schön und fein!
+  Das muss ein trefflich Spielzeug sein.
+  Ich zünde mir ein Hölzchen an,
+  Wie’s oft die Mutter hat getan.“
+- |-
+  Und Minz und Maunz, die Katzen,
+  Erheben ihre Tatzen.
+  Sie drohen mit den Pfoten:
+  „Der Vater hat’s verboten!
+  Miau! Mio! Miau! Mio!
+  Lass stehn! Sonst brennst du lichterloh!“
+- |-
+  Paulinchen hört die Katzen nicht!
+  Das Hölzchen brennt gar hell und licht,
+  Das flackert lustig, knistert laut,
+  Grad wie ihr’s auf dem Bilde schaut.
+  Paulinchen aber freut sich sehr
+  Und sprang im Zimmer hin und her.
+- |-
+  Doch Minz und Maunz, die Katzen,
+  Erheben ihre Tatzen.
+  Sie drohen mit den Pfoten:
+  „Die Mutter hat’s verboten!
+  Miau! Mio! Miau! Mio!
+  Wirf’s weg! Sonst brennst du lichterloh!“
+- |-
+  Doch weh! Die Flamme fasst das Kleid,
+  Die Schürze brennt; es leuchtet weit.
+  Es brennt die Hand, es brennt das Haar,
+  Es brennt das ganze Kind sogar.
+- |-
+  Und Minz und Maunz, die schreien
+  Gar jämmerlich zu zweien :
+  „Herbei! Herbei! Wer hilft geschwind?
+  Im Feuer steht das ganze Kind!
+  Miau! Mio! Miau! Mio!
+  Zu Hilf’! Das Kind brennt lichterloh!“
+- |-
+  Verbrannt ist alles ganz und gar,
+  Das arme Kind mit Haut und Haar;
+  Ein Häuflein Asche bleibt allein
+  Und beide Schuh’, so hübsch und fein.
+- |-
+  Und Minz und Maunz, die kleinen,
+  die sitzen da und weinen:
+  "Miau! Mio! Miau! Mio!
+  Wo sind die armen Eltern? Wo?"
+  Und ihre Tränen fließen
+  Wie’s Bächlein auf den Wiesen.
+illustrations:
+- file: images/struwwel-07.jpg
+  caption: Paulinchen und das Feuerzeug
+  credit: Heinrich Hoffmann (1845)
+  license: Dominio público
+  source_url: https://commons.wikimedia.org/wiki/File:H_Hoffmann_Struwwel_07.jpg
+  after_paragraph: 0
+  download_url: https://upload.wikimedia.org/wikipedia/commons/1/1b/H_Hoffmann_Struwwel_07.jpg
+- file: images/struwwel-08.jpg
+  caption: Minz und Maunz weinen
+  credit: Heinrich Hoffmann (1845)
+  license: Dominio público
+  source_url: https://commons.wikimedia.org/wiki/File:H_Hoffmann_Struwwel_08.jpg
+  after_paragraph: 6
+  download_url: https://upload.wikimedia.org/wikipedia/commons/e/ec/H_Hoffmann_Struwwel_08.jpg
+glossary:
+- surface: Feuerzeug
+  lemma: Feuerzeug
+  es: 'aquí: caja de cerillas / encendedor'
+  gender: n
+  plural: Feuerzeuge
+- surface: aus
+  lemma: aus sein
+  es: haber salido (de casa)
+  note: Die Eltern waren aus = los padres habían salido.
+- surface: Mut
+  lemma: Mut
+  es: ánimo
+  gender: m
+  plural: —
+  note: Aquí «mit leichtem Mut» = despreocupada.
+- surface: trefflich
+  lemma: trefflich
+  es: excelente (antiguo)
+- surface: Hölzchen
+  lemma: Hölzchen
+  es: 'palito; aquí: cerilla'
+  gender: n
+  plural: Hölzchen
+- surface: Tatzen
+  lemma: Tatze
+  es: zarpas
+  gender: f
+  plural: Tatzen
+- surface: Pfoten
+  lemma: Pfote
+  es: patas
+  gender: f
+  plural: Pfoten
+- surface: drohen
+  lemma: drohen
+  es: amenazar, advertir
+- surface: verboten
+  lemma: verbieten
+  es: prohibido
+  note: verbieten – verbot – hat verboten.
+- surface: lichterloh
+  lemma: lichterloh
+  es: en llamas
+- surface: flackert
+  lemma: flackern
+  es: parpadea (la llama)
+- surface: knistert
+  lemma: knistern
+  es: crepita
+- surface: Schürze
+  lemma: Schürze
+  es: delantal
+  gender: f
+  plural: Schürzen
+- surface: jämmerlich
+  lemma: jämmerlich
+  es: lastimosamente
+- surface: geschwind
+  lemma: geschwind
+  es: rápido (antiguo)
+- surface: Häuflein
+  lemma: Häuflein
+  es: montoncito
+  gender: n
+  plural: Häuflein
+- surface: Asche
+  lemma: Asche
+  es: ceniza
+  gender: f
+  plural: —
+- surface: Bächlein
+  lemma: Bächlein
+  es: arroyuelo
+  gender: n
+  plural: Bächlein
+- surface: Wiesen
+  lemma: Wiese
+  es: prados
+  gender: f
+  plural: Wiesen
+questions:
+- q: ¿Dónde están los padres de Paulinchen?
+  options:
+  - En la cocina
+  - Han salido
+  - Durmiendo
+  answer: 1
+  explanation: Die Eltern waren beide aus.
+- q: ¿Quiénes avisan a Paulinchen?
+  options:
+  - Su madre
+  - Los vecinos
+  - Las gatas Minz y Maunz
+  answer: 2
+- q: ¿Qué queda al final?
+  options:
+  - Un montoncito de ceniza y los zapatos
+  - Nada
+  - El Feuerzeug
+  answer: 0
+  explanation: Ein Häuflein Asche bleibt allein und beide Schuh'.

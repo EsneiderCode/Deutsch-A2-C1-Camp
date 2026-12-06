@@ -1,0 +1,126 @@
+id: rotkaeppchen-a2
+title: Rotkäppchen (leicht)
+author: Nach den Brüdern Grimm · adaptación de Deutsch Hub
+level: A2
+kind: adapted
+license: CC0 1.0 (adaptación propia de un texto de dominio público)
+source_url: https://de.wikisource.org/wiki/Rothkäppchen_(1857)
+year: 2026
+description: 'Caperucita Roja contada en alemán A2: presente, Perfekt y diálogos cortos.'
+paragraphs:
+- Es war einmal ein kleines Mädchen. Alle mochten es, aber am meisten liebte es die Großmutter. Sie schenkte dem
+  Mädchen eine rote Mütze, und das Mädchen trug sie jeden Tag. Deshalb nannten es alle nur „Rotkäppchen“.
+- 'Eines Tages sagt die Mutter: „Rotkäppchen, die Großmutter ist krank. Bring ihr bitte Kuchen und Wein. Aber geh
+  nicht vom Weg ab!“ – „Ja, Mama“, antwortet Rotkäppchen und geht los. Die Großmutter wohnt im Wald, eine halbe
+  Stunde vom Dorf entfernt.'
+- Im Wald trifft Rotkäppchen den Wolf. Es weiß nicht, dass der Wolf gefährlich ist, und hat keine Angst. „Guten
+  Tag, Rotkäppchen! Wohin gehst du so früh?“, fragt der Wolf. „Zur Großmutter. Sie ist krank, und ich bringe ihr
+  Kuchen und Wein.“ – „Und wo wohnt deine Großmutter?“ – „Unter den drei großen Eichen. Das Haus hat eine grüne
+  Tür.“
+- 'Der Wolf denkt: „Das Mädchen ist ein guter Bissen, aber die Großmutter auch.“ Er sagt: „Schau mal, Rotkäppchen,
+  die schönen Blumen! Warum pflückst du keine für deine Großmutter?“ Rotkäppchen findet die Idee gut. Es verlässt
+  den Weg und sucht Blumen. Der Wolf aber läuft schnell zum Haus der Großmutter.'
+- Er klopft an die Tür. „Wer ist da?“ – „Rotkäppchen. Ich bringe dir Kuchen und Wein.“ – „Komm rein, die Tür ist
+  offen!“ Der Wolf geht ins Haus und frisst die Großmutter. Dann zieht er ihre Kleider an, setzt ihre Mütze auf
+  und legt sich ins Bett.
+- Später kommt Rotkäppchen mit einem großen Strauß Blumen. Die Tür ist offen, und das findet es komisch. Die Großmutter
+  sieht so seltsam aus! „Großmutter, was hast du für große Ohren?“ – „Damit ich dich besser hören kann.“ – „Großmutter,
+  was hast du für große Augen?“ – „Damit ich dich besser sehen kann.“ – „Aber Großmutter, was hast du für ein großes
+  Maul?“ – „Damit ich dich besser fressen kann!“ Und der Wolf springt aus dem Bett und frisst auch Rotkäppchen.
+- 'Danach ist der Wolf satt und müde. Er schläft ein und schnarcht sehr laut. Ein Jäger geht am Haus vorbei und
+  denkt: „Warum schnarcht die alte Frau so laut? Ich muss nachsehen.“ Er sieht den Wolf im Bett und versteht alles.
+  Mit einer Schere schneidet er den Bauch des Wolfes auf. Rotkäppchen und die Großmutter springen heraus – sie leben
+  noch!'
+- 'Rotkäppchen holt schwere Steine und legt sie in den Bauch des Wolfes. Als der Wolf aufwacht, will er weglaufen,
+  aber die Steine sind zu schwer. Er fällt hin und ist tot. Die Großmutter isst den Kuchen, trinkt den Wein und
+  wird wieder gesund. Und Rotkäppchen denkt: „Ich gehe nie wieder allein vom Weg ab.“'
+glossary:
+- surface: Mütze
+  lemma: Mütze
+  es: gorro
+  gender: f
+  plural: Mützen
+- surface: Großmutter
+  lemma: Großmutter
+  es: abuela
+  gender: f
+  plural: Großmütter
+- surface: Wolf
+  lemma: Wolf
+  es: lobo
+  gender: m
+  plural: Wölfe
+- surface: abgehen
+  lemma: vom Weg abgehen
+  es: salirse del camino
+  note: 'Separable: Geh nicht vom Weg ab!'
+- surface: Eichen
+  lemma: Eiche
+  es: robles
+  gender: f
+  plural: Eichen
+- surface: Bissen
+  lemma: Bissen
+  es: bocado
+  gender: m
+  plural: Bissen
+- surface: pflückst
+  lemma: pflücken
+  es: coger (flores, fruta)
+- surface: frisst
+  lemma: fressen
+  es: come (un animal), devora
+  note: 'fressen – fraß – hat gefressen. Para personas: essen.'
+- surface: Strauß
+  lemma: Strauß
+  es: ramo
+  gender: m
+  plural: Sträuße
+- surface: seltsam
+  lemma: seltsam
+  es: extraño
+- surface: Maul
+  lemma: Maul
+  es: hocico, boca (de animal)
+  gender: n
+  plural: Mäuler
+- surface: satt
+  lemma: satt
+  es: lleno, saciado
+- surface: schnarcht
+  lemma: schnarchen
+  es: ronca
+- surface: Jäger
+  lemma: Jäger
+  es: cazador
+  gender: m
+  plural: Jäger
+- surface: Schere
+  lemma: Schere
+  es: tijeras
+  gender: f
+  plural: Scheren
+- surface: Bauch
+  lemma: Bauch
+  es: barriga
+  gender: m
+  plural: Bäuche
+questions:
+- q: Was soll Rotkäppchen zur Großmutter bringen?
+  options:
+  - Blumen
+  - Kuchen und Wein
+  - Medikamente
+  answer: 1
+- q: Warum verlässt Rotkäppchen den Weg?
+  options:
+  - Es will Blumen pflücken.
+  - Es hat Angst.
+  - Es sucht den Jäger.
+  answer: 0
+- q: Wer rettet Rotkäppchen und die Großmutter?
+  options:
+  - die Mutter
+  - ein Jäger
+  - der Wolf
+  answer: 1

@@ -1,41 +1,21 @@
 levels:
   - level: A2
     title: "A2 · Consolidar la base"
-    goal: "Cerrar las lagunas de A1–A2 (artículos, casos, verbos separables, Perfekt, orden de la frase) para poder construir B1 sobre algo sólido."
+    goal: "Cerrar las lagunas de A1–A2: artículos, casos, preposiciones, verbos separables, Perfekt, modales y orden de la frase."
     exam: "Goethe-Zertifikat A2 / telc Deutsch A2"
-    modules:
-      - a2-artikel-kasus
-    planned:
-      - "Verbos separables e inseparables (Fase 2)"
-      - "Perfekt: haben o sein, Partizip II (Fase 2)"
-      - "Satzbau: posición 2, TeKaMoLo, subordinadas con weil/dass/wenn (Fase 2)"
-      - "Verbos modales y Präteritum de sein/haben (Fase 2)"
+    modules: [a2-artikel-kasus, a2-verben-satzbau]
   - level: B1
     title: "B1 · Independencia en el día a día"
-    goal: "Desenvolverte en trabajo, médico, Bürgeramt y vivienda; contar experiencias; opinar con argumentos sencillos."
+    goal: "Desenvolverte en trabajo, médico, Bürgeramt y vivienda; contar experiencias; opinar y escribir correos semiformales."
     exam: "Goethe-Zertifikat B1 / telc Deutsch B1 (DTZ)"
-    planned:
-      - "Adjektivdeklination"
-      - "Nebensätze (obwohl, damit, um … zu) y Relativsätze"
-      - "Präteritum para leer cuentos y noticias"
-      - "Konjunktiv II: pedir con cortesía y dar consejos"
-      - "Passiv Präsens y Präteritum"
-      - "Escritura: correos semiformales, quejas, opinión"
+    modules: [b1-grammatik]
   - level: B2
     title: "B2 · Trabajo y argumentación"
-    goal: "Leer artículos y libros sin adaptar, argumentar en reuniones y escribir textos formales."
+    goal: "Leer artículos y libros sin adaptar, argumentar en reuniones y escribir textos formales y descripciones de gráficos."
     exam: "Goethe-Zertifikat B2 / telc Deutsch B2"
-    planned:
-      - "Passiv con modales y Zustandspassiv"
-      - "Nominalisierung y estilo formal"
-      - "Konnektoren y Redemittel para argumentar"
-      - "Describir gráficos (Grafikbeschreibung)"
+    modules: [b2-grammatik]
   - level: C1
     title: "C1 · Precisión y matiz"
-    goal: "Comprender textos largos y exigentes, expresarte con matices y escribir textos académicos o profesionales."
+    goal: "Comprender textos largos y exigentes, matizar tu postura y escribir textos académicos o profesionales."
     exam: "Goethe-Zertifikat C1 / telc Deutsch C1 Hochschule"
-    planned:
-      - "Konjunktiv I y discurso indirecto"
-      - "Partizipialattribute"
-      - "Funktionsverbgefüge"
-      - "Textos argumentativos y resumen de fuentes"
+    modules: [c1-grammatik]

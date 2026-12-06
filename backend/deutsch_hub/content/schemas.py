@@ -21,6 +21,18 @@ Skill = Literal[
     "word_order",
     "modal_verbs",
     "adjective_endings",
+    "subordinate_clauses",
+    "relative_clauses",
+    "praeteritum",
+    "konjunktiv2",
+    "passive",
+    "connectors",
+    "nominalization",
+    "verbs_prepositions",
+    "konjunktiv1",
+    "participle_attributes",
+    "funktionsverbgefuege",
+    "modal_subjective",
 ]
 DeckName = Literal["vocab", "verbs", "grammar", "redemittel", "false_friends", "errors"]
 Id = Annotated[str, Field(pattern=r"^[a-z0-9][a-z0-9-]*$", min_length=2, max_length=80)]
@@ -309,3 +321,27 @@ class Source(Strict):
 
 class Sources(Strict):
     sources: list[Source]
+
+
+# --------------------------------------------------------------------------- writing
+class WritingTask(Strict):
+    id: Id
+    level: Level
+    kind: Literal["email_formal", "email_informal", "opinion", "complaint", "description", "graph", "essay", "message"]
+    title: str
+    situation: str  # in Spanish: what is going on
+    points: list[str] = Field(min_length=1)  # what the text must cover (German, like the exam)
+    min_words: int = Field(ge=20)
+    max_words: int
+    redemittel: list[str] = Field(default_factory=list)
+    data: str | None = None  # e.g. the numbers of a chart for a Grafikbeschreibung
+
+    @model_validator(mode="after")
+    def _range(self) -> "WritingTask":
+        if self.max_words <= self.min_words:
+            raise ValueError(f"task {self.id}: max_words must be > min_words")
+        return self
+
+
+class WritingSet(Strict):
+    tasks: list[WritingTask] = Field(min_length=1)

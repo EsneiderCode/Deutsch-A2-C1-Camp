@@ -1,8 +1,10 @@
 # Deutsch Hub 🇩🇪
 
-App web local para pasar del alemán **A2 a C1**: ruta por niveles, diagnóstico, lecciones con
-gramática + práctica auto-corregida + flashcards + Redemittel, **lector interactivo** de libros reales
-(dominio público, ilustrados) y repaso espaciado compatible con **Anki**.
+App web local para pasar del alemán **A2 a C1**: sesión diaria, ruta A2→C1 con 22 lecciones,
+diagnósticos, **lector interactivo** (libros de dominio público ilustrados, tus EPUB/PDF y textos generados),
+escritura corregida por IA, tutor socrático y flashcards SM-2 compatibles con **Anki**.
+
+Para la IA (corrección, tutor, textos a tu nivel) pon `ANTHROPIC_API_KEY=…` u `OPENAI_API_KEY=…` en `.env`.
 
 ## Arranque
 Requisitos: [uv](https://docs.astral.sh/uv/), Node 20+.

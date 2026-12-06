@@ -1,0 +1,76 @@
+id: b1-konjunktiv-ii
+title: "Konjunktiv II"
+level: B1
+skills: [konjunktiv2]
+summary: "würde, hätte, wäre, könnte: pedir con cortesía, aconsejar y hablar de lo irreal."
+exercises:
+  - id: k2-gap-01
+    type: gap
+    prompt: "Pide con cortesía (können en Konjunktiv II)."
+    text: "___ Sie mir bitte die Rechnung schicken?"
+    answers: [[Könnten]]
+    explanation: "können → könnten (Sie): forma cortés."
+  - id: k2-gap-02
+    type: gap
+    prompt: "Completa con «haben» en Konjunktiv II."
+    text: "Wenn ich mehr Zeit ___, würde ich mehr lesen."
+    answers: [[hätte]]
+    explanation: "haben → hätte (no «würde haben»)."
+  - id: k2-gap-03
+    type: gap
+    prompt: "Completa con «sein» en Konjunktiv II."
+    text: "Es ___ schön, wenn du mitkommst."
+    answers: [[wäre]]
+    explanation: "sein → wäre."
+  - id: k2-gap-04
+    type: gap
+    prompt: "Da un consejo (sollen)."
+    text: "Du ___ mehr schlafen."
+    answers: [[solltest]]
+    explanation: "Consejo: du solltest + infinitivo."
+  - id: k2-gap-05
+    type: gap
+    prompt: "Pasado irreal: completa con hätte o wäre."
+    text: "Wenn ich das gewusst ___, ___ ich früher gekommen."
+    answers: [[hätte], [wäre]]
+    explanation: "wissen → hätte gewusst; kommen (movimiento) → wäre gekommen."
+  - id: k2-ch-01
+    type: choice
+    prompt: "¿Qué frase es correcta?"
+    options: ["Wenn ich reich wäre, würde ich reisen.", "Wenn ich reich würde sein, reise ich."]
+    answer: 0
+    explanation: "sein → wäre; en la principal würde + infinitivo."
+  - id: k2-ch-02
+    type: choice
+    prompt: "La forma más educada para pedir algo en una tienda:"
+    options: ["Ich will das.", "Ich hätte gern das hier.", "Gib mir das."]
+    answer: 1
+    explanation: "Ich hätte gern … es la fórmula cortés estándar."
+  - id: k2-order-01
+    type: order
+    prompt: "Ordena la frase (wenn primero)."
+    tokens: [Wenn ich Zeit hätte, würde, ich, dir, helfen]
+    solutions: ["Wenn ich Zeit hätte, würde ich dir helfen."]
+    explanation: "Subordinada en posición 1, luego würde + sujeto + … + infinitivo al final."
+  - id: k2-tr-01
+    type: transform
+    prompt: "Pasa a una hipótesis irreal (Konjunktiv II)."
+    source: "Ich habe kein Auto. Ich fahre mit dem Bus."
+    solutions: ["Wenn ich ein Auto hätte, würde ich nicht mit dem Bus fahren.", "Wenn ich ein Auto hätte, führe ich nicht mit dem Bus."]
+    explanation: "Wenn ich ein Auto hätte, würde ich nicht mit dem Bus fahren."
+  - id: k2-tr-02
+    type: transform
+    prompt: "Haz la pregunta más cortés con «würden»."
+    source: "Machen Sie bitte das Fenster zu."
+    solutions: ["Würden Sie bitte das Fenster zumachen?", "Würden Sie das Fenster bitte zumachen?"]
+    explanation: "würden + infinitivo al final (zumachen, junto)."
+cards:
+  - {id: r-k2-forms, deck: grammar, kind: rule, front: "Konjunktiv II de sein, haben, können, müssen", back: "wäre, hätte, könnte, müsste (no se usa würde con ellos)."}
+  - {id: r-k2-past, deck: grammar, kind: rule, front: "Pasado irreal en alemán", back: "hätte/wäre + Partizip II: Wenn ich das gewusst hätte, wäre ich gekommen."}
+  - {id: r-k2-advice, deck: grammar, kind: rule, front: "Dos formas de dar un consejo", back: "Du solltest … / An deiner Stelle würde ich …"}
+redemittel:
+  - {de: "Könnten Sie das bitte wiederholen?", es: "¿Podría repetirlo, por favor?", situation: "pedir aclaración", tone: formal}
+  - {de: "Ich hätte gern einen Termin.", es: "Quisiera una cita.", situation: "pedir algo", tone: formal}
+  - {de: "An deiner Stelle würde ich …", es: "Yo que tú …", situation: "aconsejar", tone: informal}
+  - {de: "Es wäre toll, wenn …", es: "Sería genial si …", situation: "desear"}
+  - {de: "Hätten Sie kurz Zeit?", es: "¿Tendría un momento?", situation: "trabajo", tone: formal}

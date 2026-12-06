@@ -1,0 +1,63 @@
+id: c1-modalverben-subjektiv
+title: "Modales de suposición"
+level: C1
+skills: [modal_subjective]
+summary: "Er muss krank sein / Er soll reich sein / Er will nichts gesehen haben."
+exercises:
+  - id: ms-ch-01
+    type: choice
+    prompt: "Estás casi seguro de que el paquete ha llegado: lo ves en el seguimiento."
+    options: ["Das Paket muss angekommen sein.", "Das Paket soll angekommen sein.", "Das Paket will angekommen sein."]
+    answer: 0
+    explanation: "muss = casi seguro (deducción)."
+  - id: ms-ch-02
+    type: choice
+    prompt: "«Der neue Chef soll sehr streng sein» significa:"
+    options: ["El nuevo jefe tiene que ser estricto.", "Dicen que el nuevo jefe es muy estricto.", "El nuevo jefe quiere ser estricto."]
+    answer: 1
+    explanation: "sollen subjetivo = lo dicen otros."
+  - id: ms-ch-03
+    type: choice
+    prompt: "«Er will den Unfall nicht gesehen haben» significa:"
+    options: ["Él no quería ver el accidente.", "Él afirma que no vio el accidente.", "Seguro que no vio el accidente."]
+    answer: 1
+    explanation: "wollen subjetivo = lo afirma el propio sujeto (y quizá no es verdad)."
+  - id: ms-gap-01
+    type: gap
+    prompt: "Suposición probable (dürfen en Konjunktiv II)."
+    text: "Die Reparatur ___ etwa zwei Stunden dauern."
+    answers: [[dürfte]]
+    explanation: "dürfte = probablemente."
+  - id: ms-gap-02
+    type: gap
+    prompt: "Completa el pasado subjetivo (dos huecos)."
+    text: "Er muss den Termin vergessen ___. Sie soll nach Hamburg gezogen ___."
+    answers: [[haben], [sein]]
+    explanation: "vergessen → haben; ziehen (mudarse, movimiento) → sein."
+  - id: ms-tr-01
+    type: transform
+    prompt: "Expresa «Ich bin sicher, dass er im Stau steht» con un modal."
+    source: "Ich bin sicher, dass er im Stau steht."
+    solutions: ["Er muss im Stau stehen."]
+    explanation: "Casi seguro → muss + infinitivo."
+  - id: ms-tr-02
+    type: transform
+    prompt: "Expresa «Man sagt, dass die Firma verkauft wurde» con «sollen»."
+    source: "Man sagt, dass die Firma verkauft wurde."
+    solutions: ["Die Firma soll verkauft worden sein."]
+    explanation: "sollen + pasado pasivo: verkauft worden sein."
+  - id: ms-tr-03
+    type: transform
+    prompt: "Expresa «Vielleicht hat er recht» con «könnte»."
+    source: "Vielleicht hat er recht."
+    solutions: ["Er könnte recht haben."]
+    explanation: "könnte = posibilidad."
+cards:
+  - {id: r-ms-scale, deck: grammar, kind: rule, front: "Escala de seguridad con modales", back: "muss > dürfte > wird wohl > kann/könnte > kann nicht."}
+  - {id: r-ms-soll-will, deck: grammar, kind: rule, front: "sollen y wollen subjetivos", back: "Er soll reich sein = dicen que. Er will es nicht gewusst haben = él afirma que (dudoso)."}
+  - {id: r-ms-past, deck: grammar, kind: rule, front: "Suposición sobre el pasado", back: "modal + Partizip II + haben/sein: Er muss es vergessen haben."}
+redemittel:
+  - {de: "Das dürfte kein Problem sein.", es: "No debería ser ningún problema.", situation: "trabajo"}
+  - {de: "Das mag sein, aber …", es: "Puede que sí, pero …", situation: "argumentar"}
+  - {de: "Das kann doch nicht wahr sein!", es: "¡No puede ser verdad!", situation: "reaccionar", tone: informal}
+  - {de: "Da muss ein Missverständnis vorliegen.", es: "Debe de haber un malentendido.", situation: "correo formal", tone: formal}

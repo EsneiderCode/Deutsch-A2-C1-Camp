@@ -1,0 +1,87 @@
+id: a2-modalverben
+title: "Verbos modales"
+level: A2
+skills: [modal_verbs]
+summary: "können, dürfen, müssen, sollen, wollen, möchten: significado, conjugación y Präteritum."
+exercises:
+  - id: mod-gap-01
+    type: gap
+    prompt: "Completa con «können» conjugado."
+    text: "___ du mir bitte helfen?"
+    answers: [[Kannst]]
+    explanation: "du → kannst."
+  - id: mod-gap-02
+    type: gap
+    prompt: "Completa con «müssen» conjugado."
+    text: "Er ___ heute bis 18 Uhr arbeiten."
+    answers: [[muss]]
+    explanation: "er → muss (igual que ich, sin -t)."
+  - id: mod-gap-03
+    type: gap
+    prompt: "Completa con «dürfen» conjugado."
+    text: "Hier ___ man nicht parken."
+    answers: [[darf]]
+    explanation: "Prohibición → dürfen + nicht. man → darf."
+  - id: mod-gap-04
+    type: gap
+    prompt: "Completa en Präteritum (müssen)."
+    text: "Gestern ___ ich lange warten."
+    answers: [[musste]]
+    explanation: "müssen en Präteritum: musste (sin umlaut)."
+  - id: mod-ch-01
+    type: choice
+    prompt: "«No hace falta que vengas mañana.»"
+    options: ["Du darfst morgen nicht kommen.", "Du musst morgen nicht kommen."]
+    answer: 1
+    explanation: "nicht müssen = no es necesario. nicht dürfen = está prohibido."
+  - id: mod-ch-02
+    type: choice
+    prompt: "El médico te ha dicho que duermas más. ¿Qué dices?"
+    options: ["Ich soll mehr schlafen.", "Ich will mehr schlafen."]
+    answer: 0
+    explanation: "sollen: alguien te lo dice o te lo pide."
+  - id: mod-ch-03
+    type: choice
+    prompt: "En la cafetería, lo más educado es:"
+    options: ["Ich will einen Kaffee.", "Ich möchte einen Kaffee."]
+    answer: 1
+    explanation: "möchten es la forma cortés de pedir algo."
+  - id: mod-order-01
+    type: order
+    prompt: "Ordena la frase (infinitivo al final)."
+    tokens: [Ich, kann, morgen, leider nicht, kommen]
+    solutions: ["Ich kann morgen leider nicht kommen."]
+    explanation: "kann en posición 2, kommen al final."
+  - id: mod-order-02
+    type: order
+    prompt: "Ordena la subordinada (modal al final)."
+    tokens: [Ich bin traurig, weil, ich, nicht, mitkommen, kann]
+    solutions: ["Ich bin traurig, weil ich nicht mitkommen kann."]
+    explanation: "En subordinada: infinitivo + modal al final: mitkommen kann."
+  - id: mod-tr-01
+    type: transform
+    prompt: "Añade «müssen» (ich)."
+    source: "Ich rufe den Kunden an."
+    solutions: ["Ich muss den Kunden anrufen."]
+    explanation: "muss en posición 2 y anrufen (junto) al final."
+  - id: mod-tr-02
+    type: transform
+    prompt: "Pasa a Präteritum."
+    source: "Ich kann nicht schlafen."
+    solutions: ["Ich konnte nicht schlafen."]
+    explanation: "können → konnte."
+cards:
+  - {id: r-mod-conj, deck: grammar, kind: rule, front: "¿Qué tienen de especial ich y er/sie/es en los modales?", back: "Son iguales y sin -t: ich/er kann, muss, darf, will, soll."}
+  - {id: r-mod-nicht, deck: grammar, kind: rule, front: "nicht müssen vs. nicht dürfen", back: "nicht müssen = no hace falta. nicht dürfen = está prohibido."}
+  - {id: r-mod-prt, deck: grammar, kind: rule, front: "Präteritum de können, müssen, dürfen, wollen, sollen", back: "konnte, musste, durfte, wollte, sollte (sin umlaut)."}
+  - {id: v-koennen, deck: verbs, kind: verb, lemma: können, es: "poder, saber hacer", verb: {praeteritum: konnte, partizip2: gekonnt, auxiliary: haben}}
+  - {id: v-muessen, deck: verbs, kind: verb, lemma: müssen, es: tener que, verb: {praeteritum: musste, partizip2: gemusst, auxiliary: haben}}
+  - {id: v-duerfen, deck: verbs, kind: verb, lemma: dürfen, es: "poder (tener permiso)", verb: {praeteritum: durfte, partizip2: gedurft, auxiliary: haben}}
+  - {id: v-sollen, deck: verbs, kind: verb, lemma: sollen, es: "deber (por encargo de otro)", verb: {praeteritum: sollte, partizip2: gesollt, auxiliary: haben}}
+  - {id: v-wollen, deck: verbs, kind: verb, lemma: wollen, es: querer, verb: {praeteritum: wollte, partizip2: gewollt, auxiliary: haben}}
+redemittel:
+  - {de: "Könnten Sie mir bitte helfen?", es: "¿Podría ayudarme, por favor?", situation: "pedir algo", tone: formal}
+  - {de: "Darf ich kurz stören?", es: "¿Puedo interrumpir un momento?", situation: "trabajo", tone: formal}
+  - {de: "Ich möchte einen Termin vereinbaren.", es: "Quisiera concertar una cita.", situation: "pedir cita", tone: formal}
+  - {de: "Das musst du nicht machen.", es: "No hace falta que lo hagas.", situation: "conversación", tone: informal}
+  - {de: "Leider kann ich morgen nicht.", es: "Lo siento, mañana no puedo.", situation: "rechazar"}

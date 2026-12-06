@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { api, type CheckResult, type Exercise, type LessonProgress } from "../lib/api";
+import TutorChat from "./TutorChat";
 import { Bar, Button, Card, Kbd } from "./ui";
 
 const TYPE_LABEL: Record<Exercise["type"], string> = {
@@ -14,11 +15,15 @@ export default function Practice({
   exercises,
   progress,
   onProgress,
+  onChecked,
+  tutor = true,
 }: {
   lessonId: string;
-  exercises: Exercise[];
+  exercises: (Exercise & { lesson_id?: string })[];
   progress: LessonProgress;
   onProgress: (p: LessonProgress) => void;
+  onChecked?: (exerciseId: string, correct: boolean) => void;
+  tutor?: boolean;
 }) {
   const firstUnsolved = Math.max(0, exercises.findIndex((e) => !progress.solved.includes(e.id)));
   const [idx, setIdx] = useState(firstUnsolved);
@@ -26,6 +31,7 @@ export default function Practice({
   const [result, setResult] = useState<CheckResult | null>(null);
   const [busy, setBusy] = useState(false);
   const [attempt, setAttempt] = useState(0);
+  const [lastAnswer, setLastAnswer] = useState<string>("");
 
   // answers per type
   const [gaps, setGaps] = useState<string[]>([]);
@@ -38,6 +44,7 @@ export default function Practice({
     setGaps(Array(ex?.gaps ?? 0).fill(""));
     setText("");
     setPicked([]);
+    setLastAnswer("");
     setTimeout(() => firstInput.current?.focus(), 30);
   }, [idx, ex, attempt]);
 
@@ -51,9 +58,12 @@ export default function Practice({
     if (busy || result) return;
     setBusy(true);
     try {
-      const r = await api.check(lessonId, ex.id, forced ?? answer());
+      const given = forced ?? answer();
+      const r = await api.check(ex.lesson_id ?? lessonId, ex.id, given);
       setResult(r);
+      setLastAnswer(typeof given === "number" ? ex.options?.[given] ?? "" : Array.isArray(given) ? given.join(" | ") : given);
       onProgress(r.progress);
+      onChecked?.(ex.id, r.correct);
     } finally {
       setBusy(false);
     }
@@ -67,7 +77,7 @@ export default function Practice({
       if (e.key === "Enter") {
         e.preventDefault();
         if (result) next();
-        else check();
+        else if (ex.type !== "choice") check();
         return;
       }
       if (ex.type === "choice" && !result && !typing) {
@@ -225,7 +235,14 @@ export default function Practice({
         </div>
       </Card>
       {result && !result.correct && (
-        <p className="mt-3 text-center text-xs text-zinc-500">Puedes volver a este ejercicio más tarde desde la barra de arriba.</p>
+        <p className="mt-3 text-center text-xs text-zinc-500">¿No ves por qué? Pregúntale al tutor (abajo a la derecha): te guía sin darte la respuesta.</p>
+      )}
+      {tutor && (
+        <TutorChat
+          label="Tutor del ejercicio"
+          context={{ kind: "exercise", lesson_id: ex.lesson_id ?? lessonId, exercise_id: ex.id, student_answer: lastAnswer || undefined }}
+          intro="Dime qué has pensado para este ejercicio o qué parte no entiendes. Te ayudaré con preguntas y pistas."
+        />
       )}
     </div>
   );

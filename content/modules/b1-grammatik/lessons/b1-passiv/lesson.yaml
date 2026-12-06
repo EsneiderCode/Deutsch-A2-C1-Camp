@@ -1,0 +1,78 @@
+id: b1-passiv
+title: "La voz pasiva"
+level: B1
+skills: [passive]
+summary: "werden + Partizip II en presente, pasado, Perfekt y con modales."
+exercises:
+  - id: pas-gap-01
+    type: gap
+    prompt: "Pasiva en presente: completa con «werden» conjugado."
+    text: "Der Router ___ morgen installiert."
+    answers: [[wird]]
+    explanation: "Pasiva: wird + Partizip II."
+  - id: pas-gap-02
+    type: gap
+    prompt: "Pasiva en Präteritum."
+    text: "Die Häuser ___ 1950 gebaut."
+    answers: [[wurden]]
+    explanation: "Plural en Präteritum: wurden gebaut."
+  - id: pas-gap-03
+    type: gap
+    prompt: "Pasiva en Perfekt: completa con el participio de «werden»."
+    text: "Das Paket ist gestern geliefert ___."
+    answers: [[worden]]
+    explanation: "En el Perfekt pasivo se usa worden (no geworden)."
+  - id: pas-gap-04
+    type: gap
+    prompt: "Pasiva con modal: completa con el infinitivo que falta."
+    text: "Die Rechnung muss bis Freitag bezahlt ___."
+    answers: [[werden]]
+    explanation: "Modal + Partizip II + werden."
+  - id: pas-ch-01
+    type: choice
+    prompt: "¿Pasiva o futuro?"
+    text: "Die Straße wird aufgegraben."
+    options: [Pasiva, Futuro]
+    answer: 0
+    explanation: "werden + Partizip II (aufgegraben) = pasiva. Futuro sería werden + infinitivo."
+  - id: pas-ch-02
+    type: choice
+    prompt: "Pasa a pasiva: «Man hilft dem Kunden.»"
+    options: ["Der Kunde wird geholfen.", "Dem Kunden wird geholfen."]
+    answer: 1
+    explanation: "helfen + Dativ: el dativo no se convierte en sujeto → Dem Kunden wird geholfen."
+  - id: pas-tr-01
+    type: transform
+    prompt: "Pasa a pasiva (sin agente)."
+    source: "Der Techniker verlegt das Kabel."
+    solutions: ["Das Kabel wird verlegt.", "Das Kabel wird vom Techniker verlegt.", "Das Kabel wird von dem Techniker verlegt."]
+    explanation: "das Kabel (Akk) → sujeto; wird verlegt."
+  - id: pas-tr-02
+    type: transform
+    prompt: "Pasa a pasiva en Präteritum."
+    source: "Man reparierte die Leitung."
+    solutions: ["Die Leitung wurde repariert."]
+    explanation: "Präteritum pasivo: wurde + Partizip II."
+  - id: pas-tr-03
+    type: transform
+    prompt: "Pasa a pasiva en Perfekt."
+    source: "Man hat den Vertrag unterschrieben."
+    solutions: ["Der Vertrag ist unterschrieben worden."]
+    explanation: "Perfekt pasivo: ist + Partizip II + worden."
+  - id: pas-order-01
+    type: order
+    prompt: "Ordena la frase pasiva con modal."
+    tokens: [Der Antrag, muss, online, gestellt, werden]
+    solutions: ["Der Antrag muss online gestellt werden."]
+    explanation: "Modal en 2, participio + werden al final."
+cards:
+  - {id: r-pas-forms, deck: grammar, kind: rule, front: "Pasiva en Präsens, Präteritum, Perfekt y con modal (reparieren)", back: "wird repariert · wurde repariert · ist repariert worden · muss repariert werden"}
+  - {id: r-pas-dat, deck: grammar, kind: rule, front: "¿Qué pasa con el dativo en la pasiva?", back: "Se queda en dativo: Man hilft mir → Mir wird geholfen."}
+  - {id: n-antrag, deck: vocab, kind: noun, lemma: Antrag, gender: m, plural: Anträge, es: "solicitud", note: "einen Antrag stellen = presentar una solicitud"}
+  - {id: n-leitung, deck: vocab, kind: noun, lemma: Leitung, gender: f, plural: Leitungen, es: "línea, conducción (cable, tubería)"}
+  - {id: n-vertrag, deck: vocab, kind: noun, lemma: Vertrag, gender: m, plural: Verträge, es: contrato}
+redemittel:
+  - {de: "Der Anschluss wird nächste Woche freigeschaltet.", es: "La conexión se activará la próxima semana.", situation: "trabajo"}
+  - {de: "Es wird darauf hingewiesen, dass …", es: "Se advierte de que …", situation: "texto formal", tone: formal}
+  - {de: "Wann wird das Paket geliefert?", es: "¿Cuándo se entrega el paquete?", situation: "preguntar"}
+  - {de: "Das muss noch geklärt werden.", es: "Eso todavía hay que aclararlo.", situation: "trabajo"}

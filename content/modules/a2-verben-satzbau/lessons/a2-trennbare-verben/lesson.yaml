@@ -1,0 +1,89 @@
+id: a2-trennbare-verben
+title: "Verbos separables"
+level: A2
+skills: [separable_verbs]
+summary: "anrufen, aufstehen, einkaufen: el prefijo al final, junto con modales y en subordinadas."
+exercises:
+  - id: sep-order-01
+    type: order
+    prompt: "Ordena la frase. El prefijo separable va al final."
+    tokens: [Ich, stehe, jeden Tag, um sechs Uhr, auf]
+    solutions: ["Ich stehe jeden Tag um sechs Uhr auf."]
+    explanation: "aufstehen: el verbo (stehe) en posición 2 y el prefijo (auf) al final."
+  - id: sep-order-02
+    type: order
+    prompt: "Ordena la frase (con modal)."
+    tokens: [Ich, muss, den Kunden, heute, anrufen]
+    solutions: ["Ich muss den Kunden heute anrufen.", "Ich muss heute den Kunden anrufen."]
+    explanation: "Con modal, el verbo separable va al final en infinitivo y junto: anrufen."
+  - id: sep-gap-01
+    type: gap
+    prompt: "Completa con el verbo separable en presente (dos huecos)."
+    text: "Wann ___ der Zug in Rostock ___? (ankommen)"
+    answers: [[kommt], [an]]
+    explanation: "ankommen: kommt (posición 2) … an (al final)."
+  - id: sep-gap-02
+    type: gap
+    prompt: "Completa con el Partizip II."
+    text: "Ich habe schon ___. (einkaufen)"
+    answers: [[eingekauft]]
+    explanation: "ein + ge + kauft."
+  - id: sep-gap-03
+    type: gap
+    prompt: "Completa con el verbo en la subordinada."
+    text: "Ich bin müde, weil ich so früh ___. (aufstehen)"
+    answers: [[aufstehe]]
+    explanation: "En la subordinada el verbo va al final y junto: aufstehe."
+  - id: sep-gap-04
+    type: gap
+    prompt: "Completa con zu + infinitivo."
+    text: "Vergiss nicht, das Licht ___! (ausmachen)"
+    answers: [[auszumachen]]
+    explanation: "Con separables, zu va entre el prefijo y el verbo: aus-zu-machen."
+  - id: sep-gap-05
+    type: gap
+    prompt: "Completa con el imperativo (du)."
+    text: "___ bitte die Tür ___! (zumachen)"
+    answers: [[Mach], [zu]]
+    explanation: "Imperativo: Mach … zu! El prefijo también va al final."
+  - id: sep-ch-01
+    type: choice
+    prompt: "¿Qué verbo es separable?"
+    options: [bekommen, mitkommen, erklären]
+    answer: 1
+    explanation: "mit- se separa (Ich komme mit). be- y er- nunca se separan."
+  - id: sep-ch-02
+    type: choice
+    prompt: "¿Qué frase es correcta?"
+    options: ["Ich verstehe das nicht.", "Ich stehe das nicht ver."]
+    answer: 0
+    explanation: "ver- es inseparable: Ich verstehe."
+  - id: sep-tr-01
+    type: transform
+    prompt: "Añade «muss» a la frase."
+    source: "Ich räume heute die Küche auf."
+    solutions: ["Ich muss heute die Küche aufräumen."]
+    explanation: "Con modal: muss en posición 2 y aufräumen junto al final."
+  - id: sep-tr-02
+    type: transform
+    prompt: "Pasa la frase a Perfekt."
+    source: "Der Techniker schließt das Modem an."
+    solutions: ["Der Techniker hat das Modem angeschlossen."]
+    explanation: "anschließen → hat … angeschlossen (irregular, ge en medio)."
+cards:
+  - {id: v-ankommen, deck: verbs, kind: verb, lemma: ankommen, es: llegar, verb: {praeteritum: kam an, partizip2: angekommen, auxiliary: sein, separable: true}}
+  - {id: v-aufstehen, deck: verbs, kind: verb, lemma: aufstehen, es: levantarse, verb: {praeteritum: stand auf, partizip2: aufgestanden, auxiliary: sein, separable: true}}
+  - {id: v-einkaufen, deck: verbs, kind: verb, lemma: einkaufen, es: hacer la compra, verb: {praeteritum: kaufte ein, partizip2: eingekauft, auxiliary: haben, separable: true}}
+  - {id: v-anschliessen, deck: verbs, kind: verb, lemma: anschließen, es: "conectar, enchufar", verb: {praeteritum: schloss an, partizip2: angeschlossen, auxiliary: haben, separable: true, preposition: "an + Akk"}}
+  - {id: v-ausschalten, deck: verbs, kind: verb, lemma: ausschalten, es: apagar, verb: {praeteritum: schaltete aus, partizip2: ausgeschaltet, auxiliary: haben, separable: true}}
+  - {id: v-einschalten, deck: verbs, kind: verb, lemma: einschalten, es: encender, verb: {praeteritum: schaltete ein, partizip2: eingeschaltet, auxiliary: haben, separable: true}}
+  - {id: v-aufraeumen, deck: verbs, kind: verb, lemma: aufräumen, es: ordenar, verb: {praeteritum: räumte auf, partizip2: aufgeräumt, auxiliary: haben, separable: true}}
+  - {id: v-mitbringen, deck: verbs, kind: verb, lemma: mitbringen, es: traer (consigo), verb: {praeteritum: brachte mit, partizip2: mitgebracht, auxiliary: haben, separable: true}}
+  - {id: r-sep-prefixes, deck: grammar, kind: rule, front: "Prefijos que NUNCA se separan", back: "be-, ge-, er-, ver-, zer-, ent-, emp-, miss-"}
+  - {id: r-sep-position, deck: grammar, kind: rule, front: "¿Dónde va el prefijo separable con modal y en subordinada?", back: "Al final, junto al verbo: Ich muss früh aufstehen. / …, weil ich früh aufstehe."}
+redemittel:
+  - {de: "Kannst du mich später zurückrufen?", es: "¿Me puedes devolver la llamada luego?", situation: "teléfono"}
+  - {de: "Kommst du mit?", es: "¿Te vienes?", situation: "invitar", tone: informal}
+  - {de: "Ich hole dich um sieben ab.", es: "Te recojo a las siete.", situation: "quedar"}
+  - {de: "Bitte schalten Sie den Router aus und wieder ein.", es: "Por favor, apague el router y vuelva a encenderlo.", situation: "soporte técnico", tone: formal}
+  - {de: "Wann fängt der Kurs an?", es: "¿Cuándo empieza el curso?", situation: "preguntar"}

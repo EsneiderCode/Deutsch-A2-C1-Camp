@@ -1,11 +1,18 @@
 import { useCallback, useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { api, type DiagnosticResult } from "../lib/api";
 import { Bar, Button, Card, ErrorBox, Kbd, Loading } from "../components/ui";
 
 type Q = { id: string; skill: string; prompt: string; text: string | null; options: string[] };
 
+const TESTS = [
+  { id: "a1-a2", label: "A1–A2 (lagunas de base)" },
+  { id: "b1-c1", label: "B1–C1 (nivel avanzado)" },
+];
+
 export default function DiagnosticPage() {
+  const [params, setParams] = useSearchParams();
+  const testId = params.get("test") === "b1-c1" ? "b1-c1" : "a1-a2";
   const [data, setData] = useState<{ title: string; intro: string; questions: Q[]; latest: DiagnosticResult | null } | null>(null);
   const [started, setStarted] = useState(false);
   const [i, setI] = useState(0);
@@ -14,8 +21,9 @@ export default function DiagnosticPage() {
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    api.diagnostic("a1-a2").then(setData).catch((e) => setError(String(e)));
-  }, []);
+    setData(null); setStarted(false); setI(0); setAnswers({}); setResult(null);
+    api.diagnostic(testId).then(setData).catch((e) => setError(String(e)));
+  }, [testId]);
 
   const choose = useCallback(
     (opt: number) => {
@@ -24,9 +32,9 @@ export default function DiagnosticPage() {
       const next = { ...answers, [q.id]: opt };
       setAnswers(next);
       if (i + 1 < data.questions.length) setI(i + 1);
-      else api.submitDiagnostic("a1-a2", next).then(setResult).catch((e) => setError(String(e)));
+      else api.submitDiagnostic(testId, next).then(setResult).catch((e) => setError(String(e)));
     },
-    [data, i, answers],
+    [data, i, answers, testId],
   );
 
   useEffect(() => {
@@ -42,11 +50,16 @@ export default function DiagnosticPage() {
 
   if (error) return <ErrorBox error={error} />;
   if (!data) return <Loading />;
-  if (result) return <Result result={result} onRetry={() => { setResult(null); setAnswers({}); setI(0); }} />;
+  if (result) return <Result testId={testId} result={result} onRetry={() => { setResult(null); setAnswers({}); setI(0); }} />;
 
   if (!started)
     return (
       <div className="mx-auto max-w-2xl">
+        <div className="mb-4 flex gap-1 rounded-lg bg-zinc-900 p-1 text-sm">
+          {TESTS.map((t) => (
+            <button key={t.id} onClick={() => setParams({ test: t.id })} className={`flex-1 rounded-md px-3 py-1.5 ${testId === t.id ? "bg-zinc-700 text-white" : "text-zinc-400"}`}>{t.label}</button>
+          ))}
+        </div>
         <Card className="p-8">
           <h1 className="text-2xl font-semibold">{data.title}</h1>
           <p className="mt-3 text-zinc-300">{data.intro}</p>
@@ -86,7 +99,7 @@ export default function DiagnosticPage() {
   );
 }
 
-function Result({ result, onRetry }: { result: DiagnosticResult; onRetry: () => void }) {
+function Result({ result, onRetry, testId }: { result: DiagnosticResult; onRetry: () => void; testId: string }) {
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <Card className="p-6">
@@ -107,7 +120,7 @@ function Result({ result, onRetry }: { result: DiagnosticResult; onRetry: () => 
       <Card className="p-6">
         <h2 className="text-lg font-semibold">Tu plan de refuerzo</h2>
         {result.plan.length === 0 ? (
-          <p className="mt-2 text-zinc-300">¡Base sólida! Puedes pasar al lector y a los módulos B1 cuando estén listos.</p>
+          <p className="mt-2 text-zinc-300">¡Base sólida! {testId === "a1-a2" ? <>Haz ahora el <Link className="text-amber-400 underline" to="/diagnostico?test=b1-c1">test B1–C1</Link>.</> : "Sigue con la ruta, la escritura y lecturas originales."}</p>
         ) : (
           <ol className="mt-3 space-y-2">
             {result.plan.map((p, k) => (
@@ -119,9 +132,7 @@ function Result({ result, onRetry }: { result: DiagnosticResult; onRetry: () => 
                 </div>
                 {p.lesson_id ? (
                   <Link to={`/leccion/${p.lesson_id}`} className="text-sm text-amber-400 hover:underline">Abrir →</Link>
-                ) : (
-                  <span className="text-xs text-zinc-600">Fase 2</span>
-                )}
+                ) : null}
               </li>
             ))}
           </ol>
@@ -143,7 +154,7 @@ function Result({ result, onRetry }: { result: DiagnosticResult; onRetry: () => 
         </Card>
       )}
       <div className="flex gap-3">
-        <Link to="/"><Button>Ir a la ruta</Button></Link>
+        <Link to="/ruta"><Button>Ir a la ruta</Button></Link>
         <Button variant="ghost" onClick={onRetry}>Repetir diagnóstico</Button>
       </div>
     </div>

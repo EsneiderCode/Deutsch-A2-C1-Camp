@@ -1,0 +1,93 @@
+id: a2-satzbau
+title: "Satzbau: posición 2, subordinadas y TeKaMoLo"
+level: A2
+skills: [word_order, subordinate_clauses]
+summary: "Verbo en posición 2, la Satzklammer, verbo al final con weil/dass/wenn y TeKaMoLo."
+exercises:
+  - id: sb-order-01
+    type: order
+    prompt: "Ordena empezando por «Am Montag»."
+    tokens: [Am Montag, habe, ich, einen Termin, beim Arzt]
+    solutions: ["Am Montag habe ich einen Termin beim Arzt."]
+    explanation: "Am Montag (1) + habe (2) + ich + resto."
+  - id: sb-order-02
+    type: order
+    prompt: "Ordena la frase con «weil» (verbo al final)."
+    tokens: [Ich komme später, weil, ich, noch, arbeiten, muss]
+    solutions: ["Ich komme später, weil ich noch arbeiten muss."]
+    explanation: "weil manda el verbo conjugado (muss) al final, detrás del infinitivo."
+  - id: sb-order-03
+    type: order
+    prompt: "Ordena: la subordinada va primero."
+    tokens: [Wenn ich Zeit habe, helfe, ich, dir]
+    solutions: ["Wenn ich Zeit habe, helfe ich dir."]
+    explanation: "La subordinada ocupa la posición 1; después viene el verbo principal (helfe) y luego el sujeto."
+  - id: sb-order-04
+    type: order
+    prompt: "Ordena según TeKaMoLo."
+    tokens: [Ich, fahre, morgen, mit dem Auto, nach Stralsund]
+    solutions: ["Ich fahre morgen mit dem Auto nach Stralsund."]
+    explanation: "Tiempo (morgen) – modo (mit dem Auto) – lugar (nach Stralsund)."
+  - id: sb-order-05
+    type: order
+    prompt: "Ordena la pregunta."
+    tokens: [Wann, beginnt, der Deutschkurs]
+    solutions: ["Wann beginnt der Deutschkurs?"]
+    explanation: "Palabra W (1) + verbo (2) + sujeto."
+  - id: sb-ch-01
+    type: choice
+    prompt: "¿Qué frase es correcta?"
+    options: ["Heute ich arbeite bis fünf.", "Heute arbeite ich bis fünf."]
+    answer: 1
+    explanation: "Verbo en posición 2: Heute arbeite ich."
+  - id: sb-ch-02
+    type: choice
+    prompt: "¿Qué frase es correcta?"
+    options: ["Ich bleibe zu Hause, denn ich bin krank.", "Ich bleibe zu Hause, denn ich krank bin."]
+    answer: 0
+    explanation: "denn es posición 0: no cambia el orden. (Con weil sí: weil ich krank bin.)"
+  - id: sb-gap-01
+    type: gap
+    prompt: "Completa con el verbo en la posición correcta (sein)."
+    text: "Ich glaube, dass der Chef heute nicht im Büro ___."
+    answers: [[ist]]
+    explanation: "dass manda el verbo al final: … nicht im Büro ist."
+  - id: sb-gap-02
+    type: gap
+    prompt: "Completa con «weil» o «denn»."
+    text: "Ich trinke Kaffee, ___ ich müde bin."
+    answers: [[weil]]
+    explanation: "El verbo (bin) está al final → tiene que ser weil."
+  - id: sb-tr-01
+    type: transform
+    prompt: "Une las dos frases con «weil»."
+    source: "Ich lerne Deutsch. Ich wohne in Deutschland."
+    solutions: ["Ich lerne Deutsch, weil ich in Deutschland wohne."]
+    explanation: "weil + sujeto + … + verbo al final: weil ich in Deutschland wohne."
+  - id: sb-tr-02
+    type: transform
+    prompt: "Empieza la frase por «Nach der Arbeit»."
+    source: "Ich gehe nach der Arbeit ins Fitnessstudio."
+    solutions: ["Nach der Arbeit gehe ich ins Fitnessstudio."]
+    explanation: "Nach der Arbeit (1) + gehe (2) + ich."
+  - id: sb-tr-03
+    type: transform
+    prompt: "Convierte en pregunta indirecta con «Weißt du, ob …?»"
+    source: "Kommt der Bus pünktlich?"
+    solutions: ["Weißt du, ob der Bus pünktlich kommt?"]
+    explanation: "ob manda el verbo al final: ob der Bus pünktlich kommt."
+cards:
+  - {id: r-sb-pos2, deck: grammar, kind: rule, front: "¿Dónde va el verbo conjugado en la frase principal?", back: "Siempre en posición 2: Morgen fahre ich nach Berlin."}
+  - {id: r-sb-weil, deck: grammar, kind: rule, front: "¿Qué hacen weil, dass, wenn, ob con el verbo?", back: "Lo mandan al final: …, weil ich krank bin."}
+  - {id: r-sb-denn, deck: grammar, kind: rule, front: "¿weil y denn ordenan igual la frase?", back: "No: denn es posición 0 (… denn ich bin krank); weil manda el verbo al final (… weil ich krank bin)."}
+  - {id: r-sb-tekamolo, deck: grammar, kind: rule, front: "Orden de complementos TeKaMoLo", back: "Temporal – Kausal – Modal – Lokal: morgen – wegen des Termins – mit dem Auto – nach Rostock."}
+  - {id: r-sb-vorne, deck: grammar, kind: rule, front: "Si la subordinada va primero, ¿qué viene después de la coma?", back: "El verbo principal: Wenn ich Zeit habe, komme ich."}
+  - {id: w-weil, deck: vocab, kind: word, lemma: weil, es: "porque (verbo al final)"}
+  - {id: w-obwohl, deck: vocab, kind: word, lemma: obwohl, es: "aunque (verbo al final)"}
+  - {id: w-ob, deck: vocab, kind: word, lemma: ob, es: "si (en preguntas indirectas)", example: {de: "Ich weiß nicht, ob er kommt.", es: "No sé si viene."}}
+redemittel:
+  - {de: "Ich glaube, dass …", es: "Creo que …", situation: "opinar"}
+  - {de: "Wissen Sie, ob …?", es: "¿Sabe si …?", situation: "preguntar con cortesía", tone: formal}
+  - {de: "Ich komme etwas später, weil …", es: "Llego un poco más tarde porque …", situation: "avisar"}
+  - {de: "Wenn Sie Fragen haben, rufen Sie mich gern an.", es: "Si tiene preguntas, llámeme sin problema.", situation: "correo formal", tone: formal}
+  - {de: "Es tut mir leid, dass …", es: "Siento que …", situation: "disculparse"}

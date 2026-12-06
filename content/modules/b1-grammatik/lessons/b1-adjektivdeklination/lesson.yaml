@@ -1,0 +1,81 @@
+id: b1-adjektivdeklination
+title: "Terminaciones del adjetivo"
+level: B1
+skills: [adjective_endings]
+summary: "der neue / ein neuer / neuer: la información del caso aparece una vez."
+exercises:
+  - id: adj-gap-01
+    type: gap
+    prompt: "Escribe la terminación del adjetivo."
+    text: "Der neu___ Kollege kommt aus Polen."
+    answers: [[e]]
+    explanation: "der + adjetivo en nominativo singular → -e."
+  - id: adj-gap-02
+    type: gap
+    prompt: "Escribe la terminación del adjetivo."
+    text: "Ich habe einen neu___ Laptop."
+    answers: [[en]]
+    explanation: "Acusativo masculino (einen) → -en."
+  - id: adj-gap-03
+    type: gap
+    prompt: "Escribe la terminación del adjetivo."
+    text: "Das ist ein schnell___ Netz."
+    answers: [[es]]
+    explanation: "ein + neutro (das Netz) no indica el género → el adjetivo lo indica: -es."
+  - id: adj-gap-04
+    type: gap
+    prompt: "Escribe la terminación del adjetivo."
+    text: "Wir wohnen in einer klein___ Wohnung."
+    answers: [[en]]
+    explanation: "Dativo (in einer) → -en."
+  - id: adj-gap-05
+    type: gap
+    prompt: "Escribe la terminación (sin artículo)."
+    text: "Ich trinke gern heiß___ Kaffee."
+    answers: [[en]]
+    explanation: "Sin artículo, acusativo masculino → como «den»: heißen Kaffee."
+  - id: adj-gap-06
+    type: gap
+    prompt: "Escribe la terminación (sin artículo, dativo)."
+    text: "Brot mit frisch___ Butter."
+    answers: [[er]]
+    explanation: "mit + Dativ, die Butter → der → frischer Butter."
+  - id: adj-gap-07
+    type: gap
+    prompt: "Escribe la terminación. Si no lleva ninguna, deja el hueco vacío (o escribe -)."
+    text: "Die Wohnung ist sehr hell___."
+    answers: [["-", "", "—"]]
+    explanation: "Detrás de sein el adjetivo no lleva terminación: Die Wohnung ist hell."
+  - id: adj-ch-01
+    type: choice
+    prompt: "Elige la forma correcta."
+    text: "Mit den ___ Kollegen gehe ich essen."
+    options: [neue, neuen, neuer]
+    answer: 1
+    explanation: "Dativo plural → -en."
+  - id: adj-ch-02
+    type: choice
+    prompt: "Elige la forma correcta."
+    text: "Er ist ein ___ Techniker."
+    options: [guter, gute, guten]
+    answer: 0
+    explanation: "ein + masculino nominativo → el adjetivo marca el género: guter."
+  - id: adj-tr-01
+    type: transform
+    prompt: "Pon el adjetivo delante del sustantivo: «Ich kaufe einen … Router.»"
+    source: "Der Router ist schnell."
+    solutions: ["Ich kaufe einen schnellen Router."]
+    explanation: "Acusativo masculino con einen → schnellen."
+cards:
+  - {id: r-adj-def, deck: grammar, kind: rule, front: "Adjetivo tras der/die/das: ¿-e o -en?", back: "-e en nominativo singular y acusativo f/n; -en en todo lo demás."}
+  - {id: r-adj-ein, deck: grammar, kind: rule, front: "Adjetivo tras ein: ¿dónde cambia respecto a der?", back: "Nom m: ein neuer. Nom/Akk n: ein neues. El resto igual."}
+  - {id: r-adj-null, deck: grammar, kind: rule, front: "Adjetivo sin artículo", back: "Lleva la terminación del artículo: heißer Kaffee, kalte Milch, frisches Brot, mit frischem Brot."}
+  - {id: w-hell, deck: vocab, kind: adjective, lemma: hell, es: "luminoso, claro"}
+  - {id: w-langsam, deck: vocab, kind: adjective, lemma: langsam, es: lento}
+  - {id: w-zuverlaessig, deck: vocab, kind: adjective, lemma: zuverlässig, es: fiable}
+  - {id: w-guenstig, deck: vocab, kind: adjective, lemma: günstig, es: "barato, conveniente"}
+redemittel:
+  - {de: "Ich suche eine helle Zweizimmerwohnung.", es: "Busco un piso luminoso de dos habitaciones.", situation: "buscar piso"}
+  - {de: "Haben Sie das auch in einer anderen Größe?", es: "¿Lo tiene también en otra talla?", situation: "tienda", tone: formal}
+  - {de: "Das ist eine gute Idee!", es: "¡Es una buena idea!", situation: "opinar"}
+  - {de: "Ich hätte gern ein kleines Bier.", es: "Quisiera una cerveza pequeña.", situation: "pedir algo"}

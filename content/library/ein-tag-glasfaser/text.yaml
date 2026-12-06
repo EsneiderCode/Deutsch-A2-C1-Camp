@@ -1,0 +1,124 @@
+id: ein-tag-glasfaser
+title: Ein Tag auf der Glasfaser-Baustelle
+author: Deutsch Hub
+level: B1
+kind: adapted
+license: CC0 1.0 (texto original de Deutsch Hub)
+source_url: https://creativecommons.org/publicdomain/zero/1.0/
+year: 2026
+description: 'Un día de trabajo de un técnico de fibra óptica en un pueblo de Mecklemburgo: clientes, vecinos y
+  un problema inesperado. Vocabulario técnico real.'
+paragraphs:
+- Um halb sieben klingelt Davids Wecker. Draußen ist es noch dunkel, und es regnet. Er trinkt schnell einen Kaffee,
+  packt sein Werkzeug ein und fährt mit dem Firmenwagen los. Heute stehen drei Hausanschlüsse in einem kleinen Dorf
+  in der Nähe von Grimmen auf dem Plan.
+- 'Beim ersten Kunden, einem älteren Ehepaar, wird er schon erwartet. „Kommen Sie rein, junger Mann! Möchten Sie
+  einen Kaffee?“, fragt Frau Lehmann. David bedankt sich und erklärt, was er heute macht: „Ich verlege das Glasfaserkabel
+  vom Hausübergabepunkt im Keller bis zu Ihrem Router im Wohnzimmer. Danach messe ich die Leitung, und dann sollte
+  alles funktionieren.“'
+- 'Der Keller ist eng und voller Kartons. Herr Lehmann entschuldigt sich, weil er vergessen hat, Platz zu machen.
+  Gemeinsam räumen sie ein paar Kisten zur Seite. Dann bohrt David ein kleines Loch durch die Decke und zieht das
+  Kabel vorsichtig nach oben. Glasfaser ist empfindlich: Wenn man sie zu stark biegt, geht das Signal verloren.'
+- 'Nach zwei Stunden ist die Arbeit fertig. David schließt das Glasfasermodem an und misst die Dämpfung. Die Werte
+  sind gut. „Jetzt müssen wir nur noch warten, bis der Anbieter den Anschluss freischaltet“, sagt er. „Das passiert
+  normalerweise innerhalb von einem Tag.“ Frau Lehmann ist begeistert: „Endlich kann ich mit meinen Enkeln in Spanien
+  videotelefonieren, ohne dass das Bild ständig hängt!“'
+- 'Beim zweiten Haus gibt es ein Problem. Der Hausübergabepunkt fehlt, obwohl er laut Plan schon montiert sein sollte.
+  David ruft seinen Chef an. „Das kann eigentlich nicht sein“, sagt der Chef. „Das Tiefbau-Team war letzte Woche
+  da.“ Nach einigem Suchen finden sie die Lösung: Das Team hat das falsche Haus angeschlossen – nämlich das Nachbarhaus,
+  das noch gar keinen Vertrag hat.'
+- 'Der Nachbar, ein freundlicher Rentner, kommt neugierig heraus. Als David ihm die Situation erklärt, lacht er:
+  „Na, wenn das Kabel schon da ist, unterschreibe ich eben auch einen Vertrag!“ David gibt ihm die Telefonnummer
+  des Vertriebs und notiert alles für den Bericht. Den richtigen Anschluss muss das Tiefbau-Team nächste Woche nachholen.'
+- Am Nachmittag erledigt David den dritten Auftrag ohne Probleme. Um fünf Uhr fährt er zurück ins Lager, lädt die
+  Messwerte hoch und schreibt seinen Tagesbericht. Auf dem Heimweg denkt er an den Rentner und muss lächeln. Manchmal
+  sind die Fehler der anderen gar nicht so schlecht – zumindest für den Vertrieb.
+glossary:
+- surface: Werkzeug
+  lemma: Werkzeug
+  es: herramientas
+  gender: n
+  plural: Werkzeuge
+- surface: Firmenwagen
+  lemma: Firmenwagen
+  es: coche de empresa
+  gender: m
+  plural: Firmenwagen
+- surface: Hausanschlüsse
+  lemma: Hausanschluss
+  es: acometidas a viviendas
+  gender: m
+  plural: Hausanschlüsse
+- surface: Hausübergabepunkt
+  lemma: Hausübergabepunkt
+  es: punto de entrega en la casa (HÜP)
+  gender: m
+  plural: Hausübergabepunkte
+- surface: verlege
+  lemma: verlegen
+  es: tender, colocar (un cable)
+- surface: bohrt
+  lemma: bohren
+  es: taladra
+- surface: Decke
+  lemma: Decke
+  es: techo (de una habitación)
+  gender: f
+  plural: Decken
+  note: 'Ojo: también significa manta.'
+- surface: empfindlich
+  lemma: empfindlich
+  es: delicado, sensible
+- surface: biegt
+  lemma: biegen
+  es: dobla
+- surface: Dämpfung
+  lemma: Dämpfung
+  es: atenuación
+  gender: f
+  plural: Dämpfungen
+- surface: freischaltet
+  lemma: freischalten
+  es: activa (un servicio)
+- surface: Tiefbau-Team
+  lemma: Tiefbau
+  es: equipo de obra civil (zanjas)
+  gender: m
+  plural: —
+- surface: Rentner
+  lemma: Rentner
+  es: jubilado
+  gender: m
+  plural: Rentner
+- surface: Vertriebs
+  lemma: Vertrieb
+  es: departamento comercial, ventas
+  gender: m
+  plural: —
+- surface: nachholen
+  lemma: nachholen
+  es: recuperar, hacer más tarde
+- surface: Lager
+  lemma: Lager
+  es: almacén
+  gender: n
+  plural: Lager
+questions:
+- q: Warum muss man beim Glasfaserkabel vorsichtig sein?
+  options:
+  - Es ist sehr teuer.
+  - Wenn man es zu stark biegt, geht das Signal verloren.
+  - Es ist elektrisch gefährlich.
+  answer: 1
+- q: Was war das Problem beim zweiten Haus?
+  options:
+  - Der Kunde war nicht zu Hause.
+  - Das Tiefbau-Team hat das falsche Haus angeschlossen.
+  - Das Kabel war kaputt.
+  answer: 1
+- q: Wie reagiert der Nachbar?
+  options:
+  - Er ist wütend.
+  - Er ruft die Polizei.
+  - Er will auch einen Vertrag.
+  answer: 2

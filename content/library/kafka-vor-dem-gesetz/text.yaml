@@ -1,0 +1,161 @@
+id: kafka-vor-dem-gesetz
+title: Vor dem Gesetz
+author: Franz Kafka
+level: C1
+kind: original
+license: Dominio público (Franz Kafka, †1924)
+source_url: https://de.wikisource.org/wiki/Vor_dem_Gesetz
+year: 1915
+description: 'La parábola del guardián de la puerta: un hombre del campo espera toda su vida para entrar en la Ley.
+  Kafka en una página: sintaxis compleja, Konjunktiv y mucha ironía.'
+notes: Texto de Wikisource (Selbstwehr, Praga, 1915). Ortografía de ß modernizada (daß → dass). Wikisource tiene
+  además una versión en audio.
+paragraphs:
+- Vor dem Gesetz steht ein Türhüter. Zu diesem Türhüter kommt ein Mann vom Lande und bittet um Eintritt in das Gesetz.
+  Aber der Türhüter sagt, dass er ihm jetzt den Eintritt nicht gewähren könne. Der Mann überlegt und fragt dann,
+  ob er also später werde eintreten dürfen. „Es ist möglich,“ sagt der Türhüter, „jetzt aber nicht.“
+- 'Da das Tor zum Gesetz offen steht wie immer und der Türhüter beiseite tritt, bückt sich der Mann, um durch das
+  Tor in das Innere zu sehen. Als der Türhüter das merkt, lacht er und sagt: „Wenn es dich so lockt, versuche es
+  doch trotz meines Verbotes hineinzugehen. Merke aber: Ich bin mächtig. Und ich bin nur der unterste Türhüter.
+  Von Saal zu Saal stehen aber Türhüter, einer mächtiger als der andere. Schon den Anblick des Dritten kann nicht
+  einmal ich mehr ertragen.“'
+- Solche Schwierigkeiten hat der Mann vom Lande nicht erwartet; das Gesetz soll doch jedem und immer zugänglich
+  sein, denkt er, aber als er jetzt den Türhüter in seinem Pelzmantel genauer ansieht, seine große Spitznase, den
+  langen, dünnen, schwarzen tartarischen Bart, entschließt er sich doch lieber zu warten, bis er die Erlaubnis zum
+  Eintritt bekommt.
+- Der Türhüter gibt ihm einen Schemel und lässt ihn seitwärts von der Tür sich niedersetzen. Dort sitzt er Tage
+  und Jahre. Er macht viele Versuche eingelassen zu werden und ermüdet den Türhüter durch seine Bitten. Der Türhüter
+  stellt öfters kleine Verhöre mit ihm an, fragt ihn über seine Heimat aus und nach vielem andern, es sind aber
+  teilnahmslose Fragen, wie sie große Herren stellen, und zum Schlusse sagt er ihm immer wieder, dass er ihn noch
+  nicht einlassen könne.
+- 'Der Mann, der sich für seine Reise mit vielem ausgerüstet hat, verwendet alles, und sei es noch so wertvoll,
+  um den Türhüter zu bestechen. Dieser nimmt zwar alles an, aber sagt dabei: „Ich nehme es nur an, damit du nicht
+  glaubst, etwas versäumt zu haben.“ Während der vielen Jahre beobachtet der Mann den Türhüter fast ununterbrochen.
+  Er vergisst die andern Türhüter und dieser erste scheint ihm das einzige Hindernis für den Eintritt in das Gesetz.'
+- Er verflucht den unglücklichen Zufall, in den ersten Jahren rücksichtslos und laut, später als er alt wird, brummt
+  er nur noch vor sich hin. Er wird kindisch und da er in dem jahrelangen Studium des Türhüters auch die Flöhe in
+  seinem Pelzkragen erkannt hat, bittet er auch die Flöhe ihm zu helfen und den Türhüter umzustimmen.
+- Schließlich wird sein Augenlicht schwach und er weiß nicht, ob es um ihn wirklich dunkler wird oder ob ihn nur
+  seine Augen täuschen. Wohl aber erkennt er jetzt im Dunkel einen Glanz, der unverlöschlich aus der Türe des Gesetzes
+  bricht.
+- Nun lebt er nicht mehr lange. Vor seinem Tode sammeln sich in seinem Kopfe alle Erfahrungen der ganzen Zeit zu
+  einer Frage, die er bisher an den Türhüter noch nicht gestellt hat. Er winkt ihm zu, da er seinen erstarrenden
+  Körper nicht mehr aufrichten kann. Der Türhüter muss sich tief zu ihm hinunterneigen, denn der Größenunterschied
+  hat sich sehr zu ungunsten des Mannes verändert. „Was willst du denn jetzt noch wissen?“ fragt der Türhüter, „du
+  bist unersättlich.“
+- '„Alle streben doch nach dem Gesetz,“ sagt der Mann, „wieso kommt es, dass in den vielen Jahren niemand außer
+  mir Einlaß verlangt hat?“ Der Türhüter erkennt, dass der Mann schon an seinem Ende ist und, um sein vergehendes
+  Gehör noch zu erreichen, brüllt er ihn an: „Hier konnte niemand sonst Einlaß erhalten, denn dieser Eingang war
+  nur für dich bestimmt. Ich gehe jetzt und schließe ihn.“'
+glossary:
+- surface: Türhüter
+  lemma: Türhüter
+  es: guardián de la puerta
+  gender: m
+  plural: Türhüter
+- surface: Gesetz
+  lemma: Gesetz
+  es: la Ley
+  gender: n
+  plural: Gesetze
+- surface: Eintritt
+  lemma: Eintritt
+  es: entrada
+  gender: m
+  plural: Eintritte
+- surface: gewähren
+  lemma: gewähren
+  es: conceder
+- surface: bückt
+  lemma: sich bücken
+  es: se agacha
+- surface: lockt
+  lemma: locken
+  es: atrae, tienta
+- surface: mächtig
+  lemma: mächtig
+  es: poderoso
+- surface: Anblick
+  lemma: Anblick
+  es: visión, vista
+  gender: m
+  plural: Anblicke
+- surface: ertragen
+  lemma: ertragen
+  es: soportar
+- surface: zugänglich
+  lemma: zugänglich
+  es: accesible
+- surface: Schemel
+  lemma: Schemel
+  es: taburete
+  gender: m
+  plural: Schemel
+- surface: Verhöre
+  lemma: Verhör
+  es: interrogatorios
+  gender: n
+  plural: Verhöre
+- surface: teilnahmslose
+  lemma: teilnahmslos
+  es: indiferentes
+- surface: bestechen
+  lemma: bestechen
+  es: sobornar
+- surface: versäumt
+  lemma: versäumen
+  es: dejar pasar, desaprovechar
+- surface: Hindernis
+  lemma: Hindernis
+  es: obstáculo
+  gender: n
+  plural: Hindernisse
+- surface: verflucht
+  lemma: verfluchen
+  es: maldice
+- surface: Flöhe
+  lemma: Floh
+  es: pulgas
+  gender: m
+  plural: Flöhe
+- surface: umzustimmen
+  lemma: umstimmen
+  es: hacer cambiar de opinión
+- surface: Glanz
+  lemma: Glanz
+  es: resplandor
+  gender: m
+  plural: —
+- surface: unersättlich
+  lemma: unersättlich
+  es: insaciable
+- surface: Einlass
+  lemma: Einlass
+  es: admisión, entrada
+  gender: m
+  plural: —
+- surface: Einlaß
+  lemma: Einlass
+  es: admisión, entrada (ortografía antigua)
+  gender: m
+  plural: —
+questions:
+- q: ¿Qué responde el guardián al principio?
+  options:
+  - Que nunca podrá entrar
+  - Que ahora no, pero quizá más tarde
+  - Que pase si paga
+  answer: 1
+  explanation: „Es ist möglich,“ sagt der Türhüter, „jetzt aber nicht.“
+- q: ¿Por qué acepta el guardián los regalos?
+  options:
+  - Porque es corrupto
+  - Para que el hombre no piense que no lo ha intentado todo
+  - Para dejarle entrar
+  answer: 1
+- q: ¿Qué le revela el guardián al final?
+  options:
+  - Que la puerta era solo para él
+  - Que la Ley no existe
+  - Que otros han entrado
+  answer: 0

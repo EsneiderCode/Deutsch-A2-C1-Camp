@@ -1,5 +1,6 @@
 import { Fragment, useEffect, useMemo, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
+import TutorChat, { useAiStatus } from "../components/TutorChat";
 import { Bar, Button, Card, ErrorBox, Kbd, LevelBadge, Loading } from "../components/ui";
 import { api, ARTICLE, type Gender, type Lookup, type ReaderText, type Token } from "../lib/api";
 import { useSettings } from "../lib/settings";
@@ -11,6 +12,12 @@ const key = (t: Token) => (t.s || t.l || t.t).toLowerCase();
 
 export default function ReaderPage() {
   const { id = "" } = useParams();
+  const [params] = useSearchParams();
+  const navigate = useNavigate();
+  const part = Number(params.get("part") ?? 0);
+  const from = params.get("from") !== null ? Number(params.get("from")) : null;
+  const to = params.get("to") !== null ? Number(params.get("to")) : null;
+  const daily = params.get("daily") === "1";
   const { settings, update } = useSettings();
   const [text, setText] = useState<ReaderText | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -22,13 +29,18 @@ export default function ReaderPage() {
 
   useEffect(() => {
     setText(null);
-    api.text(id).then((t) => {
+    setActive(null);
+    api.text(id, part).then((t) => {
       setText(t);
       setKnown(new Set(t.known.map((x) => x.toLowerCase())));
       setStudying(new Set(t.studying.map((x) => x.toLowerCase())));
     }).catch((e) => setError(String(e)));
     return () => stopSpeaking();
-  }, [id]);
+  }, [id, part]);
+
+  useEffect(() => {
+    if (text && from !== null) setTimeout(() => document.getElementById(`p-${from}`)?.scrollIntoView({ behavior: "smooth", block: "center" }), 200);
+  }, [text, from]);
 
   const activeTok = active && text ? text.paragraphs[active.p][active.s][active.t] : null;
   const activeSentence = active && text ? sentenceText(text.paragraphs[active.p][active.s]) : "";
@@ -95,6 +107,15 @@ export default function ReaderPage() {
           {text.author}{text.year ? ` · ${text.year}` : ""} · {text.license} · <a className="underline hover:text-zinc-200" href={text.source_url} target="_blank" rel="noreferrer">fuente</a>
         </p>
         {text.notes && <p className="mt-2 max-w-2xl text-xs text-zinc-500">{text.notes}</p>}
+        {text.parts.length > 1 && (
+          <div className="mt-3 flex items-center gap-2 text-sm">
+            <span className="text-zinc-500">Parte</span>
+            <select value={text.part} onChange={(e) => navigate(`/leer/${text.id}?part=${e.target.value}`)} className="max-w-md rounded-md border border-zinc-700 bg-zinc-800 px-2 py-1">
+              {text.parts.map((t, i) => <option key={i} value={i}>{i + 1}. {t}</option>)}
+            </select>
+            <span className="text-zinc-500">de {text.parts.length}</span>
+          </div>
+        )}
 
         <div className="mt-4 flex flex-wrap items-center gap-4 rounded-lg bg-zinc-900 px-4 py-3 text-sm">
           <div className="flex min-w-48 flex-1 items-center gap-2">
@@ -118,7 +139,7 @@ export default function ReaderPage() {
         <div className={`mt-6 font-serif text-[1.3rem] leading-[1.9] text-zinc-100 ${text.verse ? "" : "text-pretty"}`}>
           {text.paragraphs.map((para, pi) => (
             <Fragment key={pi}>
-              <div className="group relative mb-6 pl-9">
+              <div id={`p-${pi}`} className={`group relative mb-6 pl-9 transition ${from !== null && to !== null ? (pi >= from && pi < to ? "border-l-2 border-amber-500/60" : "opacity-40") : ""}`}>
                 <button
                   className={`absolute left-0 top-1 rounded-md px-1.5 text-base transition ${speaking === `${pi}` ? "text-amber-400" : "text-zinc-600 hover:text-amber-400"}`}
                   title="Escuchar párrafo"
@@ -163,7 +184,13 @@ export default function ReaderPage() {
           ))}
         </div>
 
+        <ReadingFooter text={text} from={from} to={to} daily={daily} onGo={(q) => navigate(`/leer/${text.id}?${q}`)} onDailyDone={() => navigate("/")} />
         {text.questions.length > 0 && <Questions questions={text.questions} />}
+        <TutorChat
+          label="Tutor de lectura"
+          context={{ kind: "reading", passage: activeSentence ? `Frase: ${activeSentence}\n\nPárrafo: ${active ? text.paragraphs[active.p].map(sentenceText).join(" ") : ""}` : text.paragraphs.slice(from ?? 0, to ?? 4).map((p) => p.map(sentenceText).join(" ")).join("\n\n").slice(0, 3500) }}
+          intro="¿Hay una frase que no entiendes? Pulsa en una palabra de esa frase y pregúntame: te ayudo a descifrarla paso a paso."
+        />
         <p className="mt-10 text-xs text-zinc-600">Análisis: {text.nlp_model}. Pulsa una palabra para ver su significado · <Kbd>←</Kbd> <Kbd>→</Kbd> palabra anterior/siguiente · <Kbd>Esc</Kbd> cerrar.</p>
       </article>
 
@@ -209,8 +236,24 @@ function WordPanel({
   const { settings } = useSettings();
   const [es, setEs] = useState("");
   const [saved, setSaved] = useState<string | null>(null);
+  const ai = useAiStatus();
+  const [aiInfo, setAiInfo] = useState<Record<string, string | boolean | null> | null>(null);
+  const [aiBusy, setAiBusy] = useState(false);
+  const askAi = async () => {
+    setAiBusy(true);
+    try {
+      const r = await api.aiLookup(tok.t, sentence);
+      setAiInfo(r);
+      if (r.es_context) setEs(String(r.es_context));
+    } catch (e) {
+      setAiInfo({ explanation: String(e) });
+    } finally {
+      setAiBusy(false);
+    }
+  };
   useEffect(() => {
     setSaved(null);
+    setAiInfo(null);
     setEs(info ? info.es_context || info.es.slice(0, 3).join(", ") : "");
   }, [info]);
 
@@ -283,6 +326,18 @@ function WordPanel({
         </div>
       )}
 
+      {aiInfo && (
+        <div className="mt-3 rounded-lg border border-amber-900/60 bg-amber-950/20 p-3 text-sm">
+          <div className="text-xs uppercase tracking-wide text-amber-400">IA en contexto</div>
+          {aiInfo.lemma && <div className="font-serif">{aiInfo.gender ? `${ARTICLE[aiInfo.gender as Gender] ?? ""} ` : ""}{String(aiInfo.lemma)}{aiInfo.plural ? ` · Pl. ${aiInfo.plural}` : ""}{aiInfo.partizip2 ? ` · ${aiInfo.praeteritum ?? ""} – ${aiInfo.partizip2}` : ""}{aiInfo.preposition ? ` · ${aiInfo.preposition}` : ""}</div>}
+          {aiInfo.es_context && <div className="text-zinc-100">{String(aiInfo.es_context)}</div>}
+          {aiInfo.explanation && <div className="mt-1 text-zinc-400">{String(aiInfo.explanation)}</div>}
+        </div>
+      )}
+      {ai?.available && !aiInfo && (
+        <button onClick={askAi} disabled={aiBusy} className="mt-3 text-sm text-amber-400 hover:underline">{aiBusy ? "Preguntando…" : "✨ Preguntar a la IA por esta palabra en esta frase"}</button>
+      )}
+
       <div className="mt-4 rounded-lg border border-zinc-800 p-3">
         <div className="text-xs text-zinc-500">Frase</div>
         <p className="mt-1 font-serif text-zinc-300">{sentence}</p>
@@ -329,5 +384,39 @@ function Questions({ questions }: { questions: ReaderText["questions"] }) {
         ))}
       </ol>
     </Card>
+  );
+}
+
+function ReadingFooter({ text, from, to, daily, onGo, onDailyDone }: {
+  text: ReaderText; from: number | null; to: number | null; daily: boolean; onGo: (query: string) => void; onDailyDone: () => void;
+}) {
+  const [saved, setSaved] = useState<string | null>(null);
+  const lastPart = text.part >= text.parts.length - 1;
+  const finishFragment = async () => {
+    await api.readingProgress({ text_id: text.id, part: text.part, paragraph: to ?? text.paragraphs.length, finished: lastPart && (to ?? 0) >= text.paragraphs.length, daily });
+    if (daily) onDailyDone();
+    else setSaved("✓ Guardado");
+  };
+  const finishPart = async () => {
+    await api.readingProgress({ text_id: text.id, part: lastPart ? text.part : text.part + 1, paragraph: 0, finished: lastPart });
+    if (lastPart) setSaved("✓ Texto terminado. ¡Bien hecho!");
+    else onGo(`part=${text.part + 1}`);
+  };
+  return (
+    <div className="mt-8 flex flex-wrap items-center gap-3 border-t border-zinc-900 pt-6 font-sans">
+      {from !== null && to !== null ? (
+        <>
+          <Button onClick={finishFragment}>✓ Terminar fragmento{daily ? " (sesión de hoy)" : ""}</Button>
+          <Button variant="ghost" onClick={() => onGo(`part=${text.part}`)}>Ver la parte entera</Button>
+        </>
+      ) : (
+        <>
+          {text.part > 0 && <Button variant="ghost" onClick={() => onGo(`part=${text.part - 1}`)}>← Parte anterior</Button>}
+          <Button onClick={finishPart}>{lastPart ? "✓ Marcar texto como leído" : "✓ Leída · siguiente parte →"}</Button>
+        </>
+      )}
+      {saved && <span className="text-sm text-emerald-400">{saved}</span>}
+      {text.position.finished ? <span className="text-sm text-zinc-500">Ya lo terminaste antes.</span> : null}
+    </div>
   );
 }

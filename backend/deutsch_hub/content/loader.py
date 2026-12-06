@@ -18,6 +18,8 @@ from deutsch_hub.content.schemas import (
     Module,
     Roadmap,
     Sources,
+    WritingSet,
+    WritingTask,
 )
 
 
@@ -55,6 +57,7 @@ class Content:
     text_dirs: dict[str, Path] = field(default_factory=dict)
     decks: dict[str, Deck] = field(default_factory=dict)
     sources: Sources | None = None
+    writing: dict[str, WritingTask] = field(default_factory=dict)
 
     def all_cards(self) -> list[tuple[str, Card]]:
         """(origin, card) for every card in lessons and decks."""
@@ -105,6 +108,12 @@ def load_content(root: Path | None = None) -> Content:
     for kfile in sorted((root / "decks").glob("*.yaml")):
         d = Deck.model_validate(read_yaml(kfile))
         content.decks[d.id] = d
+
+    for wfile in sorted((root / "writing").glob("*.yaml")):
+        for task in WritingSet.model_validate(read_yaml(wfile)).tasks:
+            if task.id in content.writing:
+                raise ContentError(f"{wfile}: tarea de escritura duplicada '{task.id}'")
+            content.writing[task.id] = task
 
     sfile = root / "sources.yaml"
     if sfile.exists():

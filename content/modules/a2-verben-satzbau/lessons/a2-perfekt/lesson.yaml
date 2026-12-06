@@ -1,0 +1,104 @@
+id: a2-perfekt
+title: "Perfekt: haben o sein"
+level: A2
+skills: [perfekt]
+summary: "El pasado hablado: haben/sein + Partizip II, regulares, irregulares, separables y -ieren."
+exercises:
+  - id: perf-ch-01
+    type: choice
+    prompt: "¿haben o sein?"
+    text: "Wir ___ gestern nach Hamburg gefahren."
+    options: [haben, sind]
+    answer: 1
+    explanation: "fahren (de un lugar a otro) → sein: Wir sind gefahren."
+  - id: perf-ch-02
+    type: choice
+    prompt: "¿haben o sein?"
+    text: "Ich ___ den ganzen Tag gearbeitet."
+    options: [habe, bin]
+    answer: 0
+    explanation: "arbeiten no es movimiento ni cambio de estado → haben."
+  - id: perf-ch-03
+    type: choice
+    prompt: "¿haben o sein?"
+    text: "Was ___ passiert?"
+    options: [hat, ist]
+    answer: 1
+    explanation: "passieren usa sein: Was ist passiert?"
+  - id: perf-gap-01
+    type: gap
+    prompt: "Escribe el Partizip II del verbo entre paréntesis."
+    text: "Ich habe ein neues Handy ___. (kaufen)"
+    answers: [[gekauft]]
+    explanation: "Regular: ge + kauf + t → gekauft."
+  - id: perf-gap-02
+    type: gap
+    prompt: "Escribe el Partizip II (verbo irregular)."
+    text: "Hast du schon ___? (essen)"
+    answers: [[gegessen]]
+    explanation: "essen es irregular: gegessen."
+  - id: perf-gap-03
+    type: gap
+    prompt: "Escribe el Partizip II (verbo separable)."
+    text: "Der Techniker ist um acht Uhr ___. (ankommen)"
+    answers: [[angekommen]]
+    explanation: "Separable: an + ge + kommen → angekommen. Y con sein, porque es movimiento."
+  - id: perf-gap-04
+    type: gap
+    prompt: "Escribe el Partizip II (¡ojo con el prefijo!)."
+    text: "Ich habe die Aufgabe nicht ___. (verstehen)"
+    answers: [[verstanden]]
+    explanation: "ver- es inseparable: no lleva ge- → verstanden."
+  - id: perf-gap-05
+    type: gap
+    prompt: "Escribe el Partizip II (verbo en -ieren)."
+    text: "Er hat den Router ___. (reparieren)"
+    answers: [[repariert]]
+    explanation: "Los verbos en -ieren no llevan ge-: repariert."
+  - id: perf-gap-06
+    type: gap
+    prompt: "Completa con el auxiliar y el participio."
+    text: "Gestern ___ ich lange ___. (schlafen)"
+    answers: [[habe], [geschlafen]]
+    explanation: "schlafen no es movimiento → habe … geschlafen (irregular)."
+  - id: perf-order-01
+    type: order
+    prompt: "Ordena la frase (auxiliar en posición 2, participio al final)."
+    tokens: [Gestern, habe, ich, mit dem Chef, gesprochen]
+    solutions: ["Gestern habe ich mit dem Chef gesprochen."]
+    explanation: "Gestern (1) + habe (2) + sujeto + resto + participio al final."
+  - id: perf-order-02
+    type: order
+    prompt: "Ordena la subordinada: en una frase con weil, el auxiliar va al final."
+    tokens: [Ich bin müde, weil, ich, lange, gearbeitet, habe]
+    solutions: ["Ich bin müde, weil ich lange gearbeitet habe."]
+    explanation: "En la subordinada: … participio + auxiliar al final: gearbeitet habe."
+  - id: perf-tr-01
+    type: transform
+    prompt: "Pasa la frase a Perfekt."
+    source: "Ich fahre mit dem Bus zur Arbeit."
+    solutions: ["Ich bin mit dem Bus zur Arbeit gefahren."]
+    explanation: "fahren → bin … gefahren (movimiento)."
+  - id: perf-tr-02
+    type: transform
+    prompt: "Pasa la frase a Perfekt."
+    source: "Wir kaufen am Samstag ein."
+    solutions: ["Wir haben am Samstag eingekauft."]
+    explanation: "einkaufen es separable: haben … eingekauft."
+cards:
+  - {id: v-fahren, deck: verbs, kind: verb, lemma: fahren, es: "ir (en vehículo), conducir", verb: {praeteritum: fuhr, partizip2: gefahren, auxiliary: haben/sein}, note: "sein si es ir a un sitio; haben si conduces algo: Ich habe das Auto gefahren."}
+  - {id: v-gehen, deck: verbs, kind: verb, lemma: gehen, es: "ir (a pie)", verb: {praeteritum: ging, partizip2: gegangen, auxiliary: sein}}
+  - {id: v-essen, deck: verbs, kind: verb, lemma: essen, es: comer, verb: {praeteritum: aß, partizip2: gegessen, auxiliary: haben}}
+  - {id: v-schlafen, deck: verbs, kind: verb, lemma: schlafen, es: dormir, verb: {praeteritum: schlief, partizip2: geschlafen, auxiliary: haben}}
+  - {id: v-bleiben, deck: verbs, kind: verb, lemma: bleiben, es: quedarse, verb: {praeteritum: blieb, partizip2: geblieben, auxiliary: sein}}
+  - {id: v-verstehen, deck: verbs, kind: verb, lemma: verstehen, es: entender, verb: {praeteritum: verstand, partizip2: verstanden, auxiliary: haben}}
+  - {id: v-sprechen, deck: verbs, kind: verb, lemma: sprechen, es: hablar, verb: {praeteritum: sprach, partizip2: gesprochen, auxiliary: haben, preposition: "mit + Dat / über + Akk"}}
+  - {id: v-werden, deck: verbs, kind: verb, lemma: werden, es: "volverse, llegar a ser", verb: {praeteritum: wurde, partizip2: geworden, auxiliary: sein}}
+  - {id: r-perfekt-sein, deck: grammar, kind: rule, front: "Perfekt: ¿qué verbos usan sein?", back: "Movimiento de un lugar a otro (gehen, fahren), cambio de estado (aufstehen, werden) y sein, bleiben, passieren."}
+  - {id: r-perfekt-ge, deck: grammar, kind: rule, front: "¿Qué verbos NO llevan ge- en el Partizip II?", back: "Los que empiezan por be-, ver-, er-, ent-, ge-, zer-, emp-, miss- y los terminados en -ieren: besucht, verstanden, repariert."}
+redemittel:
+  - {de: "Was hast du am Wochenende gemacht?", es: "¿Qué hiciste el fin de semana?", situation: "conversación"}
+  - {de: "Ich bin gestern spät nach Hause gekommen.", es: "Ayer llegué tarde a casa.", situation: "contar"}
+  - {de: "Das habe ich leider vergessen.", es: "Lo siento, se me ha olvidado.", situation: "disculparse"}
+  - {de: "Wie war dein Urlaub? – Toll, wir sind viel gewandert.", es: "¿Qué tal tus vacaciones? – Genial, caminamos mucho.", situation: "conversación"}
+  - {de: "Ich habe den Auftrag schon erledigt.", es: "Ya he terminado el encargo.", situation: "trabajo"}

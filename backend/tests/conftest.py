@@ -12,6 +12,13 @@ def temp_db(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "DICT_PATH", tmp_path / "no-dictionary.db")
     dictionary.get_dictionary.cache_clear()
     reader._fixed_cache.clear()
+    monkeypatch.setattr(config, "USER_LIBRARY_DIR", tmp_path / "user_library")
+    from deutsch_hub import ai
+
+    ai.set_provider(None)
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    monkeypatch.delenv("OPENAI_API_KEY", raising=False)
+    monkeypatch.setattr(config, "load_dotenv", lambda: None)
     conn = db.connect(tmp_path / "test.db")
     db.set_conn(conn)
     yield conn

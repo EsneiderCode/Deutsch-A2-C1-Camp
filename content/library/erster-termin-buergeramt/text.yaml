@@ -1,0 +1,109 @@
+id: erster-termin-buergeramt
+title: Der erste Termin beim Bürgeramt
+author: Deutsch Hub
+level: A2
+kind: adapted
+license: CC0 1.0 (texto original de Deutsch Hub)
+source_url: https://creativecommons.org/publicdomain/zero/1.0/
+year: 2026
+description: Carlos acaba de llegar a Alemania y tiene que empadronarse (Anmeldung). Vocabulario real del Bürgeramt.
+paragraphs:
+- 'Carlos ist vor zwei Wochen nach Deutschland gekommen. Er hat eine Arbeit in einer kleinen Firma in Rostock gefunden
+  und wohnt jetzt in einer Wohnung mit zwei Zimmern. Aber zuerst muss er etwas Wichtiges machen: Er muss sich beim
+  Bürgeramt anmelden.'
+- 'Sein Kollege Jan erklärt ihm: „In Deutschland musst du dich innerhalb von zwei Wochen anmelden. Ohne Anmeldung
+  bekommst du keine Steuer-ID, und ohne Steuer-ID ist es schwierig mit dem Gehalt.“ Carlos ist ein bisschen nervös.
+  Sein Deutsch ist noch nicht so gut.'
+- 'Am Abend sucht Carlos im Internet einen Termin. Es gibt nicht viele freie Termine, aber am Donnerstag um 9:15
+  Uhr ist noch etwas frei. Er bucht den Termin sofort. Dann liest er die Liste: Er braucht seinen Pass, das Anmeldeformular
+  und die Wohnungsgeberbestätigung von seinem Vermieter.'
+- 'Die Wohnungsgeberbestätigung hat er noch nicht. Er schreibt seinem Vermieter eine E-Mail: „Sehr geehrter Herr
+  Schulz, für die Anmeldung beim Bürgeramt brauche ich die Wohnungsgeberbestätigung. Könnten Sie sie mir bitte bis
+  Mittwoch schicken? Vielen Dank! Mit freundlichen Grüßen, Carlos Pérez.“ Am Dienstag kommt die Antwort mit dem
+  Dokument im Anhang. Carlos druckt es aus.'
+- 'Am Donnerstag ist Carlos schon um neun Uhr da. Im Wartebereich sitzen viele Leute. Auf einem Bildschirm stehen
+  Nummern. Um 9:20 Uhr sieht er seine Nummer: „A47 – Platz 5“. Er geht zu Platz 5. Eine freundliche Frau sagt: „Guten
+  Morgen! Was kann ich für Sie tun?“ – „Guten Morgen. Ich möchte mich anmelden.“'
+- Die Frau nimmt seinen Pass und die Papiere und tippt etwas in den Computer. „Sind Sie verheiratet?“, fragt sie.
+  „Ja.“ – „Zieht Ihre Frau auch nach Rostock?“ – „Ja, nächsten Monat.“ – „Dann muss sie auch einen Termin machen.
+  Unterschreiben Sie bitte hier.“ Carlos unterschreibt. Nach zehn Minuten bekommt er die Meldebescheinigung.
+- '„Ihre Steuer-ID bekommen Sie in zwei bis vier Wochen per Post“, sagt die Frau. „Vielen Dank! Schönen Tag noch!“,
+  sagt Carlos. Vor dem Bürgeramt ruft er Jan an: „Es hat geklappt! Und ich habe alles verstanden.“ Jan lacht: „Siehst
+  du? Dein Deutsch ist besser, als du denkst.“'
+glossary:
+- surface: Bürgeramt
+  lemma: Bürgeramt
+  es: oficina municipal de atención al ciudadano
+  gender: n
+  plural: Bürgerämter
+- surface: anmelden
+  lemma: sich anmelden
+  es: empadronarse, registrarse
+- surface: Anmeldung
+  lemma: Anmeldung
+  es: empadronamiento, registro
+  gender: f
+  plural: Anmeldungen
+- surface: Steuer-ID
+  lemma: Steuer-ID
+  es: número de identificación fiscal
+  gender: f
+  plural: Steuer-IDs
+- surface: Gehalt
+  lemma: Gehalt
+  es: sueldo
+  gender: n
+  plural: Gehälter
+- surface: Wohnungsgeberbestätigung
+  lemma: Wohnungsgeberbestätigung
+  es: certificado del casero (para empadronarse)
+  gender: f
+  plural: Wohnungsgeberbestätigungen
+- surface: Vermieter
+  lemma: Vermieter
+  es: casero, arrendador
+  gender: m
+  plural: Vermieter
+- surface: Anhang
+  lemma: Anhang
+  es: archivo adjunto
+  gender: m
+  plural: Anhänge
+- surface: Wartebereich
+  lemma: Wartebereich
+  es: sala de espera
+  gender: m
+  plural: Wartebereiche
+- surface: Bildschirm
+  lemma: Bildschirm
+  es: pantalla
+  gender: m
+  plural: Bildschirme
+- surface: Meldebescheinigung
+  lemma: Meldebescheinigung
+  es: certificado de empadronamiento
+  gender: f
+  plural: Meldebescheinigungen
+- surface: geklappt
+  lemma: klappen
+  es: salir bien, funcionar
+  note: Es hat geklappt! = ¡Ha salido bien!
+questions:
+- q: Bis wann muss man sich in Deutschland anmelden?
+  options:
+  - innerhalb von zwei Wochen
+  - innerhalb von zwei Monaten
+  - nach einem Jahr
+  answer: 0
+- q: Welches Dokument fehlt Carlos zuerst?
+  options:
+  - der Pass
+  - die Wohnungsgeberbestätigung
+  - die Steuer-ID
+  answer: 1
+- q: Wie bekommt Carlos die Steuer-ID?
+  options:
+  - sofort im Bürgeramt
+  - per E-Mail
+  - per Post
+  answer: 2

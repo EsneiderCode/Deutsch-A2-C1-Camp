@@ -19,6 +19,18 @@ SKILL_NAMES = {
     "word_order": "Orden de la frase (verbo en posición 2, subordinadas)",
     "modal_verbs": "Verbos modales",
     "adjective_endings": "Terminaciones de adjetivos",
+    "subordinate_clauses": "Oraciones subordinadas",
+    "relative_clauses": "Oraciones de relativo",
+    "praeteritum": "Präteritum",
+    "konjunktiv2": "Konjunktiv II",
+    "passive": "Voz pasiva",
+    "connectors": "Conectores",
+    "nominalization": "Nominalización y genitivo",
+    "verbs_prepositions": "Verbos con preposición",
+    "konjunktiv1": "Konjunktiv I y estilo indirecto",
+    "participle_attributes": "Participios como atributo",
+    "funktionsverbgefuege": "Funktionsverbgefüge",
+    "modal_subjective": "Modales de suposición",
 }
 
 
@@ -98,7 +110,7 @@ def score(diag: Diagnostic, answers: dict[str, int], content: Content) -> dict:
                         }
                     )
         else:
-            plan.append({"lesson_id": None, "title": s["name"], "module_id": None, "reason": "Módulo previsto en la Fase 2"})
+            plan.append({"lesson_id": None, "title": s["name"], "module_id": None, "reason": "Sin lección específica todavía: practícalo con el tutor y la escritura"})
     total_ok = sum(s["correct"] for s in skills)
     total = sum(s["total"] for s in skills)
     return {

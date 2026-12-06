@@ -1,0 +1,81 @@
+id: b1-nebensaetze
+title: "Subordinadas: obwohl, damit, als/wenn…"
+level: B1
+skills: [subordinate_clauses, connectors]
+summary: "Concesión, finalidad y tiempo: obwohl, damit / um … zu, als / wenn, bevor, nachdem."
+exercises:
+  - id: ns-ch-01
+    type: choice
+    prompt: "¿als o wenn?"
+    text: "___ ich 2024 nach Deutschland kam, sprach ich kaum Deutsch."
+    options: [Als, Wenn]
+    answer: 0
+    explanation: "Una sola vez en el pasado → als."
+  - id: ns-ch-02
+    type: choice
+    prompt: "¿als o wenn?"
+    text: "Immer ___ es regnet, fahre ich mit dem Bus."
+    options: [als, wenn]
+    answer: 1
+    explanation: "Repetición (cada vez que) → wenn."
+  - id: ns-ch-03
+    type: choice
+    prompt: "¿damit o um … zu?"
+    text: "Ich erkläre es dir, ___ du es verstehst."
+    options: [damit, um]
+    answer: 0
+    explanation: "Sujetos distintos (ich / du) → damit."
+  - id: ns-ch-04
+    type: choice
+    prompt: "Elige la conjunción."
+    text: "Ich gehe zur Arbeit, ___ ich erkältet bin."
+    options: [obwohl, weil, trotzdem]
+    answer: 0
+    explanation: "Contraste (aunque) + verbo al final → obwohl. trotzdem no manda el verbo al final."
+  - id: ns-gap-01
+    type: gap
+    prompt: "Completa con um … zu (dos huecos)."
+    text: "Ich lerne jeden Tag, ___ die B1-Prüfung ___ bestehen."
+    answers: [[um], [zu]]
+    explanation: "Mismo sujeto (ich) → um … zu + infinitivo."
+  - id: ns-gap-02
+    type: gap
+    prompt: "Completa con el verbo «sein» en la forma correcta."
+    text: "Obwohl das Wetter schlecht ___, gehen wir spazieren."
+    answers: [[ist]]
+    explanation: "obwohl manda el verbo al final: … schlecht ist."
+  - id: ns-gap-03
+    type: gap
+    prompt: "Completa con el Plusquamperfekt (haben/sein en Präteritum)."
+    text: "Nachdem er die Leitung geprüft ___, rief er den Kunden an."
+    answers: [[hatte]]
+    explanation: "nachdem + pasado → Plusquamperfekt: geprüft hatte."
+  - id: ns-order-01
+    type: order
+    prompt: "Ordena: la subordinada va primero."
+    tokens: [Bevor ich nach Hause gehe, schreibe, ich, den Bericht]
+    solutions: ["Bevor ich nach Hause gehe, schreibe ich den Bericht."]
+    explanation: "Subordinada (posición 1), verbo principal, sujeto."
+  - id: ns-tr-01
+    type: transform
+    prompt: "Reescribe con «trotzdem»."
+    source: "Obwohl ich müde bin, lerne ich noch."
+    solutions: ["Ich bin müde. Trotzdem lerne ich noch.", "Ich bin müde, trotzdem lerne ich noch."]
+    explanation: "trotzdem ocupa la posición 1 y el verbo va en posición 2: Trotzdem lerne ich."
+  - id: ns-tr-02
+    type: transform
+    prompt: "Une con «um … zu»."
+    source: "Ich spare Geld. Ich möchte ein Auto kaufen."
+    solutions: ["Ich spare Geld, um ein Auto zu kaufen."]
+    explanation: "Mismo sujeto → um … zu kaufen."
+cards:
+  - {id: r-ns-als-wenn, deck: grammar, kind: rule, front: "als o wenn", back: "als: una sola vez en el pasado. wenn: presente/futuro o repetido (cada vez que)."}
+  - {id: r-ns-damit, deck: grammar, kind: rule, front: "damit o um … zu", back: "um … zu si el sujeto es el mismo; damit si es distinto."}
+  - {id: r-ns-trotzdem, deck: grammar, kind: rule, front: "obwohl vs. trotzdem", back: "obwohl: subordinada, verbo al final. trotzdem: adverbio, verbo en posición 2 (Trotzdem gehe ich)."}
+  - {id: w-trotzdem, deck: vocab, kind: word, lemma: trotzdem, es: "a pesar de ello, aun así"}
+  - {id: w-waehrend, deck: vocab, kind: word, lemma: während, es: "mientras (conj.) / durante (prep. + Gen)"}
+redemittel:
+  - {de: "Obwohl ich wenig Zeit habe, …", es: "Aunque tengo poco tiempo, …", situation: "argumentar"}
+  - {de: "Damit es keine Missverständnisse gibt: …", es: "Para que no haya malentendidos: …", situation: "trabajo"}
+  - {de: "Als ich in Deutschland angekommen bin, …", es: "Cuando llegué a Alemania, …", situation: "contar"}
+  - {de: "Ich melde mich, sobald ich mehr weiß.", es: "Me pongo en contacto en cuanto sepa más.", situation: "correo formal", tone: formal}

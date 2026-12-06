@@ -1,0 +1,65 @@
+id: c1-konjunktiv-i
+title: "Konjunktiv I y estilo indirecto"
+level: C1
+skills: [konjunktiv1]
+summary: "er sei, sie habe, man werde: citar sin hacerse responsable, como en la prensa."
+exercises:
+  - id: k1-gap-01
+    type: gap
+    prompt: "Pasa al estilo indirecto (Konjunktiv I de sein)."
+    text: "Der Sprecher sagte, die Störung ___ inzwischen behoben."
+    answers: [[sei]]
+    explanation: "es ist → es sei (Konjunktiv I)."
+  - id: k1-gap-02
+    type: gap
+    prompt: "Konjunktiv I de «haben»."
+    text: "Die Firma teilte mit, sie ___ alle Kunden informiert."
+    answers: [[habe]]
+    explanation: "sie hat → sie habe informiert (pasado en estilo indirecto)."
+  - id: k1-gap-03
+    type: gap
+    prompt: "Konjunktiv I de «können»."
+    text: "Laut Bericht ___ der Ausbau bis 2030 abgeschlossen werden."
+    answers: [[könne]]
+    explanation: "er kann → er könne."
+  - id: k1-gap-04
+    type: gap
+    prompt: "Plural: el Konjunktiv I coincide con el indicativo, usa Konjunktiv II."
+    text: "Die Anwohner sagen, sie ___ seit Wochen kein Internet."
+    answers: [[hätten]]
+    explanation: "sie haben (Konj. I = indicativo) → sustitución por Konj. II: hätten."
+  - id: k1-ch-01
+    type: choice
+    prompt: "¿Dónde es más natural el Konjunktiv I?"
+    options: ["En una conversación con un amigo.", "En una noticia de periódico.", "En un mensaje de WhatsApp."]
+    answer: 1
+    explanation: "Es un recurso del lenguaje escrito formal (prensa, informes)."
+  - id: k1-tr-01
+    type: transform
+    prompt: "Pasa al estilo indirecto: «Der Techniker sagt, …»"
+    source: "Der Techniker sagt: „Ich komme morgen.“"
+    solutions: ["Der Techniker sagt, er komme morgen.", "Der Techniker sagt, dass er morgen komme."]
+    explanation: "ich komme → er komme (Konj. I)."
+  - id: k1-tr-02
+    type: transform
+    prompt: "Pasa al estilo indirecto: «Sie sagte, …»"
+    source: "Sie sagte: „Ich bin gestern in Berlin gewesen.“"
+    solutions: ["Sie sagte, sie sei gestern in Berlin gewesen."]
+    explanation: "Pasado: sei + Partizip II."
+  - id: k1-tr-03
+    type: transform
+    prompt: "Orden en estilo indirecto con «sollen»: «Der Chef sagt, ich …»"
+    source: "Der Chef sagt: „Rufen Sie den Kunden an!“"
+    solutions: ["Der Chef sagt, ich solle den Kunden anrufen."]
+    explanation: "Imperativo → sollen en Konjunktiv I: ich solle … anrufen."
+cards:
+  - {id: r-k1-forms, deck: grammar, kind: rule, front: "Konjunktiv I (er/sie/es) de sein, haben, werden, können", back: "sei, habe, werde, könne."}
+  - {id: r-k1-subst, deck: grammar, kind: rule, front: "¿Qué hago si el Konjunktiv I coincide con el indicativo?", back: "Uso el Konjunktiv II (sie hätten, sie kämen) o würde + infinitivo."}
+  - {id: r-k1-use, deck: grammar, kind: rule, front: "¿Dónde se usa el Konjunktiv I?", back: "En estilo indirecto escrito: prensa, informes, textos académicos. Al hablar: dass + indicativo."}
+  - {id: n-stoerung, deck: vocab, kind: noun, lemma: Störung, gender: f, plural: Störungen, es: "avería, interrupción"}
+  - {id: n-ausbau, deck: vocab, kind: noun, lemma: Ausbau, gender: m, plural: "—", es: "ampliación, despliegue (de la red)"}
+redemittel:
+  - {de: "Laut Angaben des Unternehmens …", es: "Según datos de la empresa …", situation: "citar", tone: formal}
+  - {de: "Wie der Sprecher mitteilte, …", es: "Según comunicó el portavoz, …", situation: "citar", tone: formal}
+  - {de: "Dem Bericht zufolge …", es: "Según el informe …", situation: "citar", tone: formal}
+  - {de: "Es heißt, …", es: "Se dice que …", situation: "citar"}

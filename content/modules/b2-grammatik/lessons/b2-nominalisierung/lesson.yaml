@@ -1,0 +1,74 @@
+id: b2-nominalisierung
+title: "Nominalización y genitivo"
+level: B2
+skills: [nominalization]
+summary: "Estilo formal: wegen des Regens, nach der Ankunft, die Reparatur der Leitung."
+exercises:
+  - id: nom-gap-01
+    type: gap
+    prompt: "Completa con el artículo en genitivo."
+    text: "Wegen ___ Regens fällt das Training aus."
+    answers: [[des]]
+    explanation: "wegen + Genitivo; der Regen → des Regens."
+  - id: nom-gap-02
+    type: gap
+    prompt: "Completa con el artículo en genitivo."
+    text: "Innerhalb ___ nächsten Woche erhalten Sie den Vertrag."
+    answers: [[der]]
+    explanation: "innerhalb + Gen; die Woche → der nächsten Woche."
+  - id: nom-gap-03
+    type: gap
+    prompt: "Escribe el sustantivo correspondiente al verbo (con artículo)."
+    text: "kündigen → ___"
+    answers: [[die Kündigung]]
+    explanation: "-ung, femenino: die Kündigung."
+  - id: nom-gap-04
+    type: gap
+    prompt: "Escribe el sustantivo correspondiente al verbo (con artículo)."
+    text: "anschließen → ___"
+    answers: [[der Anschluss]]
+    explanation: "der Anschluss (el plural: die Anschlüsse)."
+  - id: nom-ch-01
+    type: choice
+    prompt: "¿Qué grupo nominal equivale a «obwohl er krank war»?"
+    options: ["wegen seiner Krankheit", "trotz seiner Krankheit", "während seiner Krankheit"]
+    answer: 1
+    explanation: "obwohl (concesión) → trotz + Gen."
+  - id: nom-ch-02
+    type: choice
+    prompt: "Elige la forma correcta."
+    text: "Das ist das Büro ___."
+    options: [des Chefs, der Chef, dem Chef]
+    answer: 0
+    explanation: "Genitivo masculino: des Chefs (con -s)."
+  - id: nom-tr-01
+    type: transform
+    prompt: "Nominaliza la subordinada (empieza por «Nach»)."
+    source: "Nachdem der Techniker angekommen war, begann die Installation."
+    solutions: ["Nach der Ankunft des Technikers begann die Installation."]
+    explanation: "nachdem → nach + Dat; ankommen → die Ankunft; el sujeto pasa a genitivo: des Technikers."
+  - id: nom-tr-02
+    type: transform
+    prompt: "Convierte en subordinada con «weil»."
+    source: "Aufgrund der hohen Kosten wurde das Projekt gestoppt."
+    solutions: ["Weil die Kosten hoch waren, wurde das Projekt gestoppt.", "Das Projekt wurde gestoppt, weil die Kosten hoch waren."]
+    explanation: "aufgrund + Gen → weil + verbo al final."
+  - id: nom-tr-03
+    type: transform
+    prompt: "Nominaliza con «Während»."
+    source: "Während wir arbeiten, ist das Handy aus."
+    solutions: ["Während der Arbeit ist das Handy aus."]
+    explanation: "während (conj.) → während + Gen: während der Arbeit."
+cards:
+  - {id: n-kuendigung, deck: vocab, kind: noun, lemma: Kündigung, gender: f, plural: Kündigungen, es: "rescisión, despido, baja (contrato)"}
+  - {id: n-anschluss, deck: vocab, kind: noun, lemma: Anschluss, gender: m, plural: Anschlüsse, es: "conexión, acometida"}
+  - {id: n-ankunft, deck: vocab, kind: noun, lemma: Ankunft, gender: f, plural: Ankünfte, es: llegada}
+  - {id: n-reparatur, deck: vocab, kind: noun, lemma: Reparatur, gender: f, plural: Reparaturen, es: reparación}
+  - {id: n-unterschrift, deck: vocab, kind: noun, lemma: Unterschrift, gender: f, plural: Unterschriften, es: firma}
+  - {id: r-gen-prep, deck: grammar, kind: rule, front: "Preposiciones con genitivo (registro formal)", back: "wegen, trotz, während, innerhalb, außerhalb, aufgrund, statt, laut, bezüglich."}
+  - {id: r-gen-form, deck: grammar, kind: rule, front: "Genitivo masculino y neutro", back: "des + sustantivo con -(e)s: des Vertrags, des Kabels; adjetivo -en: des neuen Vertrags."}
+redemittel:
+  - {de: "Bezüglich Ihrer Anfrage vom 3. März …", es: "En relación con su consulta del 3 de marzo …", situation: "correo formal", tone: formal}
+  - {de: "Aufgrund von Bauarbeiten kommt es zu Verzögerungen.", es: "Debido a obras se producen retrasos.", situation: "aviso", tone: formal}
+  - {de: "Nach Eingang der Zahlung …", es: "Una vez recibido el pago …", situation: "texto formal", tone: formal}
+  - {de: "Laut Vertrag …", es: "Según el contrato …", situation: "trabajo", tone: formal}

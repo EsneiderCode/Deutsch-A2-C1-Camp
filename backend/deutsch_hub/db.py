@@ -69,6 +69,38 @@ CREATE TABLE IF NOT EXISTS activity (
     count INTEGER NOT NULL DEFAULT 0,
     PRIMARY KEY (day, kind)
 );
+CREATE TABLE IF NOT EXISTS reading_progress (
+    text_id TEXT PRIMARY KEY,
+    part INTEGER NOT NULL DEFAULT 0,
+    paragraph INTEGER NOT NULL DEFAULT 0,
+    finished INTEGER NOT NULL DEFAULT 0,
+    ts TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS daily_log (
+    day TEXT NOT NULL,
+    step TEXT NOT NULL,
+    data TEXT,
+    ts TEXT NOT NULL,
+    PRIMARY KEY (day, step)
+);
+CREATE TABLE IF NOT EXISTS writing_submissions (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    task_id TEXT,
+    text TEXT NOT NULL,
+    result TEXT NOT NULL,
+    score REAL,
+    ts TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS writing_errors (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    submission_id INTEGER NOT NULL,
+    rule_id TEXT NOT NULL,
+    original TEXT NOT NULL,
+    correction TEXT NOT NULL,
+    explanation TEXT,
+    card_id TEXT,
+    ts TEXT NOT NULL
+);
 CREATE TABLE IF NOT EXISTS settings (
     key TEXT PRIMARY KEY,
     value TEXT NOT NULL

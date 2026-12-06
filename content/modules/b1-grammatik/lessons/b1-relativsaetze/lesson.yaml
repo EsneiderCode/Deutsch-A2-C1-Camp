@@ -1,0 +1,78 @@
+id: b1-relativsaetze
+title: "Oraciones de relativo"
+level: B1
+skills: [relative_clauses]
+summary: "der, den, dem, denen, dessen: género del sustantivo, caso de la relativa, verbo al final."
+exercises:
+  - id: rel-gap-01
+    type: gap
+    prompt: "Completa con el pronombre relativo."
+    text: "Das ist der Kunde, ___ gestern angerufen hat."
+    answers: [[der]]
+    explanation: "Kunde (m); en la relativa es el sujeto (él ha llamado) → Nom: der."
+  - id: rel-gap-02
+    type: gap
+    prompt: "Completa con el pronombre relativo."
+    text: "Das ist der Kunde, ___ ich gestern angerufen habe."
+    answers: [[den]]
+    explanation: "Yo lo llamé: es objeto de anrufen → Akk masculino: den."
+  - id: rel-gap-03
+    type: gap
+    prompt: "Completa con el pronombre relativo."
+    text: "Die Kollegin, ___ ich geholfen habe, ist neu."
+    answers: [[der]]
+    explanation: "helfen + Dativ; Kollegin (f) → Dat f: der."
+  - id: rel-gap-04
+    type: gap
+    prompt: "Completa con el pronombre relativo."
+    text: "Die Leute, mit ___ ich arbeite, sind nett."
+    answers: [[denen]]
+    explanation: "mit + Dativ, plural → denen."
+  - id: rel-gap-05
+    type: gap
+    prompt: "Completa con el pronombre relativo (genitivo)."
+    text: "Der Mann, ___ Auto vor der Tür steht, ist mein Nachbar."
+    answers: [[dessen]]
+    explanation: "Posesión (su coche) con antecedente masculino → dessen."
+  - id: rel-gap-06
+    type: gap
+    prompt: "Completa con «was» o un pronombre relativo."
+    text: "Das ist alles, ___ ich weiß."
+    answers: [[was]]
+    explanation: "Tras alles, etwas, nichts → was."
+  - id: rel-ch-01
+    type: choice
+    prompt: "Elige el pronombre."
+    text: "Das Haus, in ___ wir wohnen, ist alt."
+    options: [das, dem, den]
+    answer: 1
+    explanation: "in + ¿wo? → Dativ; das Haus (n) → dem."
+  - id: rel-order-01
+    type: order
+    prompt: "Ordena la oración de relativo (verbo al final)."
+    tokens: [Das ist die Firma, bei der, ich, seit zwei Jahren, arbeite]
+    solutions: ["Das ist die Firma, bei der ich seit zwei Jahren arbeite."]
+    explanation: "Preposición + relativo, sujeto, complementos y verbo al final."
+  - id: rel-tr-01
+    type: transform
+    prompt: "Une las dos frases con un pronombre relativo."
+    source: "Ich habe einen Router gekauft. Der Router ist sehr schnell."
+    solutions: ["Ich habe einen Router gekauft, der sehr schnell ist."]
+    explanation: "El router (m) es sujeto en la relativa → der … ist."
+  - id: rel-tr-02
+    type: transform
+    prompt: "Une las dos frases con un pronombre relativo."
+    source: "Das ist meine Nachbarin. Ich gebe ihr den Schlüssel."
+    solutions: ["Das ist meine Nachbarin, der ich den Schlüssel gebe."]
+    explanation: "ihr = Dativ femenino → der; verbo al final."
+cards:
+  - {id: r-rel-table, deck: grammar, kind: rule, front: "Pronombres relativos que NO son como el artículo", back: "Dativo plural: denen. Genitivo: dessen (m/n), deren (f/pl)."}
+  - {id: r-rel-case, deck: grammar, kind: rule, front: "¿Qué decide el caso del pronombre relativo?", back: "Su función dentro de la oración de relativo (no la de la frase principal)."}
+  - {id: r-rel-was, deck: grammar, kind: rule, front: "¿Cuándo se usa «was» como relativo?", back: "Tras alles, etwas, nichts, vieles, das o una frase entera: Das ist alles, was ich weiß."}
+  - {id: n-nachbar, deck: vocab, kind: noun, lemma: Nachbar, gender: m, plural: Nachbarn, es: vecino}
+  - {id: n-hausverwaltung, deck: vocab, kind: noun, lemma: Hausverwaltung, gender: f, plural: Hausverwaltungen, es: "administración de la finca"}
+redemittel:
+  - {de: "Das ist genau das, was ich gesucht habe.", es: "Es justo lo que buscaba.", situation: "opinar"}
+  - {de: "Kennst du jemanden, der …?", es: "¿Conoces a alguien que …?", situation: "preguntar"}
+  - {de: "Die Unterlagen, die Sie brauchen, finden Sie im Anhang.", es: "Los documentos que necesita los encuentra en el adjunto.", situation: "correo formal", tone: formal}
+  - {de: "Der Kollege, mit dem ich gesprochen habe, …", es: "El compañero con el que hablé …", situation: "trabajo"}

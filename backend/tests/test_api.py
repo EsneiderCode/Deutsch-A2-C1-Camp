@@ -88,3 +88,8 @@ def test_diagnostic_cannot_be_gamed_by_always_same_option(client):
     for k in range(3):
         res = client.post("/api/diagnostic/a1-a2", json={"answers": {q["id"]: k for q in d["questions"]}}).json()
         assert res["pct"] < 50
+
+
+def test_choice_with_empty_answer_is_wrong_not_500(client):
+    r = client.post("/api/lessons/a2-dativ/exercises/dat-ch-01/check", json={"answer": ""})
+    assert r.status_code == 200 and r.json()["correct"] is False

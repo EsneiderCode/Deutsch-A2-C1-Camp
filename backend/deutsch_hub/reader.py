@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-from deutsch_hub import cards, db, nlp
+from deutsch_hub import cards, db, nlp, userlib
 from deutsch_hub.content.loader import get_content
-from deutsch_hub.content.schemas import LibraryText
+from deutsch_hub.content.schemas import GlossEntry, LibraryText
 from deutsch_hub.dictionary import get_dictionary
 
 # Very frequent function words count as "known" from day one so the % is meaningful.
@@ -95,11 +95,50 @@ def fix_lemmas(ann: list[list[list[dict]]], dictionary=None) -> list[list[list[d
     return ann
 
 
-def annotated(text: LibraryText) -> list[list[list[dict]]]:
-    key = (text.id, hash(tuple(text.paragraphs)), get_dictionary().source)
+def _annotate(cache_key: str, paragraphs: list[str]) -> list[list[list[dict]]]:
+    key = (cache_key, hash(tuple(paragraphs)), get_dictionary().source)
     if key not in _fixed_cache:
-        _fixed_cache[key] = fix_lemmas(nlp.annotate_text(text.paragraphs, cache_key=text.id))
+        _fixed_cache[key] = fix_lemmas(nlp.annotate_text(paragraphs, cache_key=cache_key))
     return _fixed_cache[key]
+
+
+def annotated(text: LibraryText) -> list[list[list[dict]]]:
+    return _annotate(text.id, list(text.paragraphs))
+
+
+# --------------------------------------------------------------------------- unified documents
+def get_doc(doc_id: str) -> dict | None:
+    """Content text or user book, as {meta…, parts:[{title, paragraphs}], glossary, questions}."""
+    content = get_content()
+    t = content.texts.get(doc_id)
+    if t:
+        folder = content.text_dirs[t.id]
+        return {
+            "id": t.id, "title": t.title, "author": t.author, "level": t.level, "kind": t.kind, "year": t.year,
+            "license": t.license, "source_url": t.source_url, "notes": t.notes, "verse": t.verse,
+            "description": t.description, "origin": "content",
+            "parts": [{"title": t.title, "paragraphs": list(t.paragraphs)}],
+            "illustrations": [
+                {**i.model_dump(), "url": f"/library-files/{t.id}/{i.file}"}
+                for i in t.illustrations if (folder / i.file).exists()
+            ],
+            "glossary": [g.model_dump() for g in t.glossary],
+            "questions": [q.model_dump() for q in t.questions],
+        }
+    b = userlib.get_book(doc_id)
+    if b:
+        return {
+            "id": b["id"], "title": b["title"], "author": b.get("author", "—"), "level": b.get("level", "B1"),
+            "kind": b.get("kind", "imported"), "year": None, "license": b.get("license", ""),
+            "source_url": b.get("source_url"), "notes": b.get("notes"), "verse": False,
+            "description": b.get("description", ""), "origin": "user", "parts": b["parts"], "illustrations": [],
+            "glossary": b.get("glossary", []), "questions": b.get("questions", []),
+        }
+    return None
+
+
+def _part_key(doc_id: str, part: int) -> str:
+    return doc_id if part == 0 else f"{doc_id}--{part}"
 
 
 def library() -> list[dict]:
@@ -112,62 +151,74 @@ def library() -> list[dict]:
         cover = next((i.file for i in t.illustrations if (folder / i.file).exists()), None)
         out.append(
             {
-                "id": t.id,
-                "title": t.title,
-                "author": t.author,
-                "level": t.level,
-                "kind": t.kind,
-                "description": t.description,
-                "license": t.license,
+                "id": t.id, "title": t.title, "author": t.author, "level": t.level, "kind": t.kind,
+                "description": t.description, "license": t.license,
                 "cover": f"/library-files/{t.id}/{cover}" if cover else None,
-                "illustrated": bool(t.illustrations),
-                **cov,
+                "illustrated": bool(t.illustrations), "origin": "content", "parts": 1, **cov,
+            }
+        )
+    for b in userlib.list_books():
+        first = b["parts"][0]["paragraphs"] if b["parts"] else []
+        cov = coverage(_annotate(_part_key(b["id"], 0), first), known, studying) if first else coverage([], known, studying)
+        out.append(
+            {
+                "id": b["id"], "title": b["title"], "author": b.get("author", "—"), "level": b.get("level", "B1"),
+                "kind": b.get("kind", "imported"), "description": b.get("description", ""), "license": b.get("license", ""),
+                "cover": None, "illustrated": False, "origin": "user", "parts": len(b["parts"]), **cov,
             }
         )
     order = {"A1": 0, "A2": 1, "B1": 2, "B2": 3, "C1": 4}
-    return sorted(out, key=lambda x: (order[x["level"]], x["title"]))
+    return sorted(out, key=lambda x: (order.get(x["level"], 9), x["origin"] != "content", x["title"]))
 
 
-def text_payload(text_id: str) -> dict | None:
-    content = get_content()
-    t = content.texts.get(text_id)
-    if not t:
+def reading_position(doc_id: str) -> dict:
+    row = db.get_conn().execute("SELECT part, paragraph, finished FROM reading_progress WHERE text_id=?", (doc_id,)).fetchone()
+    return dict(row) if row else {"part": 0, "paragraph": 0, "finished": 0}
+
+
+def set_reading_position(doc_id: str, part: int, paragraph: int, finished: bool = False) -> None:
+    with db.tx() as c:
+        c.execute(
+            "INSERT INTO reading_progress(text_id, part, paragraph, finished, ts) VALUES (?,?,?,?,?) "
+            "ON CONFLICT(text_id) DO UPDATE SET part=excluded.part, paragraph=excluded.paragraph, "
+            "finished=max(finished, excluded.finished), ts=excluded.ts",
+            (doc_id, part, paragraph, int(finished), db.now()),
+        )
+
+
+def text_payload(text_id: str, part: int = 0) -> dict | None:
+    doc = get_doc(text_id)
+    if not doc:
         return None
-    ann = annotated(t)
+    part = max(0, min(part, len(doc["parts"]) - 1))
+    paras = doc["parts"][part]["paragraphs"]
+    ann = _annotate(_part_key(text_id, part), paras)
     known, studying = known_lemmas(), cards.studying_lemmas()
+    last = part == len(doc["parts"]) - 1
     return {
-        "id": t.id,
-        "title": t.title,
-        "author": t.author,
-        "level": t.level,
-        "kind": t.kind,
-        "year": t.year,
-        "license": t.license,
-        "source_url": t.source_url,
-        "notes": t.notes,
-        "verse": t.verse,
+        **{k: v for k, v in doc.items() if k not in ("parts", "glossary", "questions")},
+        "part": part,
+        "parts": [p["title"] for p in doc["parts"]],
         "paragraphs": ann,
-        "illustrations": [
-            {**i.model_dump(), "url": f"/library-files/{t.id}/{i.file}"}
-            for i in t.illustrations
-            if (content.text_dirs[t.id] / i.file).exists()
-        ],
-        "questions": [q.model_dump() for q in t.questions],
+        "illustrations": doc["illustrations"] if part == 0 else [],
+        "questions": doc["questions"] if last else [],
         "known": sorted(known),
         "ignored": sorted(ignored_lemmas()),
         "studying": sorted(studying),
         "coverage": coverage(ann, known, studying),
+        "position": reading_position(text_id),
         "nlp_model": nlp.model_name(),
     }
 
 
 def lookup(word: str, lemma: str | None, pos: str | None, sep: str | None, text_id: str | None) -> dict:
     """Merge: curated glossary (context) > offline dictionary > spaCy info."""
-    content = get_content()
     gloss = None
-    if text_id and text_id in content.texts:
+    doc = get_doc(text_id) if text_id else None
+    if doc:
         wl, ll = word.lower(), (lemma or "").lower()
-        for g in content.texts[text_id].glossary:
+        for gd in doc["glossary"]:
+            g = GlossEntry.model_validate(gd)
             s = g.surface.lower()
             if s == wl or g.lemma.lower() in (ll, (sep or "").lower()) or s == (sep or "").lower():
                 gloss = g

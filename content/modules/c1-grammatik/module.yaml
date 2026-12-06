@@ -1,0 +1,11 @@
+id: c1-grammatik
+title: "Gramática C1: precisión y matiz"
+level: C1
+description: >
+  El alemán de la prensa, los informes y los textos académicos: estilo indirecto con Konjunktiv I,
+  atributos participiales, Funktionsverbgefüge y modales de suposición.
+lessons:
+  - c1-konjunktiv-i
+  - c1-partizipialattribute
+  - c1-funktionsverbgefuege
+  - c1-modalverben-subjektiv

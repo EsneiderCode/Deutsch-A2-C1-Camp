@@ -45,16 +45,20 @@ backend/deutsch_hub/
   cards.py           vista unificada de tarjetas de contenido + tarjetas del usuario
   nlp.py             spaCy: lema, POS, género, caso, verbos separables (dep=svp, tag=PTKVZ); caché JSON
   dictionary.py      SQLite de Wiktionary (entries + forms) / starter.jsonl; build() + lookup()
-  reader.py          biblioteca, % conocidas, corrección de lemas con el índice de formas, lookup combinado
+  reader.py          biblioteca unificada (repo + libros propios por partes), % conocidas, progreso de lectura, lookup
+  userlib.py         importar EPUB/PDF/TXT y guardar textos generados (data/user_library)
+  daily.py           sesión diaria, punto débil, nivel de trabajo, historial y rachas
+  ai.py              proveedor Claude/OpenAI (httpx), extract_json, set_provider() para tests
+  tutor.py           corrección de escritura, errores → tarjetas, tutor socrático, textos graduados, lookup IA
   diagnostic.py      puntuación por skill → plan de refuerzo (lecciones con ese skill)
   anki.py            export .txt (cabeceras Anki) y .apkg (genanki); import .apkg/.txt/.csv
 frontend/src/        React + Vite + TS + Tailwind v4 (modo oscuro)
-  pages/             Home (ruta), Diagnostic, Lesson (5 pestañas), Library, Reader, Review, Cards, Settings
-  components/        Practice (4 tipos de ejercicio con atajos), ui
+  pages/             Daily (Hoy), Home (Ruta), Diagnostic, Lesson, Library, Reader, Review, Writing, Cards, History, Settings
+  components/        Practice (4 tipos de ejercicio con atajos), TutorChat, ui
   lib/               api.ts (tipos), tts.ts (Web Speech API), settings.tsx
 ```
 Lookup del lector: **glosario curado del texto** (traducción en contexto) > **diccionario offline**
-(entries; si el lema de spaCy no existe, índice `forms`) > info de spaCy. La IA entra en la Fase 3.
+(entries; si el lema de spaCy no existe, índice `forms`) > info de spaCy > botón «Preguntar a la IA».
 
 ## Estructura de /content
 ```
@@ -65,6 +69,7 @@ content/
   modules/<module>/lessons/<lesson>/   lesson.yaml · grammar.md · cheatsheet.md
   library/<text>/text.yaml + images/   texto, ilustraciones, glosario, preguntas
   decks/*.yaml                         mazos globales (falsos amigos, errores típicos)
+  writing/tasks.yaml                   tareas de escritura A2–C1
   dictionary/starter.jsonl             extracto CC BY-SA del Wiktionary (ver LICENSE.md)
   sources.yaml                         fuentes con licencia y uso (included/link-only/dictionary/import/purchase)
 ```
@@ -81,29 +86,22 @@ Ejemplo mínimo de ejercicio claro:
   explanation: "helfen siempre con dativo: mir (no mich)."
 ```
 
-## Estado del proyecto
-**Fase 1 (MVP) — hecha (6 dic 2026)**
-- Diagnóstico A1–A2 (28 preguntas, 7 skills) → plan de refuerzo.
-- Módulo `a2-artikel-kasus`: 4 lecciones (género, Nom/Akk, Dativ, preposiciones), 54 ejercicios,
-  49 tarjetas, 23 Redemittel. Mazos: falsos amigos (14) y errores típicos (10).
-- Lector: Max und Moritz (1.er Streich, 6 dibujos de Busch), Bremer Stadtmusikanten original (ortografía
-  modernizada) y adaptación A2 propia (CC0), ilustración de Ubbelohde vía `make images`.
-  Color por género, palabras en estudio subrayadas, % conocidas, TTS, panel de palabra, +flashcard con
-  la frase, «ya la sé», preguntas de comprensión.
-- SRS SM-2, página de repaso con atajos (Espacio, 1–4), gestor de tarjetas, export .apkg/.txt, import.
-- 31 tests en verde.
+## Estado del proyecto (6 dic 2026): aplicación completa
+- **Hoy** (`/`): sesión diaria de ~20–30 min = tarjetas pendientes + 5 ejercicios del punto débil
+  (plan del diagnóstico → lección con peor % → siguiente lección) + fragmento de ~220 palabras del texto
+  en curso de tu nivel. Racha, calendario y totales en **Historial**.
+- **Ruta**: 5 módulos, 22 lecciones (A2 ×8, B1 ×6, B2 ×4, C1 ×4), 231 ejercicios, ~190 tarjetas, Redemittel.
+- **Diagnósticos**: A1–A2 (28 preguntas) y B1–C1 (24); opciones barajadas en el servidor.
+- **Lector**: 8 textos (Busch, Grimm original y A2, Rotkäppchen A2, Struwwelpeter, Kafka, 2 propios sobre
+  la vida en Alemania) + libros propios EPUB/PDF/TXT divididos en partes + textos generados por IA.
+  Progreso de lectura por texto, búsqueda con IA en contexto, tutor de lectura.
+- **Escritura**: 10 tareas tipo examen A2–C1; corrección IA con regla + explicación + versión corregida y
+  mejorada; los errores con la misma regla ≥ 2 veces se convierten en tarjetas del mazo «Mis errores».
+- **Tutor socrático** flotante en ejercicios, escritura y lector (nunca da la solución; recibe la solución
+  en el prompt de sistema para guiar bien).
+- IA: `ANTHROPIC_API_KEY` (modelo `ANTHROPIC_MODEL`, por defecto claude-sonnet-5-5) u `OPENAI_API_KEY`
+  (`OPENAI_MODEL`) en `.env`. Sin key, todo funciona salvo corrección, tutor, generación y lookup IA.
+- 44 tests (IA con proveedor falso en `tests/test_ai.py`).
 
-**Fase 2 — siguiente**
-1. Repaso diario guiado (flashcards + 1 ejercicio de punto débil + fragmento de lectura), calendario.
-2. Módulo A2 «Verben»: separables/inseparables, Perfekt (haben/sein), Satzbau (posición 2, TeKaMoLo,
-   weil/dass/wenn), modales. Skills `separable_verbs`, `perfekt`, `word_order`, `modal_verbs`.
-3. Importar libros propios (TXT/EPUB/PDF) a `data/user_library` y leerlos en el lector.
-4. Más textos: Struwwelpeter, Rotkäppchen, Hänsel und Gretel (+ adaptaciones A2).
-
-**Fase 3** — tutor IA (`.env`: ANTHROPIC_API_KEY u OPENAI_API_KEY): corrección de escritura con regla +
-explicación + versión corregida; chat socrático; textos graduados sobre su vida en Alemania; errores
-repetidos → mazo `errors`; fallback de traducción en el lector.
-
-**Fases 4–6** — módulos B1, B2, C1 orientados a Goethe/telc.
-
-Para retomar en otra sesión: leer este archivo, `make check`, y seguir con la Fase 2 en orden.
+Para ampliar: más lecciones con `/add-lesson`, más textos con `/add-reading`, más tareas en
+`content/writing/tasks.yaml` (esquema `WritingTask`). Tras cambiar textos, `make starter-dict`.

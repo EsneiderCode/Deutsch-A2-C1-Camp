@@ -1,0 +1,13 @@
+id: b1-grammatik
+title: "Gramática B1: independencia"
+level: B1
+description: >
+  Lo que pide el Goethe/telc B1: terminaciones de adjetivos, oraciones de relativo y subordinadas,
+  Konjunktiv II para pedir y aconsejar, voz pasiva y el Präteritum para leer cuentos y noticias.
+lessons:
+  - b1-adjektivdeklination
+  - b1-nebensaetze
+  - b1-relativsaetze
+  - b1-konjunktiv-ii
+  - b1-passiv
+  - b1-praeteritum

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { Bar, Button, Card, ErrorBox, Kbd, Loading, Multiline } from "../components/ui";
 import { api, type DueCard, type Grade } from "../lib/api";
 import { useSettings } from "../lib/settings";
@@ -16,6 +16,8 @@ const fmt = (d: number) => (d === 0 ? "<10 min" : d < 30 ? `${d} d` : d < 365 ? 
 
 export default function ReviewPage() {
   const { settings } = useSettings();
+  const [params] = useSearchParams();
+  const daily = params.get("daily") === "1";
   const [queue, setQueue] = useState<DueCard[] | null>(null);
   const [shown, setShown] = useState(false);
   const [done, setDone] = useState(0);
@@ -58,18 +60,20 @@ export default function ReviewPage() {
   if (error) return <ErrorBox error={error} />;
   if (!queue) return <Loading />;
 
-  if (!card)
+  if (!card) {
+    if (daily) api.dailyStep("cards", { reviewed: done }).catch(() => {});
     return (
       <div className="mx-auto max-w-xl py-16 text-center">
         <div className="text-5xl">🎉</div>
         <h1 className="mt-4 text-2xl font-semibold">{done ? `¡Hecho! ${done} repasos.` : "No tienes tarjetas pendientes."}</h1>
         <p className="mt-2 text-zinc-400">Añade tarjetas desde las lecciones o desde el lector.</p>
         <div className="mt-6 flex justify-center gap-3">
-          <Link to="/biblioteca"><Button>Leer un texto</Button></Link>
-          <Link to="/"><Button variant="ghost">Volver a la ruta</Button></Link>
+          {daily ? <Link to="/"><Button>Siguiente paso de hoy →</Button></Link> : <Link to="/biblioteca"><Button>Leer un texto</Button></Link>}
+          <Link to="/ruta"><Button variant="ghost">Ver la ruta</Button></Link>
         </div>
       </div>
     );
+  }
 
   const total = done + queue.length;
   const speakable = card.lemma && !card.front.includes("✗");

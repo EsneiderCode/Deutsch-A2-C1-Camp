@@ -1,0 +1,83 @@
+id: b2-verben-praepositionen
+title: "Verbos con preposición"
+level: B2
+skills: [verbs_prepositions]
+summary: "warten auf, sich freuen über, abhängen von… y las formas worauf / darauf."
+exercises:
+  - id: vp-gap-01
+    type: gap
+    prompt: "Completa con la preposición."
+    text: "Ich warte seit zwanzig Minuten ___ den Bus."
+    answers: [[auf]]
+    explanation: "warten auf + Akkusativ."
+  - id: vp-gap-02
+    type: gap
+    prompt: "Completa con la preposición."
+    text: "Das hängt ___ dem Wetter ab."
+    answers: [[von]]
+    explanation: "abhängen von + Dativ."
+  - id: vp-gap-03
+    type: gap
+    prompt: "Completa con la preposición."
+    text: "Ich interessiere mich sehr ___ Datenbanken."
+    answers: [[für]]
+    explanation: "sich interessieren für + Akk."
+  - id: vp-gap-04
+    type: gap
+    prompt: "Completa con la preposición."
+    text: "Ich muss mich noch ___ das Klima hier gewöhnen."
+    answers: [[an]]
+    explanation: "sich gewöhnen an + Akk."
+  - id: vp-gap-05
+    type: gap
+    prompt: "Pregunta por la cosa con wo(r)-."
+    text: "___ denkst du? – An meinen Urlaub."
+    answers: [[Woran]]
+    explanation: "denken an → woran (an empieza por vocal → -r-)."
+  - id: vp-gap-06
+    type: gap
+    prompt: "Sustituye por da(r)-."
+    text: "Freust du dich auf das Wochenende? – Ja, ich freue mich sehr ___."
+    answers: [[darauf]]
+    explanation: "sich freuen auf → darauf."
+  - id: vp-ch-01
+    type: choice
+    prompt: "Te alegras del regalo que acabas de recibir:"
+    options: ["Ich freue mich auf das Geschenk.", "Ich freue mich über das Geschenk."]
+    answer: 1
+    explanation: "über = algo presente o pasado; auf = algo que va a llegar."
+  - id: vp-ch-02
+    type: choice
+    prompt: "Elige la pregunta correcta (persona)."
+    text: "___ wartest du? – Auf meine Kollegin."
+    options: [Worauf, Auf wen]
+    answer: 1
+    explanation: "Para personas: preposición + wen/wem."
+  - id: vp-tr-01
+    type: transform
+    prompt: "Une con «darauf, dass»."
+    source: "Ich freue mich. Du besuchst mich."
+    solutions: ["Ich freue mich darauf, dass du mich besuchst."]
+    explanation: "Referencia anticipada: darauf, dass + verbo al final."
+  - id: vp-tr-02
+    type: transform
+    prompt: "Usa «sich beschweren bei … über …»."
+    source: "Hausverwaltung – die kaputte Heizung (ich)"
+    solutions: ["Ich beschwere mich bei der Hausverwaltung über die kaputte Heizung."]
+    explanation: "bei + Dativ (der Hausverwaltung), über + Akk (die kaputte Heizung)."
+cards:
+  - {id: vp-warten, deck: verbs, kind: verb, lemma: warten, es: esperar, verb: {praeteritum: wartete, partizip2: gewartet, auxiliary: haben, preposition: "auf + Akk"}}
+  - {id: vp-freuen, deck: verbs, kind: verb, lemma: sich freuen, es: "alegrarse", verb: {praeteritum: freute sich, partizip2: gefreut, auxiliary: haben, preposition: "auf + Akk (futuro) / über + Akk (presente)"}}
+  - {id: vp-kuemmern, deck: verbs, kind: verb, lemma: sich kümmern, es: "ocuparse de, cuidar", verb: {praeteritum: kümmerte sich, partizip2: gekümmert, auxiliary: haben, preposition: "um + Akk"}}
+  - {id: vp-abhaengen, deck: verbs, kind: verb, lemma: abhängen, es: depender, verb: {praeteritum: hing ab, partizip2: abgehangen, auxiliary: haben, separable: true, preposition: "von + Dat"}}
+  - {id: vp-teilnehmen, deck: verbs, kind: verb, lemma: teilnehmen, es: participar, verb: {praeteritum: nahm teil, partizip2: teilgenommen, auxiliary: haben, separable: true, preposition: "an + Dat"}}
+  - {id: vp-bewerben, deck: verbs, kind: verb, lemma: sich bewerben, es: "presentar una candidatura", verb: {praeteritum: bewarb sich, partizip2: beworben, auxiliary: haben, preposition: "um + Akk (puesto) / bei + Dat (empresa)"}}
+  - {id: vp-verlassen, deck: verbs, kind: verb, lemma: sich verlassen, es: "confiar en, contar con", verb: {praeteritum: verließ sich, partizip2: verlassen, auxiliary: haben, preposition: "auf + Akk"}}
+  - {id: vp-erinnern, deck: verbs, kind: verb, lemma: sich erinnern, es: acordarse, verb: {praeteritum: erinnerte sich, partizip2: erinnert, auxiliary: haben, preposition: "an + Akk"}}
+  - {id: r-vp-wo-da, deck: grammar, kind: rule, front: "Pregunta y referencia a cosas con preposición (auf, an, für)", back: "wo(r)-/da(r)-: worauf/darauf, woran/daran, wofür/dafür. Para personas: auf wen / auf ihn."}
+redemittel:
+  - {de: "Ich bewerbe mich um die Stelle als Data Engineer.", es: "Me presento al puesto de ingeniero de datos.", situation: "carta de presentación", tone: formal}
+  - {de: "Ich freue mich auf Ihre Antwort.", es: "Quedo a la espera de su respuesta.", situation: "correo formal", tone: formal}
+  - {de: "Darauf können Sie sich verlassen.", es: "Puede contar con ello.", situation: "trabajo", tone: formal}
+  - {de: "Es kommt darauf an.", es: "Depende.", situation: "conversación"}
+  - {de: "Ich kümmere mich darum.", es: "Yo me encargo.", situation: "trabajo"}

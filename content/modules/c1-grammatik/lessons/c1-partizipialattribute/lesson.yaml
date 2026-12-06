@@ -1,0 +1,63 @@
+id: c1-partizipialattribute
+title: "Participios como atributo"
+level: C1
+skills: [participle_attributes]
+summary: "die seit Monaten geplante Installation: leer y escribir el estilo nominal de C1."
+exercises:
+  - id: pa-gap-01
+    type: gap
+    prompt: "Forma el Partizip I con terminación."
+    text: "Die ___ Preise machen allen Sorgen. (steigen)"
+    answers: [[steigenden]]
+    explanation: "Partizip I: steigen + d → steigend; die + plural → -en."
+  - id: pa-gap-02
+    type: gap
+    prompt: "Forma el Partizip II con terminación."
+    text: "Die gestern ___ Leitung funktioniert wieder. (reparieren)"
+    answers: [[reparierte]]
+    explanation: "Partizip II (pasivo): repariert + -e (die, Nom f)."
+  - id: pa-gap-03
+    type: gap
+    prompt: "zu + Partizip I (obligación)."
+    text: "Die noch zu ___ Anträge liegen auf dem Tisch. (bearbeiten)"
+    answers: [[bearbeitenden]]
+    explanation: "zu bearbeitend + -en (die, plural)."
+  - id: pa-ch-01
+    type: choice
+    prompt: "«die gestiegenen Preise» significa:"
+    options: ["los precios que suben", "los precios que han subido", "los precios que hay que subir"]
+    answer: 1
+    explanation: "Partizip II = acción terminada."
+  - id: pa-ch-02
+    type: choice
+    prompt: "¿Cuál es el sustantivo principal de «der im Keller seit Jahren stehende alte Router»?"
+    options: [Keller, Jahren, Router]
+    answer: 2
+    explanation: "Artículo (der) → sustantivo al que concuerda (Router). El resto es atributo."
+  - id: pa-tr-01
+    type: transform
+    prompt: "Convierte el atributo en oración de relativo."
+    source: "Der im Keller stehende Router ist alt."
+    solutions: ["Der Router, der im Keller steht, ist alt."]
+    explanation: "stehend (Part. I) → der … steht."
+  - id: pa-tr-02
+    type: transform
+    prompt: "Convierte la relativa en atributo."
+    source: "Die Kabel, die letztes Jahr verlegt wurden, sind beschädigt."
+    solutions: ["Die letztes Jahr verlegten Kabel sind beschädigt."]
+    explanation: "verlegt wurden → verlegten (Part. II + -en), con los complementos delante."
+  - id: pa-tr-03
+    type: transform
+    prompt: "Convierte la relativa en atributo con zu + Partizip I."
+    source: "Die Aufgaben, die erledigt werden müssen, stehen in der Liste."
+    solutions: ["Die zu erledigenden Aufgaben stehen in der Liste."]
+    explanation: "müssen … erledigt werden → zu erledigend + -en."
+cards:
+  - {id: r-pa-1-2, deck: grammar, kind: rule, front: "Partizip I vs. Partizip II como atributo", back: "I (inf. + d): activo, simultáneo (die steigenden Preise). II: pasivo o terminado (die gestiegenen Preise)."}
+  - {id: r-pa-zu, deck: grammar, kind: rule, front: "zu + Partizip I (die zu erledigenden Aufgaben)", back: "= algo que hay que hacer: die Aufgaben, die erledigt werden müssen."}
+  - {id: r-pa-read, deck: grammar, kind: rule, front: "¿Cómo se lee un atributo participial largo?", back: "Artículo → busca su sustantivo → el bloque intermedio es una relativa que se lee al revés."}
+redemittel:
+  - {de: "die oben genannten Punkte", es: "los puntos mencionados arriba", situation: "texto formal", tone: formal}
+  - {de: "die beigefügten Unterlagen", es: "los documentos adjuntos", situation: "correo formal", tone: formal}
+  - {de: "die zu erwartenden Kosten", es: "los costes previsibles", situation: "informe", tone: formal}
+  - {de: "im vorliegenden Fall", es: "en el presente caso", situation: "texto formal", tone: formal}

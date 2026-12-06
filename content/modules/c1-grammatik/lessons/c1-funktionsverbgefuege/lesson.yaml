@@ -1,0 +1,74 @@
+id: c1-funktionsverbgefuege
+title: "Funktionsverbgefüge"
+level: C1
+skills: [funktionsverbgefuege]
+summary: "eine Entscheidung treffen, in Betracht ziehen, zur Verfügung stellen: el estilo formal."
+exercises:
+  - id: fvg-gap-01
+    type: gap
+    prompt: "Completa con el verbo funcional."
+    text: "Wir müssen bis Freitag eine Entscheidung ___."
+    answers: [[treffen]]
+    explanation: "eine Entscheidung treffen (no machen ni nehmen)."
+  - id: fvg-gap-02
+    type: gap
+    prompt: "Completa con el verbo funcional."
+    text: "Das neue Gesetz ___ am 1. Januar in Kraft."
+    answers: [[tritt]]
+    explanation: "in Kraft treten → es tritt in Kraft."
+  - id: fvg-gap-03
+    type: gap
+    prompt: "Completa con el verbo funcional."
+    text: "Die Firma ___ uns einen Firmenwagen zur Verfügung."
+    answers: [[stellt]]
+    explanation: "zur Verfügung stellen."
+  - id: fvg-gap-04
+    type: gap
+    prompt: "Completa con el verbo funcional."
+    text: "Diese Möglichkeit sollten wir in Betracht ___."
+    answers: [[ziehen]]
+    explanation: "in Betracht ziehen = tener en cuenta."
+  - id: fvg-gap-05
+    type: gap
+    prompt: "Completa con el sustantivo."
+    text: "Ich möchte in der Sitzung ein Problem zur ___ bringen."
+    answers: [[Sprache]]
+    explanation: "etwas zur Sprache bringen = sacar un tema."
+  - id: fvg-ch-01
+    type: choice
+    prompt: "Elige la combinación correcta."
+    options: ["eine Frage machen", "eine Frage stellen", "eine Frage nehmen"]
+    answer: 1
+    explanation: "eine Frage stellen."
+  - id: fvg-ch-02
+    type: choice
+    prompt: "«Diese Regel findet hier keine Anwendung» significa:"
+    options: ["Esta regla no se aplica aquí.", "Nadie encuentra esta regla.", "Esta regla no tiene solicitud."]
+    answer: 0
+    explanation: "Anwendung finden = angewendet werden (sentido pasivo)."
+  - id: fvg-tr-01
+    type: transform
+    prompt: "Sustituye el verbo por un Funktionsverbgefüge con «Antrag»."
+    source: "Ich beantrage Elterngeld."
+    solutions: ["Ich stelle einen Antrag auf Elterngeld."]
+    explanation: "beantragen → einen Antrag stellen (auf + Akk)."
+  - id: fvg-tr-02
+    type: transform
+    prompt: "Sustituye por un verbo simple."
+    source: "Der Kunde übte Kritik an der Installation."
+    solutions: ["Der Kunde kritisierte die Installation."]
+    explanation: "Kritik üben an → kritisieren."
+cards:
+  - {id: fvg-entscheidung, deck: vocab, kind: phrase, front: "tomar una decisión", back: "eine Entscheidung treffen"}
+  - {id: fvg-verfuegung, deck: vocab, kind: phrase, front: "poner a disposición", back: "zur Verfügung stellen"}
+  - {id: fvg-betracht, deck: vocab, kind: phrase, front: "tener en cuenta", back: "in Betracht ziehen"}
+  - {id: fvg-kraft, deck: vocab, kind: phrase, front: "entrar en vigor", back: "in Kraft treten"}
+  - {id: fvg-sprache, deck: vocab, kind: phrase, front: "sacar un tema", back: "zur Sprache bringen"}
+  - {id: fvg-anspruch, deck: vocab, kind: phrase, front: "hacer uso de (un servicio)", back: "in Anspruch nehmen"}
+  - {id: fvg-ruecksicht, deck: vocab, kind: phrase, front: "tener consideración con", back: "Rücksicht nehmen auf + Akk"}
+  - {id: fvg-bescheid, deck: vocab, kind: phrase, front: "avisar a alguien", back: "jemandem Bescheid geben / sagen"}
+redemittel:
+  - {de: "Bitte geben Sie mir bis Freitag Bescheid.", es: "Por favor, avíseme antes del viernes.", situation: "correo formal", tone: formal}
+  - {de: "Gern stehe ich Ihnen für Rückfragen zur Verfügung.", es: "Quedo a su disposición para cualquier consulta.", situation: "correo formal", tone: formal}
+  - {de: "Ich möchte zum Ausdruck bringen, dass …", es: "Quisiera expresar que …", situation: "reunión", tone: formal}
+  - {de: "Diese Lösung sollten wir in Erwägung ziehen.", es: "Deberíamos considerar esta solución.", situation: "reunión", tone: formal}

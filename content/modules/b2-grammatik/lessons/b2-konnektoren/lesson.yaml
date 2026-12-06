@@ -1,0 +1,82 @@
+id: b2-konnektoren
+title: "Conectores para argumentar"
+level: B2
+skills: [connectors]
+summary: "deshalb, trotzdem, sodass, indem, je … desto, weder … noch: lógica y orden."
+exercises:
+  - id: kon-order-01
+    type: order
+    prompt: "Ordena (deshalb es adverbio: el verbo va justo después)."
+    tokens: [Das Netz ist langsam, deshalb, wechseln, wir, den Anbieter]
+    solutions: ["Das Netz ist langsam, deshalb wechseln wir den Anbieter."]
+    explanation: "deshalb ocupa la posición 1: verbo (wechseln) y luego sujeto."
+  - id: kon-order-02
+    type: order
+    prompt: "Ordena la frase con je … desto."
+    tokens: [Je mehr ich lese, desto besser, verstehe, ich, Deutsch]
+    solutions: ["Je mehr ich lese, desto besser verstehe ich Deutsch."]
+    explanation: "desto + comparativo, verbo, sujeto."
+  - id: kon-gap-01
+    type: gap
+    prompt: "Completa con el conector de dos partes."
+    text: "Ich habe ___ Zeit ___ Lust, heute auszugehen."
+    answers: [[weder], [noch]]
+    explanation: "ni … ni = weder … noch."
+  - id: kon-gap-02
+    type: gap
+    prompt: "Completa con el conector de dos partes."
+    text: "Die Wohnung ist ___ klein, ___ sie ist sehr günstig."
+    answers: [[zwar], [aber]]
+    explanation: "zwar … aber: concedes algo y luego lo contrastas."
+  - id: kon-gap-03
+    type: gap
+    prompt: "Completa con «indem»."
+    text: "Man lernt eine Sprache am besten, ___ man viel mit Leuten spricht."
+    answers: [[indem]]
+    explanation: "indem = haciendo (modo); verbo al final."
+  - id: kon-ch-01
+    type: choice
+    prompt: "Elige el conector correcto."
+    text: "Es regnete stark, ___ das Spiel abgesagt wurde."
+    options: [sodass, deshalb, trotzdem]
+    answer: 0
+    explanation: "El verbo (wurde) va al final → hace falta un subordinante: sodass."
+  - id: kon-ch-02
+    type: choice
+    prompt: "Elige el conector correcto."
+    text: "Er ist krank. ___ geht er zur Arbeit."
+    options: [Obwohl, Trotzdem, Weil]
+    answer: 1
+    explanation: "Verbo en posición 2 tras el conector y significado de contraste → Trotzdem."
+  - id: kon-ch-03
+    type: choice
+    prompt: "Elige el conector correcto."
+    text: "Ich trinke keinen Kaffee, ___ Tee."
+    options: [aber, sondern, oder]
+    answer: 1
+    explanation: "Tras negación, para corregir: sondern."
+  - id: kon-tr-01
+    type: transform
+    prompt: "Reescribe con «sowohl … als auch»."
+    source: "Er spricht Spanisch. Er spricht auch Russisch."
+    solutions: ["Er spricht sowohl Spanisch als auch Russisch."]
+    explanation: "sowohl … als auch une dos elementos del mismo tipo."
+  - id: kon-tr-02
+    type: transform
+    prompt: "Reescribe con «deshalb»."
+    source: "Weil der Termin abgesagt wurde, habe ich Zeit."
+    solutions: ["Der Termin wurde abgesagt, deshalb habe ich Zeit.", "Der Termin wurde abgesagt. Deshalb habe ich Zeit."]
+    explanation: "Causa + deshalb + verbo + sujeto."
+cards:
+  - {id: r-kon-types, deck: grammar, kind: rule, front: "Tres tipos de conectores y su efecto en el verbo", back: "Pos. 0 (und, aber, denn): nada. Subordinantes (weil, obwohl, sodass): verbo al final. Adverbios (deshalb, trotzdem): verbo justo después."}
+  - {id: r-kon-je, deck: grammar, kind: rule, front: "Orden en je … desto", back: "Je + comp. … verbo al final, desto + comp. + verbo + sujeto: Je mehr ich lese, desto besser verstehe ich."}
+  - {id: w-folglich, deck: vocab, kind: word, lemma: folglich, es: "por consiguiente"}
+  - {id: w-dennoch, deck: vocab, kind: word, lemma: dennoch, es: "no obstante"}
+  - {id: w-falls, deck: vocab, kind: word, lemma: falls, es: "en caso de que (verbo al final)"}
+  - {id: w-stattdessen, deck: vocab, kind: word, lemma: stattdessen, es: "en su lugar"}
+redemittel:
+  - {de: "Einerseits …, andererseits …", es: "Por un lado …, por otro …", situation: "argumentar"}
+  - {de: "Daraus folgt, dass …", es: "De ello se deduce que …", situation: "argumentar", tone: formal}
+  - {de: "Im Gegensatz dazu …", es: "En cambio …", situation: "comparar"}
+  - {de: "Nicht zuletzt …", es: "Por último, pero no menos importante …", situation: "argumentar"}
+  - {de: "Zusammenfassend lässt sich sagen, dass …", es: "En resumen, se puede decir que …", situation: "concluir", tone: formal}
